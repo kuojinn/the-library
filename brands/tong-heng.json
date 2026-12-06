@@ -1,0 +1,462 @@
+{
+ "slug": "tong-heng",
+ "name": "Tong Heng Delicacies",
+ "added": "2026-12-06",
+ "updated": "2026-12-06",
+ "oneLine": "Chinatown Cantonese pastry shop, trading since 1935, known for a diamond-shaped egg tart made by hand without dairy.",
+ "basics": {
+  "legalName": "",
+  "uen": "",
+  "founded": "1935 (shop at 33 Smith Street); a street drinks stall in Pasir Panjang from the late 1920s",
+  "founders": [
+   {
+    "name": "Fong Chee Heng",
+    "role": "founder"
+   }
+  ],
+  "ledBy": "Ana Fong, fourth generation, chief operating officer and owner, with her aunts Rebecca and Constance Fong (third generation) as senior owners",
+  "sector": "Food and drink: traditional Cantonese pastries and egg tarts",
+  "neighbourhood": "Chinatown (Kreta Ayer): Smith Street, then 285 South Bridge Road",
+  "outlets": "One flagship shophouse at 285 South Bridge Road plus a takeaway kiosk at Jurong Point (2023), and online orders",
+  "ownership": "heritage family",
+  "website": "https://www.tongheng.com.sg/",
+  "socials": [
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/tonghengsg/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/tongheng.sg/"
+   },
+   {
+    "label": "Shopee",
+    "url": "https://shopee.sg/tonghengsg"
+   }
+  ]
+ },
+ "history": {
+  "origin": "Fong Chee Heng, a Cantonese immigrant, started with a streetside drinks stall in Pasir Panjang in the late 1920s, in a rough area where coolies gathered. In 1935 he moved into a shop at 33 Smith Street, near the Majestic Theatre, trading as Tong Heng Tea Room (東興茶室). With more room the menu grew to Cantonese pastries served with tea and coffee. The pastries, and later the egg tart, became the business.",
+  "timeline": [
+   {
+    "year": "Late 1920s",
+    "event": "Fong Chee Heng runs a streetside drinks stall in Pasir Panjang.",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "year": "1935",
+    "event": "He moves into a shop at 33 Smith Street near the Majestic Theatre and adds Cantonese pastries as space allows.",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "year": "1960s",
+    "event": "By a family account, the founder's daughters put egg tarts on display at the shop front and sales rose sharply.",
+    "source": "https://johorkaki.blogspot.com/2018/05/the-story-of-tong-heng-singapore-egg.html"
+   },
+   {
+    "year": "1980s",
+    "event": "Rebecca Fong designs the packaging and shop layout used for the next three decades.",
+    "source": "https://www.pictet.com/bs/en/insights/reshaping-family-business-while-honouring-tradition"
+   },
+   {
+    "year": "1980s",
+    "event": "After baking tarts in oval, circle, diamond and triangle shapes, the shop settles on one diamond mould.",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "year": "Mid-1980s",
+    "event": "Chinatown redevelopment moves the shop to 285 South Bridge Road.",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "year": "Early 2000s",
+    "event": "A trial of machine-made egg tarts is dropped because the crust turned biscuit-like; tarts go back to hand-pressing.",
+    "source": "https://guide.michelin.com/sg/en/article/people/ask-the-expert-making-the-perfect-egg-tart-tong-heng-egg-tart"
+   },
+   {
+    "year": "2012",
+    "event": "Ana Fong joins full time and learns pastry from her aunts.",
+    "source": "https://anza.org.sg/2023/01/10/stars-of-cny-meet-the-pastry-maker/"
+   },
+   {
+    "year": "2018",
+    "event": "A five-week refit from April, the first in about 30 years, brings a new logo, packaging and interior.",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "year": "2018",
+    "event": "Younger customers rise by more than 50 per cent after the rebrand, by Ana Fong's count.",
+    "source": "https://www.pictet.com/bs/en/insights/reshaping-family-business-while-honouring-tradition"
+   }
+  ],
+  "pivots": "Two forced moves shaped it: from street stall to Smith Street in 1935, and from Smith Street to South Bridge Road when Chinatown was redeveloped. The egg tart turned a tea room into a pastry shop. In 2018 the fourth generation replaced the 1980s identity, keeping hand methods and the 1935 pillar characters, and later added plant-based pastries.",
+  "recognition": [
+   {
+    "what": "Listed on the SG Heritage Business Registry, National Heritage Board",
+    "year": "",
+    "source": "https://www.nhb.gov.sg/what-we-do/our-work/sector-development/heritage-businesses/sg-heritage-business-registry/chinatown/tong-heng"
+   },
+   {
+    "what": "MICHELIN Guide Singapore 'Heritage Hero' feature",
+    "year": "2018",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "what": "SG Heritage Fest photo essay 'Adapting to changing times'",
+    "year": "2021",
+    "source": "https://www.sgheritagefest.gov.sg/archive/2021/tong-heng-adapting-to-changing-times"
+   }
+  ]
+ },
+ "story": {
+  "asTold": "Tong Heng tells a quiet story of craft and celebration. 'Since our humble beginnings in 1935', it says, it has stayed true to tradition and made its pastries by hand for happy occasions: weddings, baby showers, birthdays and anniversaries. Pastries are baked fresh each day without artificial preservatives. The brand calls itself one of Singapore's oldest traditional Chinese pastry shops, trademarked for its diamond-shaped egg tart.",
+  "onRecord": "Press interviews place the start in the late 1920s as a Pasir Panjang drinks stall, with the Smith Street shop from 1935. The move to South Bridge Road is dated to the late 1970s, 1983 and the mid-1980s in different sources. The diamond tart was chosen in the 1980s to end confusion between shapes. The shop sold about 4,000 egg tarts a day in 2018, uses lard and no dairy, and was refitted that year.",
+  "gap": "The brand starts at 1935; the founder's street stall in the 1920s is left out, and so is the tea room. Few customers know the tart has no butter or milk and uses lard. The diamond, now the whole identity, was a practical fix in the 1980s, not an old tradition.",
+  "signatures": [
+   {
+    "name": "Diamond-shaped egg tart",
+    "why": "Hand-pressed into a diamond mould since the 1980s; the shape is the brand."
+   },
+   {
+    "name": "Coconut egg tart",
+    "why": "A best-seller with the plain tart, with grated coconut in the custard."
+   },
+   {
+    "name": "Wedding pastries (禮餅)",
+    "why": "Tong Heng sells itself as the pastry for life's occasions, and now offers a plant-based wedding set."
+   },
+   {
+    "name": "Wife biscuit and barbecued pork pastry",
+    "why": "Core Cantonese items among about 30 traditional pastries on the counter."
+   },
+   {
+    "name": "Shop-front pillar characters",
+    "why": "Hand-made Chinese characters kept from the 1935 facade through the 2018 refit."
+   }
+  ],
+  "place": "Smith Street was the tea room for about five decades, opposite the site of the Lai Chun Yuen opera house. The shophouse at 285 South Bridge Road has been home since the redevelopment move. It keeps a gold-on-black 東興 signboard, pillar characters reading 精製傳統, a red awning, and a terrazzo and brass interior from 2018. A kiosk at Jurong Point serves the west.",
+  "language": [
+   {
+    "term": "東興茶室 (Tong Heng Tea Room)",
+    "meaning": "The original trading name, still printed on the old red wedding pastry tins."
+   },
+   {
+    "term": "精製傳統",
+    "meaning": "Roughly 'traditionally made with care'; the characters on the shop-front pillars."
+   },
+   {
+    "term": "蛋撻 (dan tat)",
+    "meaning": "Cantonese for egg tart."
+   },
+   {
+    "term": "禮餅",
+    "meaning": "Wedding gift pastries exchanged in Chinese betrothal customs."
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "It was rather confusing for customers to recognise the egg tarts so we decided to choose a type of mould that would make our tarts stand out.",
+    "who": "Ana Fong, fourth-generation owner",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "quote": "We do not use a drop of dairy products — no milk, butter and cream.",
+    "who": "Ana Fong, fourth-generation owner",
+    "source": "https://guide.michelin.com/sg/en/article/people/ask-the-expert-making-the-perfect-egg-tart-tong-heng-egg-tart"
+   },
+   {
+    "quote": "Overall, we keep true to the traditional recipe, don’t add preservatives, and the hand making process and method of baking has remained the same.",
+    "who": "Ana Fong, chief operating officer",
+    "source": "https://anza.org.sg/2023/01/10/stars-of-cny-meet-the-pastry-maker/"
+   }
+  ]
+ },
+ "brand": {
+  "purpose": {
+   "text": "To make traditional Cantonese pastries by hand for life's happy occasions, and keep them relevant to new generations.",
+   "source": "https://www.tongheng.com.sg/",
+   "status": "inferred"
+  },
+  "values": [
+   {
+    "value": "Hand craft",
+    "inTheirWords": "crafting our well-loved pastries by hand",
+    "source": "https://www.tongheng.com.sg/",
+    "evidence": "An automation trial in the early 2000s was dropped; staff still press each tart by hand.",
+    "status": "evidenced"
+   },
+   {
+    "value": "No artificial preservatives",
+    "inTheirWords": "always without artificial preservatives",
+    "source": "https://www.tongheng.com.sg/",
+    "evidence": "Repeated by Ana Fong in interviews; not independently tested.",
+    "status": "claimed"
+   },
+   {
+    "value": "Keep the recipe, tweak for today",
+    "inTheirWords": "",
+    "source": "https://anza.org.sg/2023/01/10/stars-of-cny-meet-the-pastry-maker/",
+    "evidence": "Sugar reduced in egg tarts and icing shortcake; plant-based line added.",
+    "status": "evidenced"
+   },
+   {
+    "value": "Pastry for celebration",
+    "inTheirWords": "to celebrate happy moments in life",
+    "source": "https://www.tongheng.com.sg/",
+    "evidence": "Wedding, baby shower and festive gift ranges; Chinese New Year and Mid-Autumn are peak seasons.",
+    "status": "evidenced"
+   }
+  ],
+  "promise": {
+   "text": "Freshly baked, handmade Cantonese pastries, every day.",
+   "source": "https://www.tongheng.com.sg/",
+   "proof": "Egg tarts are baked fresh through the day and hand-pressed; about 4,000 a day sold in 2018.",
+   "status": "evidenced"
+  },
+  "audience": "Chinatown regulars, many over 40, who buy for tea, festivals and weddings; families ordering for Chinese New Year and Mid-Autumn; and since 2018, people in their 20s to 40s drawn by the packaging and shop. Tourists walking South Bridge Road.",
+  "positioning": "A heritage Cantonese pastry maker against Hong Kong-style and Portuguese-style egg tart chains and mall bakeries. It wins on one distinct shape, handmade methods, a single Chinatown shophouse and a gift-ready identity. It does not plan more outlets.",
+  "voice": {
+   "description": "Gentle and family-minded. It talks about happiness, generations and occasions more than taste. The 2018 identity adds a playful, illustrated tone on packaging, while the shop front keeps formal Chinese characters.",
+   "samples": [
+    "Perfecting the timeless taste of happiness in everything we do.",
+    "Since our humble beginnings in 1935, Tong Heng has stayed true to traditions, crafting our well-loved pastries by hand to celebrate happy moments in life.",
+    "TRADITIONAL CANTONESE PASTRIES"
+   ]
+  },
+  "visual": {
+   "description": "Since 2018: a geometric 東興 monogram that works as a stamp, with a red sans-serif TONG HENG wordmark. Packaging uses illustrated tins and boxes in teal, cobalt, yellow and coral, with pastry icons. The shop pairs a bright red awning and cream shophouse with a gold-on-black 東興 signboard and the old pillar characters. Inside: terrazzo counters, brass trim, pink walls and stacks of yellow boxes.",
+   "colours": [
+    {
+     "hex": "#e31c1d",
+     "name": "Awning red"
+    },
+    {
+     "hex": "#c6bcaa",
+     "name": "Shophouse cream"
+    },
+    {
+     "hex": "#a77540",
+     "name": "Signboard gilt"
+    },
+    {
+     "hex": "#4eaaa9",
+     "name": "Gift packaging teal"
+    },
+    {
+     "hex": "#dfbe6e",
+     "name": "Egg custard yellow"
+    }
+   ],
+   "type": "A squared, geometric sans for TONG HENG; a constructed 東興 monogram; traditional carved and brush characters on the signboard and pillars.",
+   "logo": "Rebecca Fong's 1980s packaging used her own Chinese calligraphy. In 2018 an agency replaced it with a geometric 東興 monogram and wordmark; traces of the old logo sit in the shop's mirror wall."
+  }
+ },
+ "future": {
+  "stated": [
+   {
+    "plan": "No plans for more outlets; focus on keeping quality.",
+    "year": "2018",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "plan": "Build awareness among younger customers and millennials of pastries linked to Chinese culture.",
+    "year": "2018",
+    "source": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts"
+   },
+   {
+    "plan": "A more structured handover to the fifth generation, with a niece working on marketing.",
+    "year": "2024",
+    "source": "https://www.pictet.com/bs/en/insights/reshaping-family-business-while-honouring-tradition"
+   }
+  ],
+  "tensions": [
+   "Succession had no formal plan when Ana Fong joined.",
+   "Lard crust limits halal and vegetarian buyers; the plant-based line is a partial answer.",
+   "Single flagship depends on Chinatown footfall and rents.",
+   "Hand-pressing at 4,000 tarts a day relies on long-serving kitchen staff.",
+   "Conflicting dates for founding and the move muddy the story."
+  ],
+  "ourRead": "Our view: the diamond is Tong Heng's logo, product and story in one shape. Content should treat it as a design object: why a diamond, who chose it, what the mould looks like. The 1920s street stall and the Tea Room name are unused assets that would deepen a brand that now starts at 1935. The 2018 identity is strong; the gap is film and sound from the kitchen, where the hand work happens."
+ },
+ "content": {
+  "hooks": [
+   {
+    "hook": "Why Singapore's egg tart is a diamond",
+    "angle": "A design origin story with a clear answer: customers were confused by too many shapes."
+   },
+   {
+    "hook": "An egg tart with no butter",
+    "angle": "No milk, butter or cream, just lard and egg, surprises most readers."
+   },
+   {
+    "hook": "Before 1935: the Pasir Panjang drinks stall",
+    "angle": "Puts back the founder's street years that the brand line leaves out."
+   },
+   {
+    "hook": "4,000 tarts, pressed by hand",
+    "angle": "Scale plus handwork makes a strong process film."
+   },
+   {
+    "hook": "The tea room that became a pastry shop",
+    "angle": "東興茶室 on the old tins shows the business changed what it was."
+   }
+  ],
+  "pillars": [
+   "The diamond: shape, mould and making",
+   "Chinatown: Smith Street to South Bridge Road",
+   "Pastries for occasions: weddings, festivals, gifts"
+  ],
+  "formats": [
+   "45s overhead film of hands pressing dough into diamond moulds, then the kettle pour",
+   "Macro stills series of the tart's two textures, crust and wobble",
+   "Before-and-after carousel: old red wedding tin vs 2018 illustrated tins",
+   "Short street-map film from 33 Smith Street to 285 South Bridge Road"
+  ],
+  "calendar": [
+   {
+    "moment": "Chinese New Year",
+    "idea": "Walnut cookies and gift tins, shot as a family table ritual."
+   },
+   {
+    "moment": "Mid-Autumn Festival",
+    "idea": "Mooncake making film with the kitchen team."
+   },
+   {
+    "moment": "SG Heritage Fest",
+    "idea": "Chinatown walk tracing both shop sites."
+   },
+   {
+    "moment": "2035: 100 years at the shop",
+    "idea": "Start a ten-year archive project now: collect customer photos and old boxes."
+   }
+  ],
+  "care": [
+   "Press reports family disagreement over the 2018 rebrand; keep it out and show the aunts only in their business roles.",
+   "Lard in the crust: do not present egg tarts as vegetarian or halal; point those buyers to the plant-based line.",
+   "Founding and move dates differ across sources; use 'since 1935' and 'from the late 1920s' until the family confirms.",
+   "Long-serving kitchen staff should be filmed only with consent; hands-only shots are a safe default."
+  ]
+ },
+ "evidence": {
+  "sources": [
+   {
+    "label": "Tong Heng website",
+    "url": "https://www.tongheng.com.sg/",
+    "type": "primary"
+   },
+   {
+    "label": "NHB SG Heritage Business Registry: Tong Heng",
+    "url": "https://www.nhb.gov.sg/what-we-do/our-work/sector-development/heritage-businesses/sg-heritage-business-registry/chinatown/tong-heng",
+    "type": "primary"
+   },
+   {
+    "label": "MICHELIN Guide: Heritage Hero, Tong Heng (2018)",
+    "url": "https://guide.michelin.com/sg/en/article/features/heritage-hero-tong-heng-confectionery-traditional-cantonese-pastries-eggtarts",
+    "type": "primary"
+   },
+   {
+    "label": "MICHELIN Guide: Ask the Expert, Tong Heng egg tart (2018)",
+    "url": "https://guide.michelin.com/sg/en/article/people/ask-the-expert-making-the-perfect-egg-tart-tong-heng-egg-tart",
+    "type": "primary"
+   },
+   {
+    "label": "ANZA: Stars of CNY, Ana Fong (2023)",
+    "url": "https://anza.org.sg/2023/01/10/stars-of-cny-meet-the-pastry-maker/",
+    "type": "primary"
+   },
+   {
+    "label": "Pictet: Reshaping a family business while honouring tradition",
+    "url": "https://www.pictet.com/bs/en/insights/reshaping-family-business-while-honouring-tradition",
+    "type": "secondary"
+   },
+   {
+    "label": "Tatler Asia: Legacy building, Ana Fong",
+    "url": "https://www.tatlerasia.com/power-purpose/business/legacy-building-tong-heng-fourth-generation-owner-ana-fong",
+    "type": "secondary"
+   },
+   {
+    "label": "SG Heritage Fest 2021: Tong Heng, adapting to changing times",
+    "url": "https://www.sgheritagefest.gov.sg/archive/2021/tong-heng-adapting-to-changing-times",
+    "type": "secondary"
+   },
+   {
+    "label": "Johor Kaki blog: The story of Tong Heng (2018)",
+    "url": "https://johorkaki.blogspot.com/2018/05/the-story-of-tong-heng-singapore-egg.html",
+    "type": "secondary"
+   }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-12-06",
+  "openQuestions": [
+   "Founding: late 1920s Pasir Panjang (Michelin, ANZA) or Kreta Ayer street hawking from about 1910 (blog)?",
+   "Year of the move to South Bridge Road: late 1970s, 1983 or mid-1980s?",
+   "When did the diamond become the only shape: 1960s (blog) or 1980s (Michelin)?",
+   "Registered company name and UEN; is the 'trademarked' diamond a registered shape mark?",
+   "Who designed the 2018 identity?",
+   "Is the Jurong Point kiosk still open, and are there other outlets?",
+   "Can the family share archive photos of the Smith Street tea room?"
+  ]
+ },
+ "images": [
+  {
+   "file": "img/tong-heng-1.jpg",
+   "asset": "",
+   "title": "285 South Bridge Road shophouse with red awning and TONG HENG wordmark",
+   "maker": "Johor Kaki (Tony)",
+   "date": "2018-05",
+   "holder": "Johor Kaki blog",
+   "licence": "© Johor Kaki",
+   "rights": "reference",
+   "source": "https://johorkaki.blogspot.com/2018/05/the-story-of-tong-heng-singapore-egg.html",
+   "look": "The red awning carries the 東興 monogram badge and 'Traditional Cantonese Pastries' in English and Chinese."
+  },
+  {
+   "file": "img/tong-heng-2.jpg",
+   "asset": "",
+   "title": "Shop front with gold 東興 signboard and 精製傳統 pillar characters",
+   "maker": "Johor Kaki (Tony)",
+   "date": "2018-05",
+   "holder": "Johor Kaki blog",
+   "licence": "© Johor Kaki",
+   "rights": "reference",
+   "source": "https://johorkaki.blogspot.com/2018/05/the-story-of-tong-heng-singapore-egg.html",
+   "look": "Old carved signboard and pillar characters frame the new terrazzo and brass counter."
+  },
+  {
+   "file": "img/tong-heng-3.jpg",
+   "asset": "",
+   "title": "Custard poured from a kettle into diamond tart shells",
+   "maker": "Tong Heng",
+   "date": "2024",
+   "holder": "Tong Heng website",
+   "licence": "© Tong Heng",
+   "rights": "reference",
+   "source": "https://www.tongheng.com.sg/",
+   "look": "The diamond moulds and the dented aluminium kettle are the process in one frame."
+  },
+  {
+   "file": "img/tong-heng-4.jpg",
+   "asset": "",
+   "title": "Illustrated cookie tins and gift packaging with the 東興 monogram",
+   "maker": "Tong Heng",
+   "date": "2024",
+   "holder": "Tong Heng website",
+   "licence": "© Tong Heng",
+   "rights": "reference",
+   "source": "https://www.tongheng.com.sg/",
+   "look": "Teal, cobalt, yellow and coral packs show the post-2018 identity system."
+  },
+  {
+   "file": "img/tong-heng-5.jpg",
+   "asset": "",
+   "title": "Wedding pastries beside an old red 東興茶室 pastry tin",
+   "maker": "Tong Heng",
+   "date": "2024",
+   "holder": "Tong Heng website",
+   "licence": "© Tong Heng",
+   "rights": "reference",
+   "source": "https://www.tongheng.com.sg/",
+   "look": "The worn tin still reads 東興茶室 and 精製中西餅食, the closest thing to an archive object on record."
+  }
+ ]
+}

@@ -1,0 +1,468 @@
+{
+ "slug": "ya-kun-kaya-toast",
+ "name": "Ya Kun Kaya Toast",
+ "added": "2026-12-06",
+ "updated": "2026-12-06",
+ "oneLine": "Hainanese coffee stall from Telok Ayer that turned kaya toast, eggs and kopi into a franchised Singapore breakfast format.",
+ "basics": {
+  "legalName": "Ya Kun (S) Pte. Ltd. and Ya Kun International Pte. Ltd. (franchising arm)",
+  "uen": "",
+  "founded": "1944 (registered); stall trading at Telok Ayer Basin before the Second World War",
+  "founders": [
+   {
+    "name": "Loi Ah Koon",
+    "role": "founder"
+   }
+  ],
+  "ledBy": "Adrin Loi, executive chairman (founder's youngest son); Jesher Loi, director of branding and market development; day-to-day CEO Toshiya Tanaka as of 2021",
+  "sector": "Food and drink: kopi, kaya toast and soft-boiled eggs",
+  "neighbourhood": "Telok Ayer, Singapore's old downtown; flagship at Far East Square, China Street",
+  "outlets": "Over 70 outlets in Singapore plus overseas franchises in Indonesia, Taiwan, Korea, Japan and other markets (IPOS, 2023)",
+  "ownership": "heritage family",
+  "website": "https://yakun.com/",
+  "socials": [
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/yakunkayatoastsg/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/yakunkayatoastsg/"
+   }
+  ]
+ },
+ "history": {
+  "origin": "Loi Ah Koon left Hainan for Singapore in 1926, aged 15, and found work as an assistant in a Hainanese coffee stall. He later opened his own stall at Telok Ayer Basin with two other immigrants, who soon left him to run it alone. He sold coffee, tea, eggs and charcoal-grilled toast to coolies, merchants, money-lenders and police. His wife joined him in 1936 and made the kaya. He roasted his own beans with Planta margarine and sugar over firewood. The stall was formally registered under his name in 1944.",
+  "timeline": [
+   {
+    "year": "1926",
+    "event": "Loi Ah Koon, 15, sails from Hainan to Singapore and starts as an assistant in a Hainanese coffee stall.",
+    "source": "https://app.yakun.com/about-us/the-ya-kun-story.html"
+   },
+   {
+    "year": "1936",
+    "event": "His wife joins him in Singapore and makes the homemade kaya served with the stall's toast.",
+    "source": "https://app.yakun.com/about-us/the-ya-kun-story.html"
+   },
+   {
+    "year": "1944",
+    "event": "The Telok Ayer Basin stall is formally registered as a business under Loi Ah Koon.",
+    "source": "https://biblioasia.nlb.gov.sg/all-sections/video-kaya/"
+   },
+   {
+    "year": "1972",
+    "event": "The stall moves into Telok Ayer Market (today's Lau Pa Sat) and is named Ya Kun Coffeestall.",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview"
+   },
+   {
+    "year": "1984",
+    "event": "It moves across the street to Telok Ayer Transit Food Market while Lau Pa Sat is revamped.",
+    "source": "https://app.yakun.com/about-us/the-ya-kun-story.html"
+   },
+   {
+    "year": "1998",
+    "event": "Facing closure when the transit market is redeveloped, the family accepts a shop at Far East Square from Far East Organization; it breaks even in two weeks.",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview"
+   },
+   {
+    "year": "1999",
+    "event": "Adrin Loi takes over after his father's death and plans growth through franchising.",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "year": "2001",
+    "event": "Ya Kun International is set up and the first franchise opens at Robinson Point in September.",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "year": "2003",
+    "event": "A master franchise agreement in Indonesia starts overseas expansion; Taiwan and Korea follow in 2005 and Japan in 2007.",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "year": "2025",
+    "event": "Ya Kun launches a six-design UNIQLO UTme! T-shirt collection for SG60, on sale from 1 August.",
+    "source": "https://www.marketing-interactive.com/heritage-must-evolve-ya-kuns-director-of-branding-on-keeping-kopitiam-culture-fresh"
+   }
+  ],
+  "pivots": "The 1998 relocation was nearly the end: the ageing founders weighed a S$16,000 payout to close. A customer's offer of a free shop at Far East Square kept it open. From 1999 Adrin Loi turned goodwill into a franchise system, then paused new Singapore franchises in 2004. Since about 2016 a non-family CEO runs operations while the family keeps ownership.",
+  "recognition": [
+   {
+    "what": "The Most Courteous Stall in Lau Pa Sat (as told by the brand)",
+    "year": "",
+    "source": "https://app.yakun.com/about-us/the-ya-kun-story.html"
+   },
+   {
+    "what": "Singapore Superbrand, Superbrands Organisation",
+    "year": "2004, 2005",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "what": "Product awards, Singapore Institute of Food Science and Technology",
+    "year": "2005-2007",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "what": "WIPO IP Advantage case study on franchising and trade secrets",
+    "year": "2010",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success"
+   },
+   {
+    "what": "Featured brand, IPOS at INTA 2023 Annual Meeting",
+    "year": "2023",
+    "source": "https://www.ipos.gov.sg/news/events/inta-2023-annual-meeting-live/inta-2023-annual-meeting-live-brands/yakun/"
+   }
+  ]
+ },
+ "story": {
+  "asTold": "A 15-year-old boy clutching a black wooden suitcase jumps aboard a junk from Hainan in 1926. He learns the coffee trade, opens a stall at Telok Ayer Basin and keeps going after his partners leave. His wife arrives in 1936 and perfects the kaya. He sleeps on the stall's wooden counter to serve his first customers at 5am, chalks their orders on that same counter, gives to the needy and extends credit to regulars. The stall moves to Lau Pa Sat, then Far East Square in 1998.",
+  "onRecord": "NLB's Infopedia records a stall at Telok Ayer Basin before the war, formally registered under Loi Ah Koon in 1944. Interviews date the move into Telok Ayer Market to 1972 and the Far East Square opening to 1998, when the family nearly took a S$16,000 payout to close. WIPO documents the 1999 handover to Adrin Loi, the 2001 franchise system, the kaya made by family-only staff and 17-plus registered trade marks.",
+  "gap": "The sign says 'since 1944', but the brand's own story has the stall trading by 1936, and one interview calls 1936 the opening year. 1944 is the registration date. The told version also skips how close Ya Kun came to closing in 1998, and the landlord's free shop that saved it.",
+  "signatures": [
+   {
+    "name": "Kaya toast set (toast, two soft-boiled eggs, kopi)",
+    "why": "The 1930s stall menu, still sold as the core set in every outlet."
+   },
+   {
+    "name": "House kaya",
+    "why": "A family trade secret made in a separate family-run facility, now also sold in jars."
+   },
+   {
+    "name": "Kopi roasted with margarine and sugar",
+    "why": "The founder's own roast method, and a second guarded recipe."
+   },
+   {
+    "name": "Order-your-kopi guide",
+    "why": "Teaches kopi shorthand to newcomers and tourists, and fed the UNIQLO designs."
+   },
+   {
+    "name": "History posters",
+    "why": "Trademarked and copyrighted posters of the founder's story hang in every outlet."
+   }
+  ],
+  "place": "Telok Ayer is the whole story: the basin stall, Telok Ayer Market (Lau Pa Sat) from 1972, the transit market across the road from 1984, and Far East Square on China Street since 1998. The founder's home was a cubicle at Cross Street, across the road. Far East Square is the shop people treat as the original and the one UNIQLO drew.",
+  "language": [
+   {
+    "term": "kopi",
+    "meaning": "Local coffee, ordered by a fixed shorthand for milk and sugar."
+   },
+   {
+    "term": "kopi siew dai",
+    "meaning": "Coffee with less sugar; a phrase printed on the 2025 UNIQLO shirts."
+   },
+   {
+    "term": "kaya",
+    "meaning": "Sweet egg and coconut jam; NLB notes it comes from the Malay serikaya family of custards."
+   },
+   {
+    "term": "coffeestall",
+    "meaning": "The brand's own one-word spelling, kept on its signage: 'Coffeestall since 1944'."
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "At the end of the day, we're not meant to be trendy. We don't build ourselves to be edgy, trendy, or keeping all the trends. We just want to preserve heritage.",
+    "who": "Jesher Loi, director of branding and market development",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview"
+   },
+   {
+    "quote": "I realised that because we are so brick and mortar, we're actually integrating people's memories into the shop... I feel like that's where I find my fulfilment — we create this space for you to fill with your memories.",
+    "who": "Jesher Loi, director of branding and market development",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview"
+   },
+   {
+    "quote": "Nostalgia and tradition are at the heart of Ya Kun, but we also see them as living ideas that evolve with each generation.",
+    "who": "Jesher Loi, director of branding and market development",
+    "source": "https://www.marketing-interactive.com/heritage-must-evolve-ya-kuns-director-of-branding-on-keeping-kopitiam-culture-fresh"
+   }
+  ]
+ },
+ "brand": {
+  "purpose": {
+   "text": "To establish Ya Kun as a household name in Singapore and Asia, offering delectable kaya toast and other complementary traditional food and beverages to one and all.",
+   "source": "https://app.yakun.com/about-us/vision-and-mission",
+   "status": "stated"
+  },
+  "values": [
+   {
+    "value": "Keep the heritage menu and methods",
+    "inTheirWords": "We just want to preserve heritage.",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview",
+    "evidence": "Toast, kopi and eggs are still made by hand with no automation; the core set has not changed.",
+    "status": "evidenced"
+   },
+   {
+    "value": "Affordable and available",
+    "inTheirWords": "Persevere in achieving its twin objectives of affordability & availability of its products",
+    "source": "https://app.yakun.com/about-us/vision-and-mission",
+    "evidence": "Over 70 Singapore outlets; WIPO notes prices set to stay affordable against Western coffee chains.",
+    "status": "evidenced"
+   },
+   {
+    "value": "Toast as a social bond",
+    "inTheirWords": "Perpetuate its belief that a good toast can bind kinship, friendship & partnership",
+    "source": "https://app.yakun.com/about-us/vision-and-mission",
+    "evidence": "Used as the site's headline 'The toast that binds'; no outside measure of it.",
+    "status": "claimed"
+   },
+   {
+    "value": "Front line first",
+    "inTheirWords": "You need to know where the action is on the front line.",
+    "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview",
+    "evidence": "Every new hire spends two weeks working in an outlet, by the family's account.",
+    "status": "claimed"
+   },
+   {
+    "value": "Slow, careful growth",
+    "inTheirWords": "",
+    "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success",
+    "evidence": "Stopped granting Singapore franchises in 2004 and screens overseas partners slowly.",
+    "status": "evidenced"
+   }
+  ],
+  "promise": {
+   "text": "The same kaya toast, eggs and kopi the founder served, in every outlet.",
+   "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview",
+   "proof": "Kaya and coffee are made centrally to family recipes and supplied to all outlets; the core menu has held for decades.",
+   "status": "evidenced"
+  },
+  "audience": "Office workers on a quick breakfast, older Singaporeans who remember 10-cent kopi, families on weekends, and tourists and overseas Singaporeans seeking a local breakfast. Since 2024 it also courts younger buyers through fashion collaborations.",
+  "positioning": "A nostalgic kopitiam breakfast in a clean, air-conditioned shop. Priced above a hawker kopitiam but below Western coffee chains, with a short menu built around one product rather than a broad cafe range. Its rivals are other kopi-and-toast chains selling the same breakfast.",
+  "voice": {
+   "description": "Warm, plain and old-fashioned. It tells the founder's story in a storybook register, uses kopitiam lingo freely and avoids trend language. Recent campaigns add a lighter, playful tone around ordering kopi.",
+   "samples": [
+    "THE TOAST THAT BINDS",
+    "Kinship, Friendship, Partnership",
+    "Ya Kun Kaya Toast Coffee Stall Since 1944",
+    "Order coffee like a pro"
+   ]
+  },
+  "visual": {
+   "description": "A maroon-and-cream system. The mark is a calligraphic 亞坤 in a maroon box with 'Ya Kun Kaya Toast / Coffeestall since 1944' below. Signage uses a bouncy serif-script wordmark, white on maroon or red neon. Outlets mix dark wooden stools, white tables, red melamine plates and white cups with the logo. Sepia founder photos and an illustrated history poster of Ah Koon pulling kopi anchor every shop.",
+   "colours": [
+    {
+     "hex": "#873c4e",
+     "name": "Coffeestall maroon (2006 HDB Hub signboard)"
+    },
+    {
+     "hex": "#612323",
+     "name": "Deep fascia maroon (HarbourFront outlet)"
+    },
+    {
+     "hex": "#a6281f",
+     "name": "Melamine plate red"
+    },
+    {
+     "hex": "#e2bb80",
+     "name": "Toast crust gold"
+    },
+    {
+     "hex": "#86564e",
+     "name": "Archive sepia"
+    }
+   ],
+   "type": "Chinese brush calligraphy for 亞坤; a rounded, swashy serif-script wordmark for 'Ya Kun Kaya Toast'; a plain serif for 'Coffeestall since 1944'.",
+   "logo": "Calligraphic 亞坤 characters in a maroon rectangle, registered as a trade mark with the 'since 1944' slogan. The core mark has stayed stable; newer mall outlets use a brighter red neon wordmark."
+  }
+ },
+ "future": {
+  "stated": [
+   {
+    "plan": "Pace overseas growth and pick franchise partners carefully, despite interest from Malaysia, Thailand, Hong Kong, India, China and Australia.",
+    "year": "2023",
+    "source": "https://www.ipos.gov.sg/news/events/inta-2023-annual-meeting-live/inta-2023-annual-meeting-live-brands/yakun/"
+   },
+   {
+    "plan": "Keep the core menu and modernise gradually, such as cushioned seating and new items like durian kaya toast.",
+    "year": "2021",
+    "source": "https://www.thepeakmagazine.com.sg/interviews/next-gen-jesher-loi-ya-kun-kaya-toast-family-business/"
+   },
+   {
+    "plan": "Partner with only one brand per industry to tell the story in new places.",
+    "year": "2025",
+    "source": "https://www.marketing-interactive.com/heritage-must-evolve-ya-kuns-director-of-branding-on-keeping-kopitiam-culture-fresh"
+   }
+  ],
+  "tensions": [
+   "Hiring young staff into hot, early, low-margin outlet work.",
+   "Fourth-generation family succession is open.",
+   "WIPO notes the simple model is easy for rivals to copy.",
+   "A 'since 1944' line that undersells a stall trading by 1936.",
+   "Franchise spread can thin the Telok Ayer story."
+  ],
+  "ourRead": "Our view: Ya Kun's best asset is the counter. The founder slept on it, chalked orders on it and served at 5am. That one object links the archive photo, the poster and the shop today. The brand talks about heritage in general terms; it should get specific about Telok Ayer and the near-closure of 1998. The 1936-versus-1944 question is a gift, not a problem. A 'kaya since 1936' story can run any year; it need not wait for the 2044 centenary."
+ },
+ "content": {
+  "hooks": [
+   {
+    "hook": "The man who slept on his counter",
+    "angle": "One true detail from the brand's own story carries the whole work ethic."
+   },
+   {
+    "hook": "Since 1944, open since 1936",
+    "angle": "The gap between sign and story invites a short, honest history piece."
+   },
+   {
+    "hook": "S$16,000 or a free shop",
+    "angle": "The 1998 near-closure is a real turning point most customers never heard."
+   },
+   {
+    "hook": "Kopi siew dai: a menu as a language",
+    "angle": "The ordering guide teaches Singlish shorthand and travels well to tourists."
+   },
+   {
+    "hook": "The kaya only family members make",
+    "angle": "A trade secret story that can be shown without revealing the recipe."
+   }
+  ],
+  "pillars": [
+   "Telok Ayer origins and the move to Far East Square",
+   "Breakfast ritual: kopi, toast, eggs by hand",
+   "Kopi language and ordering culture"
+  ],
+  "formats": [
+   "60s vertical film at the Far East Square counter at opening time, chalk-style order marks overlaid",
+   "Carousel pairing the sepia counter photo with the same spot today",
+   "Illustrated kopi-ordering cards in the maroon and cream palette",
+   "Short map film walking Telok Ayer Basin to Lau Pa Sat to China Street"
+  ],
+  "calendar": [
+   {
+    "moment": "National Day (August)",
+    "idea": "Kopi lingo series tied to the SG60 UNIQLO designs."
+   },
+   {
+    "moment": "Ya Kun anniversary posts",
+    "idea": "Lead with 1936, the year kaya came onto the menu, not only 1944."
+   },
+   {
+    "moment": "Lunar New Year",
+    "idea": "Takeaway kaya jars as visiting gifts, shot on the red plate."
+   },
+   {
+    "moment": "Far East Square anniversary (1998)",
+    "idea": "Regulars' memories collected at the shop that nearly never opened."
+   }
+  ],
+  "care": [
+   "The founder's wife and family appear only in business roles; the brand's own story does not name her, so confirm before naming.",
+   "Family share splits and past disputes reported in the press are off limits.",
+   "Kaya and coffee recipes are trade secrets; show process, not formulas.",
+   "The logo, slogan and history posters are registered trade marks and copyright."
+  ]
+ },
+ "evidence": {
+  "sources": [
+   {
+    "label": "Ya Kun: The Ya Kun Story",
+    "url": "https://app.yakun.com/about-us/the-ya-kun-story.html",
+    "type": "primary"
+   },
+   {
+    "label": "Ya Kun: Vision and Mission",
+    "url": "https://app.yakun.com/about-us/vision-and-mission",
+    "type": "primary"
+   },
+   {
+    "label": "NLB BiblioAsia: Kaya, more than a spread (quotes Infopedia on Ya Kun)",
+    "url": "https://biblioasia.nlb.gov.sg/all-sections/video-kaya/",
+    "type": "primary"
+   },
+   {
+    "label": "WIPO IP Advantage: From a Lone Stall to International Success (2010)",
+    "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/from-a-lone-stall-to-international-success",
+    "type": "primary"
+   },
+   {
+    "label": "IPOS: Ya Kun at INTA 2023",
+    "url": "https://www.ipos.gov.sg/news/events/inta-2023-annual-meeting-live/inta-2023-annual-meeting-live-brands/yakun/",
+    "type": "primary"
+   },
+   {
+    "label": "Mothership: Lessons on Leadership, Adrin and Jesher Loi (2021)",
+    "url": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview",
+    "type": "secondary"
+   },
+   {
+    "label": "The Peak: Jesher Loi, Next Gen",
+    "url": "https://www.thepeakmagazine.com.sg/interviews/next-gen-jesher-loi-ya-kun-kaya-toast-family-business/",
+    "type": "secondary"
+   },
+   {
+    "label": "Marketing-Interactive: 'Heritage must evolve' (2025)",
+    "url": "https://www.marketing-interactive.com/heritage-must-evolve-ya-kuns-director-of-branding-on-keeping-kopitiam-culture-fresh",
+    "type": "secondary"
+   },
+   {
+    "label": "Marketech APAC: UNIQLO x Ya Kun SG60",
+    "url": "https://marketech-apac.com/uniqlo-ya-kun-kaya-toast-team-up-for-new-collection-celebrating-sg60/",
+    "type": "secondary"
+   },
+   {
+    "label": "Wikipedia: Ya Kun Kaya Toast (leads only)",
+    "url": "https://en.wikipedia.org/wiki/Ya_Kun_Kaya_Toast",
+    "type": "secondary"
+   }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-12-06",
+  "openQuestions": [
+   "Which year does the family treat as the start: the stall's opening (1936 or earlier) or the 1944 registration?",
+   "Did the stall move into Telok Ayer Market in 1972 (press) or after 15-plus years at the basin (brand story)?",
+   "When was 'The Most Courteous Stall in Lau Pa Sat' awarded, and by whom?",
+   "Current outlet counts in Singapore and overseas, and the list of overseas markets.",
+   "Company UEN(s) for Ya Kun (S) and Ya Kun International (not checked on BizFile).",
+   "Is Toshiya Tanaka still CEO?"
+  ]
+ },
+ "images": [
+  {
+   "file": "img/ya-kun-kaya-toast-1.jpg",
+   "asset": "",
+   "title": "HDB Hub outlet with 'Ya Kun Kaya Toast / Coffeestall since 1944' signboard",
+   "maker": "Terence Ong",
+   "date": "2006-02",
+   "holder": "Wikimedia Commons",
+   "licence": "CC BY 2.5",
+   "rights": "open",
+   "source": "https://commons.wikimedia.org/wiki/File:Ya_Kun_Kaya_Toast.JPG",
+   "look": "The maroon fascia and swashy white wordmark with 'Coffeestall since 1944' in full."
+  },
+  {
+   "file": "img/ya-kun-kaya-toast-2.jpg",
+   "asset": "",
+   "title": "HarbourFront Centre outlet with 'The history of Ya Kun' poster",
+   "maker": "LN9267",
+   "date": "2024-12-04",
+   "holder": "Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "rights": "open",
+   "source": "https://commons.wikimedia.org/wiki/File:HarbourFront_Centre_shops_04-12-2024(24).jpg",
+   "look": "The illustrated founder pulling kopi and the printed origin story sit at the shop entrance; note wooden stools and the 亞坤 box logo."
+  },
+  {
+   "file": "img/ya-kun-kaya-toast-3.jpg",
+   "asset": "",
+   "title": "Kaya toast set: kaya butter toast, soft-boiled eggs and kopi",
+   "maker": "Ya Kun",
+   "date": "",
+   "holder": "Ya Kun website",
+   "licence": "© Ya Kun International",
+   "rights": "reference",
+   "source": "https://yakun.com/",
+   "look": "Red melamine plates, the logo cup and the slab of cold butter in thin brown toast define the product shot."
+  },
+  {
+   "file": "img/ya-kun-kaya-toast-4.jpg",
+   "asset": "",
+   "title": "Loi Ah Koon at his stall counter, with chalked orders on the wood",
+   "maker": "Ya Kun (family archive), via Mothership",
+   "date": "",
+   "holder": "Ya Kun / Mothership",
+   "licence": "© Ya Kun",
+   "rights": "reference",
+   "source": "https://mothership.sg/2021/04/lessons-on-leadership-ya-kun-jesher-loi-adrin-loi-interview",
+   "look": "Chalk marks on the counter top match the brand's story of orders written on the counter he slept on."
+  }
+ ]
+}

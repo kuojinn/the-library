@@ -1,0 +1,262 @@
+<meta charset="utf-8">
+<title>The Library</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research archive for a brand studio
+   IDEA a product manual / spec-sheet binder: each brand is a numbered spec sheet
+   PICTURE index: a wall of spec cards with cover image and sampled palette strip; detail: cover plate + time-scale band
+   COLOUR monochrome paper or black, greys, one accent (--acc, swap for Folklore's chosen accent)
+   TYPE Doto dot-matrix for the wordmark and big numbers, Inter Tight for heads, Inter text, JetBrains Mono labels
+   LAYOUT laptop: header bar, filter row, 3-4 col card grid; detail: plate left, spec right; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#0d0d0d);--card:light-dark(#ffffff,#161616);--ink:light-dark(#0d0d0d,#f2f2f0);--mute:light-dark(#5e5e5a,#a3a39e);--line:light-dark(#d7d7d2,#2c2c2a);--grid:light-dark(#e8e8e4,#1d1d1c);--acc:#ff4a1c;--ok:light-dark(#0d0d0d,#f2f2f0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.mono{font:500 12.5px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.01em}
+.mute{color:var(--mute)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.mark{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.mark b{font:900 26px/1 Doto,"JetBrains Mono",monospace;letter-spacing:.02em}
+.mark span{font:500 12.5px "JetBrains Mono",monospace;color:var(--mute)}
+.spark{width:9px;height:9px;background:var(--acc);display:inline-block;box-shadow:12px 0 0 -3px var(--acc),0 -12px 0 -3px var(--acc)}
+.bar .sp{flex:1}
+input[type=search],select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 12px}
+input[type=search]{width:min(320px,100%)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.intro{padding-block:clamp(28px,4vw,48px) 18px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.intro h1{font:600 clamp(34px,5vw,52px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0}
+.intro p{margin:10px 0 0;max-width:60ch;color:var(--mute)}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.tally div{padding:12px 14px;border-left:1px solid var(--line)}
+.tally div:first-child{border-left:0}
+.tally b{display:block;font:900 34px/1 Doto,monospace}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:18px}
+.chip{font:500 13px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 13px;cursor:pointer;min-height:36px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding-bottom:64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .15s}
+.card:hover,.card:focus-visible{border-color:var(--ink)}
+.card .img{aspect-ratio:4/3;background:var(--grid);position:relative;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:auto 14px 14px;font:900 28px/1.05 Doto,monospace}
+.card .no{position:absolute;left:10px;top:10px;background:var(--bg);color:var(--ink);padding:3px 7px;border-radius:4px}
+.strip{display:flex;height:8px}
+.strip i{flex:1}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font:600 20px/1.15 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:0}
+.card p{margin:0;font-size:14.5px;color:var(--mute)}
+.card .meta{display:flex;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.empty{padding:64px 0;text-align:center;color:var(--mute)}
+/* detail */
+.back{display:inline-flex;align-items:center;gap:6px;margin-block:20px 6px;text-decoration:none}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.lead{position:sticky;top:76px;align-self:start}
+.plate{border-radius:8px;overflow:hidden;background:var(--grid);aspect-ratio:4/3;position:relative}
+.plate img{width:100%;height:100%;object-fit:cover;display:block}
+.plate figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:color-mix(in srgb,#000 62%,transparent);color:#fff}
+.head h1{font:600 clamp(34px,5vw,52px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:8px 0 12px}
+.head .one{font-size:19px;line-height:1.45;margin:0 0 18px}
+.spec{width:100%;border-collapse:collapse;font-size:14.5px}
+.spec th{text-align:left;font:500 12.5px "JetBrains Mono",monospace;color:var(--mute);padding:7px 12px 7px 0;vertical-align:top;width:9.5em;border-top:1px solid var(--line)}
+.spec td{padding:7px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.pal{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.pal div{display:flex;align-items:center;gap:6px;font:500 12px "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:99px;padding:3px 9px 3px 3px}
+.pal i{width:18px;height:18px;border-radius:99px;border:1px solid var(--line)}
+nav.toc{display:flex;gap:6px;flex-wrap:wrap;padding-block:14px;border-bottom:1px solid var(--line)}
+nav.toc a{text-decoration:none;padding:5px 10px;border-radius:4px;border:1px solid var(--line);background:var(--card)}
+section.sec{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;padding-block:32px;border-bottom:1px solid var(--line)}
+.sec>h2{font:600 22px/1.15 "Inter Tight",sans-serif;margin:0;letter-spacing:-.01em}
+.sec>h2 small{display:block;font:500 12.5px "JetBrains Mono",monospace;color:var(--acc);margin-bottom:6px}
+.sec .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.box h3{font:600 16px/1.25 "Inter Tight",sans-serif;margin:0 0 6px}
+.box p{margin:0 0 8px}
+.box p:last-child{margin-bottom:0}
+.gap{border-left:3px solid var(--acc)}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:9px 0;border-top:1px solid var(--line)}
+ul.clean li:first-child{border-top:0;padding-top:0}
+.tag{display:inline-block;font:500 11.5px "JetBrains Mono",monospace;padding:2px 7px;border-radius:4px;border:1px solid var(--line);vertical-align:2px;white-space:nowrap}
+.tag.evidenced{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tag.claimed{border-color:var(--acc);color:var(--acc)}
+.tl{position:relative;margin:4px 0 22px;height:64px}
+.tl .axis{position:absolute;left:0;right:0;top:30px;height:2px;background:var(--ink)}
+.tl .dot{position:absolute;top:24px;width:14px;height:14px;margin-left:-7px;background:var(--acc);border:2px solid var(--bg);border-radius:2px}
+.tl .yr{position:absolute;top:46px;transform:translateX(-50%);white-space:nowrap}
+.tl .end{position:absolute;top:0}
+.rows{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:16px}
+.rows>*{padding:9px 0;border-top:1px solid var(--line)}
+.rows .y{font:900 20px/1.2 Doto,monospace;white-space:nowrap}
+.src{font:500 12px "JetBrains Mono",monospace;color:var(--mute);text-decoration:none;white-space:nowrap}
+.src:hover{color:var(--acc)}
+blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--ink);background:var(--card);border-radius:0 8px 8px 0}
+blockquote p{margin:0 0 6px;font-size:17px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal figure{margin:0;flex:0 0 min(78%,380px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--grid)}
+.gal figcaption{padding:10px 12px;font-size:14px}
+.notes textarea{width:100%;min-height:120px;resize:vertical}
+.notes .row{display:flex;gap:10px;align-items:center;margin-top:8px}
+button.save{font:600 14px Inter,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:6px;padding:10px 16px;cursor:pointer;min-height:44px}
+button.save:disabled{opacity:.4;cursor:default}
+footer{padding-block:28px 48px}
+@media(max-width:820px){.lead{position:static}.intro,.head{grid-template-columns:minmax(0,1fr)}section.sec{grid-template-columns:minmax(0,1fr);gap:12px}.sec .cols{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="band"><div class="wrap bar">
+  <a class="mark" href="#"><i class="spark" aria-hidden="true"></i><b>THE LIBRARY</b><span>Folklore</span></a>
+  <div class="sp"></div>
+  <input type="search" id="q" placeholder="Search brands, sectors, years" aria-label="Search">
+</div></header>
+
+<main id="app" class="band"><div class="wrap"><p class="empty mono">Opening the archive…</p></div></main>
+
+<footer class="band"><div class="wrap mono mute">The Library · Folklore's research archive of Singapore brands. Private study use. Every fact links to its source; images stay with their owners.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'source'}};
+const src=u=>url(u)?`<a class="src" href="${url(u)}" target="_blank" rel="noopener">↗ ${esc(host(u))}</a>`:'';
+const yr=s=>{const m=String(s||'').match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:null};
+let useAssets=false;
+const imgSrc=i=>i&&i.asset&&useAssets?'/_blob/'+encodeURIComponent(i.asset):(i&&i.file&&i.rights==='open'&&!/^https?:|^\/|\.\./.test(i.file)?esc(i.file):'');
+let brands=[],filter='All',query='',db=null,docs={};
+
+function render(){
+  const slug=decodeURIComponent(location.hash.slice(1));
+  const b=brands.find(x=>x.slug===slug);
+  $('#app').innerHTML='<div class="wrap">'+(b?detail(b):index())+'</div>';
+  if(b) wireNotes(b); else wireIndex();
+  if(b) window.scrollTo(0,0);
+}
+
+function sector(b){return (b.basics?.sector||'Other').split(':')[0].trim()}
+function index(){
+  const sectors=['All',...new Set(brands.map(sector))];
+  const q=query.toLowerCase();
+  const list=brands.filter(b=>(filter==='All'||sector(b)===filter)&&(!q||JSON.stringify([b.name,b.oneLine,b.basics]).toLowerCase().includes(q)));
+  const years=brands.map(b=>yr(b.basics?.founded)).filter(Boolean);
+  const span=years.length?Math.min(...years):'–';
+  return `<div class="intro"><div><h1>Singapore brands, on record.</h1><p>History, story, values, promises and where each brand is headed. Researched from primary sources, written for content.</p></div>
+  <div class="tally"><div><b>${brands.length}</b><span class="mono mute">brands</span></div><div><b>${brands.reduce((n,b)=>n+(b.evidence?.sources||[]).length,0)}</b><span class="mono mute">sources</span></div><div><b>${esc(span)}</b><span class="mono mute">earliest start</span></div></div></div>
+  <div class="filters" role="group" aria-label="Sector">${sectors.map(s=>`<button class="chip" aria-pressed="${s===filter}" data-f="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+  ${list.length?`<div class="cards">${list.map(card).join('')}</div>`:`<p class="empty">${brands.length?'No brand matches that search.':'The Library is empty. The first records arrive with the next research run.'}</p>`}`;
+}
+function card(b){
+  const n=String(brands.indexOf(b)+1).padStart(3,'0');
+  const i=(b.images||[]).find(x=>imgSrc(x))||(b.images||[])[0];const s=imgSrc(i);
+  return `<a class="card" href="#${esc(b.slug)}"><div class="img">${s?`<img src="${s}" alt="${esc(i.title)}" loading="lazy">`:`<b class="ph">${esc(b.name)}</b>`}<span class="no mono">№ ${n}</span></div>
+  <div class="strip">${(b.brand?.visual?.colours||[]).map(c=>`<i style="background:${/^#[0-9a-f]{6}$/i.test(c.hex)?c.hex:'transparent'}"></i>`).join('')}</div>
+  <div class="body"><h3>${esc(b.name)}</h3><p>${esc(b.oneLine)}</p><div class="meta mono mute"><span>${esc(yr(b.basics?.founded)||'')}</span><span>${esc(sector(b))}</span></div></div></a>`;
+}
+function wireIndex(){
+  document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{filter=c.dataset.f;render()});
+}
+
+function tag(s){return s?`<span class="tag ${esc(s)}">${esc(s)}</span>`:''}
+function timeline(t){
+  const pts=t.map(e=>({y:yr(e.year),e})).filter(p=>p.y);
+  if(pts.length<2) return '';
+  const a=Math.min(...pts.map(p=>p.y)),z=Math.max(new Date().getFullYear(),...pts.map(p=>p.y));
+  const pos=y=>((y-a)/(z-a||1)*100).toFixed(2);
+  const lab=[a,z];
+  return `<div class="tl" aria-hidden="true"><div class="axis"></div>${pts.map(p=>`<i class="dot" style="left:${pos(p.y)}%" title="${esc(p.e.year)}"></i>`).join('')}
+  <span class="yr mono" style="left:0;transform:none">${a}</span><span class="yr mono" style="right:0;left:auto;transform:none">${z}</span></div>`;
+}
+function detail(b){
+  const B=b.basics||{},H=b.history||{},S=b.story||{},R=b.brand||{},F=b.future||{},C=b.content||{},E=b.evidence||{};
+  const im=b.images||[];const i0=im.find(x=>imgSrc(x))||im[0];const s0=imgSrc(i0);
+  const spec=[['Founded',B.founded],['Founders',(B.founders||[]).map(f=>f.name+(f.role&&f.role!=='founder'?' ('+f.role+')':'')).join(', ')],['Led by',B.ledBy],['Sector',B.sector],['Home base',B.neighbourhood],['Scale',B.outlets],['Ownership',B.ownership],['Registered',[B.legalName,B.uen].filter(Boolean).join(' · ')]].filter(r=>r[1]);
+  const links=[B.website&&{label:'Website',url:B.website},...(B.socials||[])].filter(Boolean);
+  return `<a class="back mono" href="#">← All brands</a>
+  <div class="head"><div class="lead"><figure class="plate" style="margin:0">${s0?`<img src="${s0}" alt="${esc(i0.title)}"><figcaption class="mono">${esc(i0.title)}</figcaption>`:''}</figure>
+  <div class="pal">${(R.visual?.colours||[]).map(c=>`<div><i style="background:${/^#[0-9a-f]{6}$/i.test(c.hex)?c.hex:'transparent'}"></i>${esc(c.hex)} ${esc(c.name)}</div>`).join('')}</div></div>
+  <div><span class="mono mute">№ ${String(brands.indexOf(b)+1).padStart(3,'0')} · added ${esc(b.added)} · checked ${esc(E.lastChecked)} · confidence ${esc(E.confidence)}</span>
+  <h1>${esc(b.name)}</h1><p class="one">${esc(b.oneLine)}</p>
+  <table class="spec"><tbody>${spec.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join('')}
+  ${links.length?`<tr><th>Links</th><td>${links.map(l=>url(l.url)?`<a href="${url(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`:'').join(' · ')}</td></tr>`:''}</tbody></table></div></div>
+  <nav class="toc mono">${['History','Story','Brand','Future','Content','Images','Evidence','Notes'].map((t,i)=>`<a href="#${esc(b.slug)}" data-go="s${i+1}">${String(i+1).padStart(2,'0')} ${t}</a>`).join('')}</nav>
+
+  <section class="sec" id="s1"><h2><small>01</small>History</h2><div>
+   <p style="margin-top:0">${esc(H.origin)}</p>${timeline(H.timeline||[])}
+   <div class="rows">${(H.timeline||[]).map(e=>`<span class="y">${esc(e.year)}</span><span>${esc(e.event)} ${src(e.source)}</span>`).join('')}</div>
+   <div class="cols" style="margin-top:18px"><div class="box"><h3>Pivots and handovers</h3><p>${esc(H.pivots)}</p></div>
+   <div class="box"><h3>Recognition</h3><ul class="clean">${(H.recognition||[]).map(r=>`<li>${esc(r.what)} <span class="mono mute">${esc(r.year)}</span> ${src(r.source)}</li>`).join('')||'<li class="mute">None recorded.</li>'}</ul></div></div></div></section>
+
+  <section class="sec" id="s2"><h2><small>02</small>Story</h2><div>
+   <div class="cols"><div class="box"><h3>As they tell it</h3><p>${esc(S.asTold)}</p></div><div class="box"><h3>On the record</h3><p>${esc(S.onRecord)}</p></div></div>
+   <div class="box gap" style="margin-top:18px"><h3>The gap</h3><p>${esc(S.gap)}</p></div>
+   <div class="cols" style="margin-top:18px"><div class="box"><h3>Signatures</h3><ul class="clean">${(S.signatures||[]).map(x=>`<li><b>${esc(x.name)}.</b> ${esc(x.why)}</li>`).join('')}</ul></div>
+   <div class="box"><h3>Place</h3><p>${esc(S.place)}</p><h3 style="margin-top:14px">Words from their world</h3><ul class="clean">${(S.language||[]).map(x=>`<li><b>${esc(x.term)}</b>: ${esc(x.meaning)}</li>`).join('')}</ul></div></div>
+   <div style="display:grid;gap:12px;margin-top:18px">${(S.quotes||[]).map(x=>`<blockquote><p>“${esc(x.quote)}”</p><span class="mono mute">${esc(x.who)}</span> ${src(x.source)}</blockquote>`).join('')}</div></div></section>
+
+  <section class="sec" id="s3"><h2><small>03</small>Brand</h2><div>
+   <div class="cols"><div class="box"><h3>Purpose ${tag(R.purpose?.status)}</h3><p>${esc(R.purpose?.text)} ${src(R.purpose?.source)}</p></div>
+   <div class="box"><h3>Promise ${tag(R.promise?.status)}</h3><p>${esc(R.promise?.text)} ${src(R.promise?.source)}</p><p class="mute">${esc(R.promise?.proof)}</p></div></div>
+   <div class="box" style="margin-top:18px"><h3>Values</h3><ul class="clean">${(R.values||[]).map(v=>`<li><b>${esc(v.value)}</b> ${tag(v.status)}${v.inTheirWords?`<br><i>“${esc(v.inTheirWords)}”</i> ${src(v.source)}`:''}<br><span class="mute">${esc(v.evidence)}</span></li>`).join('')}</ul></div>
+   <div class="cols" style="margin-top:18px"><div class="box"><h3>Audience</h3><p>${esc(R.audience)}</p><h3 style="margin-top:14px">Positioning</h3><p>${esc(R.positioning)}</p></div>
+   <div class="box"><h3>Voice</h3><p>${esc(R.voice?.description)}</p><ul class="clean">${(R.voice?.samples||[]).map(x=>`<li>“${esc(x)}”</li>`).join('')}</ul></div></div>
+   <div class="box" style="margin-top:18px"><h3>Visual identity</h3><p>${esc(R.visual?.description)}</p><p><b>Logo.</b> ${esc(R.visual?.logo)}</p><p><b>Type.</b> ${esc(R.visual?.type)}</p></div></div></section>
+
+  <section class="sec" id="s4"><h2><small>04</small>Where they're headed</h2><div>
+   <div class="rows">${(F.stated||[]).map(x=>`<span class="y">${esc(x.year)}</span><span>${esc(x.plan)} ${src(x.source)}</span>`).join('')}</div>
+   <div class="cols" style="margin-top:18px"><div class="box"><h3>Tensions</h3><ul class="clean">${(F.tensions||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+   <div class="box gap"><h3>Folklore's read</h3><p>${esc(F.ourRead)}</p></div></div></div></section>
+
+  <section class="sec" id="s5"><h2><small>05</small>Content angles</h2><div>
+   <div class="box"><h3>Hooks</h3><ul class="clean">${(C.hooks||[]).map(x=>`<li><b>${esc(x.hook)}</b><br><span class="mute">${esc(x.angle)}</span></li>`).join('')}</ul></div>
+   <div class="cols" style="margin-top:18px"><div class="box"><h3>Pillars</h3><ul class="clean">${(C.pillars||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3 style="margin-top:14px">Formats</h3><ul class="clean">${(C.formats||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+   <div class="box"><h3>Calendar</h3><ul class="clean">${(C.calendar||[]).map(x=>`<li><b>${esc(x.moment)}.</b> ${esc(x.idea)}</li>`).join('')}</ul><h3 style="margin-top:14px">Handle with care</h3><ul class="clean">${(C.care||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div></div></section>
+
+  <section class="sec" id="s6"><h2><small>06</small>Images</h2><div class="gal">${im.map(i=>`<figure>${imgSrc(i)?`<img src="${imgSrc(i)}" alt="${esc(i.title)}" loading="lazy">`:''}<figcaption><b>${esc(i.title)}</b><br><span class="mute">${esc(i.look)}</span><br><span class="mono mute">${esc([i.maker,i.date,i.licence].filter(Boolean).join(' · '))}</span> ${src(i.source)}</figcaption></figure>`).join('')}</div></section>
+
+  <section class="sec" id="s7"><h2><small>07</small>Evidence</h2><div class="cols"><div class="box"><h3>Sources</h3><ul class="clean">${(E.sources||[]).map(x=>`<li>${url(x.url)?`<a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>`:esc(x.label)} <span class="tag">${esc(x.type)}</span></li>`).join('')}</ul></div>
+   <div class="box"><h3>Open questions</h3><ul class="clean">${(E.openQuestions||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div></section>
+
+  <section class="sec notes" id="s8"><h2><small>08</small>Notes</h2><div><textarea id="notes" placeholder="Your notes on this brand: ideas, contacts made, what to pitch.">${esc(docs[b.slug]?.notes||'')}</textarea>
+   <div class="row"><button class="save" id="saveN" ${db?'':'disabled'}>Save notes</button><span class="mono mute" id="nmsg">${db?'':'Notes save inside the Claude version of The Library.'}</span></div></div></section>`;
+}
+function wireNotes(b){
+  document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
+  const btn=$('#saveN');if(!btn||!db)return;
+  btn.onclick=async()=>{btn.disabled=true;$('#nmsg').textContent='Saving…';
+    try{await db.doc('brands/'+b.slug).update({notes:$('#notes').value});$('#nmsg').textContent='Saved.'}
+    catch(e){$('#nmsg').textContent=e&&e.code==='invalid_argument'?'Only editors can save notes.':'Could not save. Try again.'}
+    btn.disabled=false};
+}
+
+$('#q').addEventListener('input',e=>{query=e.target.value;if(location.hash.length>1)location.hash='';else render()});
+addEventListener('hashchange',render);
+const set=list=>{brands=list.sort((a,b)=>String(a.added).localeCompare(String(b.added))||a.name.localeCompare(b.name));render()};
+
+async function fromFiles(){
+  try{const r=await fetch('brands/index.json');const slugs=await r.json();
+    set((await Promise.all(slugs.map(s=>fetch('brands/'+encodeURIComponent(s)+'.json').then(r=>r.json()).catch(()=>null)))).filter(Boolean));
+  }catch(e){$('#app').innerHTML='<div class="wrap"><p class="empty">Could not load the brand files.</p></div>'}
+}
+(async()=>{
+  if(!window.claude){fromFiles();return}
+  db=await window.claude.use('db');
+  if(!db){fromFiles();return}
+  useAssets=true;
+  db.collection('brands').onSnapshot(snap=>{
+    docs={};const list=[];
+    snap.docs.forEach(d=>{const x=d.data();if(x&&x.data){docs[d.id]=x;list.push({...x.data,slug:d.id,added:x.added||x.data.added})}});
+    if(document.activeElement?.id==='notes'){brands=list;return}
+    set(list);
+  },()=>{$('#app').innerHTML='<div class="wrap"><p class="empty">The archive is unavailable right now.</p></div>'});
+})();
+}
+</script>
