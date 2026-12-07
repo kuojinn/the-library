@@ -1,0 +1,472 @@
+{
+ "slug": "razer",
+ "name": "Razer",
+ "added": "2026-12-08",
+ "updated": "2026-12-08",
+ "oneLine": "Gaming hardware and software company co-founded by a Singaporean lawyer in 2005, now run from a green-lit tower at one-north.",
+ "basics": {
+  "legalName": "Razer Inc.",
+  "uen": "",
+  "founded": "2005 (the Razer brand began in 1998 at kärna LLC in San Diego, California)",
+  "founders": [
+   {
+    "name": "Min-Liang Tan",
+    "role": "co-founder, CEO"
+   },
+   {
+    "name": "Robert Krakoff",
+    "role": "co-founder, later President Emeritus (died 2022)"
+   }
+  ],
+  "ledBy": "Min-Liang Tan, co-founder and CEO",
+  "sector": "Design and retail: consumer tech (gaming peripherals, laptops, software and payment services)",
+  "neighbourhood": "one-north, Queenstown, Singapore (Southeast Asia headquarters since 2021); dual headquarters with Irvine, California",
+  "outlets": "Dual headquarters in Irvine and Singapore, regional headquarters in Hamburg and Shanghai, 19 offices worldwide (About page, 2026); Singapore's first RazerStore and the RazerCafe sit in the one-north building (opened 2021)",
+  "ownership": "founder-led",
+  "website": "https://www.razer.com",
+  "socials": [
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/razer/"
+   },
+   {
+    "label": "TikTok",
+    "url": "https://www.tiktok.com/@razer"
+   },
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/razer"
+   },
+   {
+    "label": "Discord",
+    "url": "https://discord.com/invite/razer"
+   }
+  ]
+ },
+ "history": {
+  "origin": "Razer began in 1998 as a San Diego subsidiary of kärna LLC, set up to sell one high-end gaming mouse, the Boomslang. Kärna went bankrupt in 2001. In 2005 Min-Liang Tan, a Singaporean law graduate of NUS who had worked as a lawyer, and Robert Krakoff, known to fans as 'RazerGuy', took over the brand and refounded the company. They set up dual headquarters in San Diego and Singapore. Singapore's Deputy Prime Minister later said Razer started with money from 15 angel investors, mainly from Singapore and the region.",
+  "timeline": [
+   {
+    "year": "1998",
+    "event": "Razer starts as a San Diego subsidiary of kärna LLC to make the Boomslang gaming mouse; kärna is shut down in 2001 after bankruptcy.",
+    "source": "https://en.wikipedia.org/wiki/Razer_Inc."
+   },
+   {
+    "year": "2005",
+    "event": "Min-Liang Tan and Robert Krakoff found Razer, with dual headquarters in San Diego and Singapore.",
+    "source": "https://www.razer.com/sg-en/about-razer"
+   },
+   {
+    "year": "2006",
+    "event": "The DeathAdder mouse launches; Razer calls it the bestselling gaming mouse in the world.",
+    "source": "https://www.razer.com/sg-en/about-razer"
+   },
+   {
+    "year": "2016",
+    "event": "Razer buys THX Ltd., the audio certification company, from Singapore's Creative Technology.",
+    "source": "https://en.wikipedia.org/wiki/Razer_Inc."
+   },
+   {
+    "year": "2017",
+    "event": "Lists on the Hong Kong Stock Exchange on 14 November under stock code 1337, gamer slang for 'leet'.",
+    "source": "https://en.wikipedia.org/wiki/Razer_Inc."
+   },
+   {
+    "year": "2019",
+    "event": "Breaks ground on 22 February for a S$100 million, seven-storey Southeast Asia headquarters at one-north, sized for 1,000+ staff.",
+    "source": "https://www.edb.gov.sg/en/news-and-insights/gaming-giant-razer-to-build-s100mil-se-asia-headquarters-at-one-north"
+   },
+   {
+    "year": "2021",
+    "event": "Opens the one-north headquarters on 26 October with DPM Heng Swee Keat, plus Singapore's first RazerStore and a RazerCafe with a robotic barista arm.",
+    "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters"
+   },
+   {
+    "year": "2022",
+    "event": "94.74% of disinterested shareholders vote to take Razer private at HK$2.82 a share; it delists from Hong Kong in May.",
+    "source": "https://vulcanpost.com/786487/shareholders-approve-razer-privatisation-deal-singapore"
+   },
+   {
+    "year": "2025",
+    "event": "Launches an AI Center of Excellence in Singapore, the first of three global AI hubs, with 150 AI roles to fill.",
+    "source": "https://www.razer.com/newsroom/company-news/razer-accelerates-ai-investments-with-flagship-ai-center-of-excellence-in-singapore"
+   },
+   {
+    "year": "2026",
+    "event": "Acquires the assets of StreamElements, a cloud platform for live streamers, on 31 July.",
+    "source": "https://www.razer.com/newsroom/company-news/streamelements-acquisition"
+   }
+  ],
+  "pivots": "Razer has been rebuilt more than once. The first company died in 2001; the brand was bought back and relaunched in 2005. It grew from mice into laptops, phones, chairs and payments (Razer Gold, Razer Pay), then shut Razer Pay in 2021. It went public in Hong Kong in 2017 and private again in 2022. Since 2025 its stated push is AI tools for game makers and services for streamers.",
+  "recognition": [
+   {
+    "what": "Best of CES award, tenth consecutive year",
+    "year": "2022",
+    "source": "https://www.razer.com/sg-en/about-razer"
+   },
+   {
+    "what": "46 awards at CES 2023, including 8 'Best of CES 2023' awards for the Kiyo Pro Ultra webcam",
+    "year": "2023",
+    "source": "https://www.razer.com/sg-en/about-razer"
+   }
+  ]
+ },
+ "story": {
+  "asTold": "Razer tells its story as a run of firsts. Its 20th anniversary page starts before the company: the Boomslang, 'the first-ever gaming mouse', made by kärna 'with input from Min-Liang Tan and Robert \"RazerGuy\" Krakoff'. Incorporation in 2005 'marked a new chapter', 'solidified by Razer's motto: \"For Gamers. By Gamers.\"' Each year after that is a first: the first RGB mouse mat, the thinnest gaming laptop, the first left-handed gaming mouse.",
+  "onRecord": "Independent records show a company that failed once, was refounded with outside money and grew through deals. Kärna went bankrupt in 2001. Razer raised almost US$200 million before listing, per DPM Heng in 2021. It bought THX from Creative Technology in 2016, listed in 2017 and went private in 2022, valued at about US$3.17 billion. Tan and director Lim Kaling owned nearly 57%. Revenue was US$1.6 billion in 2021.",
+  "gap": "The told story skips the 2001 bankruptcy and files the Boomslang under '~2005' when the brand began with it in 1998. It calls Razer 'dual headquartered' in Irvine and Singapore, while Singapore's government speaks of 'strong Singapore roots'. Which home Razer claims shifts with the audience. That tension is the Singapore story.",
+  "signatures": [
+   {
+    "name": "The triple-headed snake",
+    "why": "Razer calls it 'one of the most recognized logos in the global gaming and esports communities'; it glows green on the top of the one-north tower."
+   },
+   {
+    "name": "Razer green on black",
+    "why": "Acid green lines on black run from the product lighting to the headquarters façade, which Razer calls a tribute to its own look."
+   },
+   {
+    "name": "The DeathAdder mouse",
+    "why": "Launched in 2006 and sold over 20 million units by June 2024, its best-selling mouse line."
+   },
+   {
+    "name": "Venomous product names",
+    "why": "Mice are named after snakes, keyboards after spiders, audio after sea creatures: Boomslang, DeathAdder, BlackWidow, Kraken."
+   },
+   {
+    "name": "Stock code 1337",
+    "why": "Its Hong Kong ticker spelt 'leet', gamer slang for elite."
+   }
+  ],
+  "place": "The Southeast Asia headquarters at one-north is a seven-storey black glass building with 19,300 square metres of offices, R&D labs and design studios. Green LED lines streak across the façade and the snake logo glows at the top. The ground floor holds Singapore's first RazerStore and the RazerCafe, open to the public since 28 October 2021.",
+  "language": [
+   {
+    "term": "For Gamers. By Gamers.",
+    "meaning": "Razer's trademarked motto, printed in the footer of every page of its site."
+   },
+   {
+    "term": "1337 / leet",
+    "meaning": "Gamer slang for 'elite'; chosen as Razer's Hong Kong stock code."
+   },
+   {
+    "term": "Chroma",
+    "meaning": "Razer's RGB lighting system, also used on the outside of its headquarters."
+   },
+   {
+    "term": "Team Razer",
+    "meaning": "The banner for esports athletes and teams Razer sponsors."
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "The new regional hub represents everything that Razer stands for, from innovation, to design, to sustainability, and will not only be home to Razer’s growing staff, but to up-and-coming entrepreneurs, and even gamers looking for a place to train and learn as well.",
+    "who": "Min-Liang Tan, co-founder and CEO",
+    "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters"
+   },
+   {
+    "quote": "Razer has come a long way since your founding in 2005. While you are a global company, the company has strong Singapore roots.",
+    "who": "Heng Swee Keat, Deputy Prime Minister, at the headquarters opening",
+    "source": "https://www.pmo.gov.sg/newsroom/dpm-heng-swee-keat-at-razer-southeast-asia-hq-opening-ceremony/"
+   },
+   {
+    "quote": "We look forward to developing our ecosystem of hardware, software and services in our next phase as a private company",
+    "who": "Min-Liang Tan, co-founder and CEO, on the 2022 privatisation",
+    "source": "https://vulcanpost.com/786487/shareholders-approve-razer-privatisation-deal-singapore"
+   }
+  ]
+ },
+ "brand": {
+  "purpose": {
+   "text": "To build gear, software and services for gamers, designed by people who play.",
+   "source": "https://www.razer.com/campaigns/20th-anniversary",
+   "status": "inferred"
+  },
+  "values": [
+   {
+    "value": "Made by gamers",
+    "inTheirWords": "For Gamers. By Gamers.",
+    "source": "https://www.razer.com/sg-en/about-razer",
+    "evidence": "Team Razer esports sponsorship since the mid-2000s and a Content Creator Program with tens of thousands of creators (2024).",
+    "status": "claimed"
+   },
+   {
+    "value": "Be first",
+    "inTheirWords": "A Legacy of Firsts in Gaming",
+    "source": "https://www.razer.com/campaigns/20th-anniversary",
+    "evidence": "Over 1,200 patents and patent applications and about 8% of revenue spent on R&D, per DPM Heng in 2021.",
+    "status": "evidenced"
+   },
+   {
+    "value": "Design as a signature",
+    "inTheirWords": "",
+    "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters",
+    "evidence": "The same black-and-green language runs from mice to laptops to a seven-storey building.",
+    "status": "inferred"
+   },
+   {
+    "value": "Sustainability",
+    "inTheirWords": "#GoGreenWithRazer",
+    "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters",
+    "evidence": "Headquarters holds BCA Green Mark Gold PLUS; but an FTC settlement in 2024-25 over Zephyr mask claims dents trust in its claims.",
+    "status": "claimed"
+   }
+  ],
+  "promise": {
+   "text": "The best performance gear for people who game seriously.",
+   "source": "https://www.razer.com/sg-en/about-razer",
+   "proof": "Repeated CES awards and 20 million DeathAdders sold support it; the FTC's US$1.1 million Zephyr mask refund order shows the promise has slipped outside its core.",
+   "status": "claimed"
+  },
+  "audience": "PC and console gamers, esports players and streamers, from teenagers to working adults. Razer Gold and Razer Silver target 'gamers, youth, millennials and Gen Z'. In Singapore it also courts engineers and AI talent through hiring drives.",
+  "positioning": "Premium gaming brand against Logitech G, Corsair and SteelSeries in peripherals, and against ASUS ROG and Alienware in laptops. It wins on design identity and ecosystem (Synapse, Chroma, Gold) more than on price.",
+  "voice": {
+   "description": "Bold, superlative and insider. Short claims stacked with 'world's first' and 'world's most'. Gamer slang sits beside corporate language about ecosystems and roadmaps.",
+   "samples": [
+    "For Gamers. By Gamers.",
+    "Razer™ is the world’s leading lifestyle brand made For Gamers. By Gamers.",
+    "We’re just getting started."
+   ]
+  },
+  "visual": {
+   "description": "Black grounds, one acid green, and a three-headed snake. The wordmark is set in wide capitals with the E drawn as three bars (RAZΞR). Stores are black boxes with green light strips under the counters. The one-north headquarters turns the look into architecture: black glass, green lines tracing the floors like circuit traces, and the snake lit at the top.",
+   "colours": [
+    {
+     "hex": "#000000",
+     "name": "Razer black (anniversary emblem ground)"
+    },
+    {
+     "hex": "#00cb00",
+     "name": "Razer green (sampled from the 20th anniversary emblem)"
+    },
+    {
+     "hex": "#19b876",
+     "name": "Façade green (LED lines on the one-north HQ at dusk)"
+    },
+    {
+     "hex": "#086709",
+     "name": "Deep green (emblem shadow)"
+    },
+    {
+     "hex": "#161819",
+     "name": "Store fascia black (Dadeland Mall RazerStore)"
+    }
+   ],
+   "type": "A wide, geometric sans wordmark in capitals with a stylised three-bar E; product names in bold condensed capitals.",
+   "logo": "A triple-headed snake coiled in a triangle, usually green on black, used alone or beside the RAZΞR wordmark. The 20th anniversary emblem rings it with 'For Gamers. By Gamers.' and '2005 2025'."
+  }
+ },
+ "future": {
+  "stated": [
+   {
+    "plan": "Build three global AI Centers of Excellence, starting in Singapore with 150 AI roles, then Europe and the US.",
+    "year": "2025",
+    "source": "https://www.razer.com/newsroom/company-news/razer-accelerates-ai-investments-with-flagship-ai-center-of-excellence-in-singapore"
+   },
+   {
+    "plan": "Keep StreamElements running unchanged for creators while investing in its growth.",
+    "year": "2026",
+    "source": "https://www.razer.com/newsroom/company-news/streamelements-acquisition"
+   },
+   {
+    "plan": "Grow Singapore headcount from 600 to 1,000 at the one-north headquarters.",
+    "year": "2021",
+    "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters"
+   }
+  ],
+  "tensions": [
+   "US tariffs: Razer paused US laptop sales on 2 April 2025.",
+   "Trust in claims after the FTC Zephyr mask settlement.",
+   "Backlash in October 2025 over a TikTok ad seen as misogynistic.",
+   "Dual-HQ identity: global brand, Singapore roots, US marketing."
+  ],
+  "ourRead": "Our view: Razer is Singapore's clearest proof that a design-led consumer brand can scale worldwide from here. Its own telling leans American and global. The untold version is local: a lawyer, 15 angels, a failed predecessor, and a green tower in one-north. For Folklore, Razer is a reference case for founders who want a signature colour and a motto that outlive any product."
+ },
+ "content": {
+  "hooks": [
+   {
+    "hook": "The company that died before it was born",
+    "angle": "Kärna's 2001 bankruptcy and the 2005 refounding is a comeback few Razer fans know."
+   },
+   {
+    "hook": "A lawyer, 15 angels and a mouse",
+    "angle": "DPM Heng's speech gives the Singapore funding story in plain numbers."
+   },
+   {
+    "hook": "One green, one snake, seven storeys",
+    "angle": "The one-north building is a brand system made physical, easy to film at dusk."
+   },
+   {
+    "hook": "Why the stock code was 1337",
+    "angle": "A ticker chosen as an in-joke shows how far insider voice can go."
+   },
+   {
+    "hook": "Ninety-five per cent said goodbye to the market",
+    "angle": "Going public and private in five years is a clear lesson in founder control."
+   }
+  ],
+  "pillars": [
+   "Founding and refounding: the Singapore story behind a global brand",
+   "Brand system: how one colour and one mark scale from a mouse to a building",
+   "Founder control: listing, delisting and what it means for a brand"
+  ],
+  "formats": [
+   "45s vertical film: the one-north façade lighting up at dusk, with the timeline as captions",
+   "Carousel: 10 slides, 1998 to 2026, one fact per slide",
+   "Swatch study: Razer green against five other Singapore brand colours",
+   "Short essay for Folklore's journal: what a small brand can borrow from Razer's motto"
+  ],
+  "calendar": [
+   {
+    "moment": "CES, early January",
+    "idea": "Recap Razer's Best of CES run as a lesson in launching at one event every year."
+   },
+   {
+    "moment": "Hong Kong listing anniversary, 14 November",
+    "idea": "The 1337 story and the round trip to private."
+   },
+   {
+    "moment": "Headquarters anniversary, 26 October",
+    "idea": "A walk-through of one-north as brand architecture."
+   },
+   {
+    "moment": "National Day, 9 August",
+    "idea": "Razer among Singapore-born brands that went global."
+   }
+  ],
+  "care": [
+   "Razer's snake logo and RAZΞR wordmark are trademarks: show them only in reportage, never in Folklore's own designs.",
+   "Robert Krakoff died in 2022; mention him only in his founding role, with no speculation.",
+   "Handle the Zephyr FTC case and the 2025 ad backlash as reported facts, not opinion.",
+   "Do not imply any endorsement by Razer or its founders."
+  ]
+ },
+ "evidence": {
+  "sources": [
+   {
+    "label": "Razer: About Razer",
+    "url": "https://www.razer.com/sg-en/about-razer",
+    "type": "primary"
+   },
+   {
+    "label": "Razer: 20th Anniversary, A Legacy of Firsts",
+    "url": "https://www.razer.com/campaigns/20th-anniversary",
+    "type": "primary"
+   },
+   {
+    "label": "Razer Newsroom: Razer officially opens its new Southeast Asia HQ (26 Oct 2021)",
+    "url": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters",
+    "type": "primary"
+   },
+   {
+    "label": "Razer Newsroom: AI Center of Excellence in Singapore (4 Aug 2025)",
+    "url": "https://www.razer.com/newsroom/company-news/razer-accelerates-ai-investments-with-flagship-ai-center-of-excellence-in-singapore",
+    "type": "primary"
+   },
+   {
+    "label": "Razer Newsroom: StreamElements acquisition (31 Jul 2026)",
+    "url": "https://www.razer.com/newsroom/company-news/streamelements-acquisition",
+    "type": "primary"
+   },
+   {
+    "label": "Prime Minister's Office: DPM Heng Swee Keat at Razer SEA HQ opening (26 Oct 2021)",
+    "url": "https://www.pmo.gov.sg/newsroom/dpm-heng-swee-keat-at-razer-southeast-asia-hq-opening-ceremony/",
+    "type": "primary"
+   },
+   {
+    "label": "EDB: Razer to build S$100 million SEA HQ at one-north (22 Feb 2019)",
+    "url": "https://www.edb.gov.sg/en/news-and-insights/gaming-giant-razer-to-build-s100mil-se-asia-headquarters-at-one-north",
+    "type": "primary"
+   },
+   {
+    "label": "Mothership: Razer opens new regional HQ in one-north (27 Oct 2021)",
+    "url": "https://mothership.sg/2021/10/razer-new-headquarters-singapore-headcount-1000/",
+    "type": "secondary"
+   },
+   {
+    "label": "Vulcan Post: Razer to delist in May 2022 (27 Apr 2022)",
+    "url": "https://vulcanpost.com/786487/shareholders-approve-razer-privatisation-deal-singapore",
+    "type": "secondary"
+   },
+   {
+    "label": "Wikipedia: Razer Inc.",
+    "url": "https://en.wikipedia.org/wiki/Razer_Inc.",
+    "type": "secondary"
+   },
+   {
+    "label": "Wikipedia: Min-Liang Tan",
+    "url": "https://en.wikipedia.org/wiki/Min-Liang_Tan",
+    "type": "secondary"
+   }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-12-08",
+  "openQuestions": [
+   "What is the registered Singapore entity and UEN behind the one-north headquarters? (Razer Inc. is not on ACRA under that name in sources we read.)",
+   "When exactly did the Boomslang ship? Razer's page says '~2005'; Wikipedia says 1998.",
+   "How many staff are in Singapore today, against the 1,000 target set in 2021?",
+   "Has Razer published current revenue since going private in 2022?",
+   "Where is the global headquarters in practice: Irvine or Singapore?"
+  ]
+ },
+ "images": [
+  {
+   "file": "img/razer-1.jpg",
+   "asset": "",
+   "title": "Razer Southeast Asia headquarters at one-north, Singapore, lit green at dusk",
+   "maker": "Ertyea (Wikimedia Commons)",
+   "date": "2021-03-26",
+   "holder": "Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "rights": "open",
+   "source": "https://commons.wikimedia.org/wiki/File:RazerHQSG.png",
+   "look": "Green LED lines trace every floor like circuit lines, with the snake logo glowing at the top."
+  },
+  {
+   "file": "img/razer-2.jpg",
+   "asset": "",
+   "title": "RazerStore shopfront at Dadeland Mall, Miami",
+   "maker": "Phillip Pessar",
+   "date": "2023-02-26",
+   "holder": "Wikimedia Commons (via Flickr)",
+   "licence": "CC BY 2.0",
+   "rights": "open",
+   "source": "https://commons.wikimedia.org/wiki/File:Razer_Dadeland_Mall,_Miami_Florida,_February_2023_-_Shop_Exterior.jpg",
+   "look": "A black box with one green wordmark, 'For Gamers. By Gamers.' on the glass and green strips under the counters."
+  },
+  {
+   "file": "img/razer-3.jpg",
+   "asset": "",
+   "title": "Razer DeathAdder Elite gaming mouse",
+   "maker": "D-Kuru (Wikimedia Commons)",
+   "date": "2018-12-25",
+   "holder": "Wikimedia Commons",
+   "licence": "CC BY-SA 3.0 AT",
+   "rights": "open",
+   "source": "https://commons.wikimedia.org/wiki/File:Razer_DeathAdder_Elite-front_oblique-ar_16to10-fs_PNr%C2%B00465.jpg",
+   "look": "The right-handed curved shell that has stayed nearly unchanged since 2006."
+  },
+  {
+   "file": "",
+   "asset": "",
+   "title": "Min-Liang Tan and DPM Heng Swee Keat at the one-north headquarters opening, 2021",
+   "maker": "Razer",
+   "date": "2021-10-26",
+   "holder": "Razer Newsroom",
+   "licence": "© Razer",
+   "rights": "reference",
+   "source": "https://www.razer.com/newsroom/company-news/razer-officially-opens-its-new-southeast-asia-headquarters",
+   "look": "A masked fist bump under the green-lined tower: a pandemic-era opening and a state-backed welcome in one frame."
+  },
+  {
+   "file": "",
+   "asset": "",
+   "title": "Razer 20th anniversary emblem, 2005 to 2025",
+   "maker": "Razer",
+   "date": "2025",
+   "holder": "Razer website",
+   "licence": "© Razer",
+   "rights": "reference",
+   "source": "https://www.razer.com/campaigns/20th-anniversary",
+   "look": "The snake ringed by the motto, set against a glowing green '20': the whole brand system in one badge."
+  }
+ ]
+}
