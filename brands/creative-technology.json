@@ -1,0 +1,470 @@
+{
+  "slug": "creative-technology",
+  "name": "Creative Technology",
+  "added": "2026-12-09",
+  "updated": "2026-12-09",
+  "oneLine": "The Singapore company that began as a Chinatown repair shop in 1981 and gave the PC its voice with Sound Blaster.",
+  "basics": {
+    "legalName": "Creative Technology Ltd",
+    "uen": "",
+    "founded": "1981 (incorporated as a limited company on 18 July 1983)",
+    "founders": [
+      {
+        "name": "Sim Wong Hoo",
+        "role": "founder, chairman and CEO until 2023 (died 2023)"
+      },
+      {
+        "name": "Ng Kai Wa",
+        "role": "co-founder, led research and development; left as CTO in 1995"
+      },
+      {
+        "name": "Chay Kwong Soon",
+        "role": "co-founder, ran administration and marketing; left as president and COO in 1996"
+      }
+    ],
+    "ledBy": "Sim Li Ern, CEO since January 2026 (nephew of the founder; with the company since 2002)",
+    "sector": "Design and retail: consumer tech (sound cards, speakers, headphones, webcams and audio software)",
+    "neighbourhood": "Began as a computer repair shop at Pearl's Centre, Chinatown; head office now at Creative Resource, International Business Park, Jurong East",
+    "outlets": "Over 280 employees worldwide, products sold in 65 countries, more than 400 million Sound Blasters sold (company figures, 2026); online store plus retail partners",
+    "ownership": "listed",
+    "website": "https://sg.creative.com",
+    "socials": []
+  },
+  "history": {
+    "origin": "Sim Wong Hoo founded Creative in 1981, funded by his own savings. He started with Ng Kai Wa, a childhood friend and Ngee Ann Polytechnic schoolmate, and Chay Kwong Soon joined as the third co-founder. The business opened as a computer repair shop in Pearl's Centre in Chinatown. It soon moved into making its own hardware: a memory board for the Apple II, then in 1984 the Cubic 99, the first personal computer designed and made in Singapore. Its stated aim was to design, manufacture and distribute products for personal computers.",
+    "timeline": [
+      {
+        "year": "1981",
+        "event": "Sim Wong Hoo and Ng Kai Wa start Creative as a computer repair shop at Pearl's Centre in Chinatown.",
+        "source": "https://asianews.network/?p=79273"
+      },
+      {
+        "year": "1984",
+        "event": "Creative launches the Cubic 99, the first PC designed and produced in Singapore.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1200_2010-07-23.html"
+      },
+      {
+        "year": "1987",
+        "event": "Creative releases the Creative Music System sound card, its first step into PC audio.",
+        "source": "https://sg.creative.com/corporate/ourstory"
+      },
+      {
+        "year": "1989",
+        "event": "Sound Blaster launches at Comdex in the United States; six months later it ships 10,000 units a month.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1200_2010-07-23.html"
+      },
+      {
+        "year": "1992",
+        "event": "Creative lists on Nasdaq, the first Singapore company to do so; the IPO sells 4.8 million shares at US$12.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1200_2010-07-23.html"
+      },
+      {
+        "year": "1999",
+        "event": "Creative releases the Nomad, an early digital music player, two years before Apple's iPod.",
+        "source": "https://asianews.network/?p=79273"
+      },
+      {
+        "year": "2006",
+        "event": "Apple pays Creative US$100 million for a licence to its Zen player patent, ending five lawsuits.",
+        "source": "https://www.apple.com/newsroom/2006/08/23Apple-Creative-Announce-Broad-Settlement-Ending-Legal-Disputes-Between-the-Companies/"
+      },
+      {
+        "year": "2023",
+        "event": "Founder Sim Wong Hoo dies on 4 January, aged 67; Song Siow Hui becomes interim CEO.",
+        "source": "https://thestar.com.my/aseanplus/aseanplus-news/2023/01/05/creative-technology-founder-sim-wong-hoo-dies-aged-67"
+      },
+      {
+        "year": "2025",
+        "event": "Creative launches Sound Blaster Re:Imagine, a modular audio hub, on Kickstarter on 28 October.",
+        "source": "https://sg.creative.com/corporate/pressroom/?id=13855"
+      },
+      {
+        "year": "2026",
+        "event": "Sim Li Ern, the founder's nephew, is named CEO on 5 January.",
+        "source": "https://mothership.sg/2026/01/creative-technology-new-ceo/"
+      }
+    ],
+    "pivots": "Creative has reinvented itself several times. The Cubic PCs failed against cheap clones, so it turned to sound. Sound Blaster took revenue from US$5.4 million in 1989 to US$658 million in 1994. Its MP3 players lost to the iPod, and it cut about 2,700 jobs in 2009. It came back with Super X-Fi headphone audio in 2019. After the founder's death in 2023 it went through four CEOs in three years.",
+    "recognition": [
+      {
+        "what": "Sound Blaster becomes the world's top-selling PC add-on product",
+        "year": "1990",
+        "source": "https://asianews.network/?p=79273"
+      },
+      {
+        "what": "First Singapore company listed on Nasdaq",
+        "year": "1992",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1200_2010-07-23.html"
+      },
+      {
+        "what": "Super X-Fi Headphone Holography wins 23 media awards across CES 2019 and CES 2020",
+        "year": "2020",
+        "source": "https://sg.creative.com/corporate/ourstory"
+      },
+      {
+        "what": "European Hardware Awards for Creative Aurvana Ace 2 and Creative Pebble X Plus",
+        "year": "2024",
+        "source": "https://sg.creative.com/corporate/milestones"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "Creative tells its story as a run of firsts. It made the first PC designed and made in Singapore, the 1984 Cubic 99, a \"talking computer\" that spoke English and Chinese. It calls itself \"the company who broke the silence of the PC\": in the 1980s PCs could only beep, and Sound Blaster set the world standard for PC sound in 1989. It says it introduced the MP3 player to the world, beat Apple over the Zen patent, and later led in portable speakers and Super X-Fi headphone audio.",
+    "onRecord": "The NLB record agrees on the firsts but adds the cost. The Cubic CT of 1986 failed commercially. Creative posted its first full-year loss in 1996 and wrote down US$20 million of inventory. A S$165 million advertising campaign for Zen players in 2004 did not stop the iPod. Revenue fell 37 percent in FY2009, with a loss of about US$138 million. The company delisted from Nasdaq in 2007. It lost US$10.5 million in 2025.",
+    "gap": "The brand's story stops at its wins: Sound Blaster, the Apple payout, CES awards. The records show a company that has been small and loss-making for years, with revenue far below its 1990s peak. The open question is whether 400 million Sound Blasters of goodwill can carry a new product line. That tension is the real story.",
+    "signatures": [
+      {
+        "name": "Sound Blaster",
+        "why": "The 1989 sound card that set the PC audio standard; more than 400 million sold."
+      },
+      {
+        "name": "Cubic 99",
+        "why": "The 1984 talking computer, the first PC designed and made in Singapore."
+      },
+      {
+        "name": "Nomad Jukebox",
+        "why": "The 2000 hard-drive music player that came before the iPod."
+      },
+      {
+        "name": "Dr. Sbaitso",
+        "why": "The talking DOS-era program bundled with Sound Blaster, now revived as an AI companion on Re:Imagine."
+      },
+      {
+        "name": "Super X-Fi",
+        "why": "Headphone audio that recreates a multi-speaker room, built over 20 years and launched in 2019."
+      }
+    ],
+    "place": "The story starts in Pearl's Centre, a Chinatown mall where Creative opened as a computer repair shop in 1981. Early boards carry the line \"Made in Singapore\" in their silk print. The company later grew into its own building, Creative Resource, in International Business Park in Jurong East. Its American arm, Creative Labs, ran from Milpitas, California.",
+    "language": [
+      {
+        "term": "Sound Blaster",
+        "meaning": "Creative's sound card line since 1989, and the name most people still know it by."
+      },
+      {
+        "term": "NUTS (No U-Turn Syndrome)",
+        "meaning": "Sim Wong Hoo's phrase for Singaporeans who wait for a rule before acting; from his 1999 book Chaotic Thoughts From the Old Millennium."
+      },
+      {
+        "term": "technopreneur",
+        "meaning": "Singapore term for a tech founder; the press called Sim Singapore's first."
+      },
+      {
+        "term": "Dr. Sbaitso",
+        "meaning": "The speech-synthesis 'doctor' program shipped with early Sound Blasters."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "We are making the Sound Blaster relevant again, for today's generation, in today's multi-device world,",
+        "who": "Darran Nathan, Vice President of Operations & Products, Creative Technology",
+        "source": "https://sg.creative.com/corporate/pressroom/?id=13855"
+      },
+      {
+        "quote": "We’re very pleased to have reached an amicable settlement with Apple and to have opened up significant new opportunities for Creative,",
+        "who": "Sim Wong Hoo, chairman and CEO, 2006",
+        "source": "https://www.apple.com/newsroom/2006/08/23Apple-Creative-Announce-Broad-Settlement-Ending-Legal-Disputes-Between-the-Companies/"
+      },
+      {
+        "quote": "The best thing to do now is to ensure the continued smooth running of the company, and also to execute and realise the vision and strategy that Sim had for the company,",
+        "who": "Song Siow Hui, then interim CEO, January 2023",
+        "source": "https://thestar.com.my/aseanplus/aseanplus-news/2023/01/05/creative-technology-founder-sim-wong-hoo-dies-aged-67"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To reimagine the way the world experiences sound.",
+      "source": "https://sg.creative.com/corporate/",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Invention first",
+        "inTheirWords": "Guided by a legacy of bold ideas and breakthrough technologies",
+        "source": "https://sg.creative.com/corporate/",
+        "evidence": "Cubic 99, Sound Blaster, Nomad and Super X-Fi; Super X-Fi took 20 years of development.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Sound as the core",
+        "inTheirWords": "to reimagine the way the world experiences sound",
+        "source": "https://sg.creative.com/corporate/",
+        "evidence": "Every current product line is audio or audio-adjacent: sound cards, speakers, headphones, webcams.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Defending its inventions",
+        "inTheirWords": "",
+        "source": "https://www.apple.com/newsroom/2006/08/23Apple-Creative-Announce-Broad-Settlement-Ending-Legal-Disputes-Between-the-Companies/",
+        "evidence": "Won a US$100 million patent licence from Apple in 2006; sued Apple and Samsung again in 2014.",
+        "status": "inferred"
+      },
+      {
+        "value": "Building with the community",
+        "inTheirWords": "an open, evolving platform shaped hand in hand with its community",
+        "source": "https://sg.creative.com/corporate/pressroom/?id=13855",
+        "evidence": "Re:Imagine launched on Kickstarter with root access and an SDK for user-built apps; delivery not yet confirmed.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Sound experiences that inspire connection, creativity, and entertainment.",
+      "source": "https://sg.creative.com/corporate/",
+      "proof": "Sound Blaster's 400 million units and CES awards back the past; Re:Imagine is the test of the promise now, with shipping estimated for July 2026.",
+      "status": "claimed"
+    },
+    "audience": "PC gamers and the people who grew up with Sound Blaster in the 1990s, now in their 30s to 50s. Also home and office buyers of affordable speakers, headphones and webcams, and audio enthusiasts drawn by Super X-Fi and DACs.",
+    "positioning": "An audio specialist against general electronics brands like Logitech, and against gaming brands like Razer and Corsair. It competes on audio engineering and heritage, at mid-range prices, rather than on lifestyle styling.",
+    "voice": {
+      "description": "Proud and first-person, built on firsts and big numbers. Corporate copy leans on 'legacy', 'pioneer' and 'reimagine'. The best lines are short and confident.",
+      "samples": [
+        "We are the company who broke the silence of the PC.",
+        "Singapore-born. Global in reach.",
+        "Great sound starts with the people behind it."
+      ]
+    },
+    "visual": {
+      "description": "The wordmark is CREATIVE in wide capitals with the A drawn as an open triangle. It has appeared in teal with an orange triangle on signage and in white or black on products. Sound Blaster has its own lockup. Early hardware is green circuit board with gold contacts, and the Nomad era used metallic blue and silver plastics. Trade-show stands and current packaging use black with light type.",
+      "colours": [
+        {
+          "hex": "#2d795b",
+          "name": "Sound Blaster circuit green"
+        },
+        {
+          "hex": "#9d845a",
+          "name": "card-edge gold"
+        },
+        {
+          "hex": "#3c5774",
+          "name": "Nomad metallic blue"
+        },
+        {
+          "hex": "#3f8bac",
+          "name": "signage teal"
+        },
+        {
+          "hex": "#07060a",
+          "name": "booth black"
+        }
+      ],
+      "type": "Wide, geometric sans-serif capitals with generous spacing; the triangular A stands in for a crossbar.",
+      "logo": "A CREATIVE wordmark whose A is an open triangle. It ran in teal with an orange triangle on 2000s signage and is now usually single-colour."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Sound Blaster Re:Imagine, a modular, AI-powered audio hub, crowdfunded on Kickstarter, aiming to make Sound Blaster relevant again.",
+        "year": "2025",
+        "source": "https://sg.creative.com/corporate/pressroom/?id=13855"
+      },
+      {
+        "plan": "Estimated shipping of Re:Imagine in July 2026.",
+        "year": "2025",
+        "source": "https://www.engadget.com/audio/creative-labs-is-crowdfunding-a-modular-sound-blaster-audio-hub-161957129.html"
+      },
+      {
+        "plan": "New CEO Sim Li Ern, a 20-plus-year insider from sales and marketing, takes over from the interim CEO.",
+        "year": "2026",
+        "source": "https://www.sp.edu.sg/news/sp-in-the-news/detail/news-clippings/late-creative-technology-founder-sim-wong-hoo-s-nephew-to-take-over-as-ceo"
+      }
+    ],
+    "tensions": [
+      "Four CEOs between 2023 and 2026, including a three-month tenure in 2025.",
+      "Losses: US$10.5 million in 2025 and US$10.8 million in 2024.",
+      "Brand recognition rests on 1990s products.",
+      "Onboard audio and phone makers have absorbed the sound-card market."
+    ],
+    "ourRead": "Opinion. Creative has a founding story most Singapore brands would envy: a Chinatown repair shop that beat the world to PC sound and took on Steve Jobs. It tells it as a list of firsts. The opening is the people and the place: Pearl's Centre, 'Made in Singapore' on the board, a generation that grew up typing to Dr. Sbaitso. A warmer, more local telling could give Re:Imagine a reason to exist beyond nostalgia."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "From Pearl's Centre to every PC on earth",
+        "angle": "A Chinatown repair shop that set a global standard is a rare, visual origin story."
+      },
+      {
+        "hook": "'Made in Singapore', printed on the board",
+        "angle": "The silk-screened line on the 1989 card is a close-up that says national pride without a slogan."
+      },
+      {
+        "hook": "The MP3 player that came before the iPod",
+        "angle": "Nomad launched two years ahead of Apple; the US$100 million settlement gives the story an ending."
+      },
+      {
+        "hook": "Dr. Sbaitso is back",
+        "angle": "A 1990s talking program revived as an AI companion bridges nostalgia and now."
+      },
+      {
+        "hook": "No U-Turn Syndrome",
+        "angle": "The founder's critique of rule-following Singapore still starts arguments 25 years on."
+      }
+    ],
+    "pillars": [
+      "Firsts from Singapore",
+      "Sound you grew up with",
+      "What's next for Sound Blaster"
+    ],
+    "formats": [
+      "Macro photo series on the 1989 Sound Blaster board and its 'Made in Singapore' print",
+      "60s vertical film walking Pearl's Centre today, intercut with 1990s ad footage",
+      "Carousel: five Creative firsts, one per slide, each with a year and a number",
+      "Interview reel asking Singaporeans what sound their first PC made"
+    ],
+    "calendar": [
+      {
+        "moment": "National Day (9 August)",
+        "idea": "'Made in Singapore' series on Creative's homegrown firsts."
+      },
+      {
+        "moment": "Sound Blaster launch anniversary (1989)",
+        "idea": "Then-and-now post pairing the 1989 card with Re:Imagine."
+      },
+      {
+        "moment": "Re:Imagine shipping",
+        "idea": "Unboxing with a 1990s Sound Blaster owner."
+      }
+    ],
+    "care": [
+      "Leadership changes and losses are public but sensitive; report them plainly and without speculation.",
+      "The founder's death and family succession: keep to public business roles only.",
+      "Sound Blaster, Creative and Super X-Fi are registered trademarks; do not alter the logos.",
+      "Apple and Samsung litigation: describe outcomes only as recorded."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "NLB Singapore Infopedia: Creative Technology (valid as at 2016)",
+        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1200_2010-07-23.html",
+        "type": "primary"
+      },
+      {
+        "label": "Creative: Our Story",
+        "url": "https://sg.creative.com/corporate/ourstory",
+        "type": "primary"
+      },
+      {
+        "label": "Creative: About Creative (corporate page)",
+        "url": "https://sg.creative.com/corporate/",
+        "type": "primary"
+      },
+      {
+        "label": "Creative: Milestones",
+        "url": "https://sg.creative.com/corporate/milestones",
+        "type": "primary"
+      },
+      {
+        "label": "Creative press release: Sound Blaster Re:Imagine, 28 October 2025",
+        "url": "https://sg.creative.com/corporate/pressroom/?id=13855",
+        "type": "primary"
+      },
+      {
+        "label": "Apple Newsroom: Apple and Creative settlement, 23 August 2006",
+        "url": "https://www.apple.com/newsroom/2006/08/23Apple-Creative-Announce-Broad-Settlement-Ending-Legal-Disputes-Between-the-Companies/",
+        "type": "primary"
+      },
+      {
+        "label": "The Straits Times via The Star: Creative founder Sim Wong Hoo dies, aged 67 (5 January 2023)",
+        "url": "https://thestar.com.my/aseanplus/aseanplus-news/2023/01/05/creative-technology-founder-sim-wong-hoo-dies-aged-67",
+        "type": "secondary"
+      },
+      {
+        "label": "The Straits Times via Asia News Network: 10 things about Sim Wong Hoo (January 2023)",
+        "url": "https://asianews.network/?p=79273",
+        "type": "secondary"
+      },
+      {
+        "label": "The Edge Singapore via Tiger Brokers: Creative CEO Sim steps down (1 July 2025)",
+        "url": "https://www.itiger.com/news/1123038221",
+        "type": "secondary"
+      },
+      {
+        "label": "Mothership: New CEO of Creative Technology is late founder's nephew (January 2026)",
+        "url": "https://mothership.sg/2026/01/creative-technology-new-ceo/",
+        "type": "secondary"
+      },
+      {
+        "label": "Singapore Polytechnic news clipping: founder's nephew to take over as CEO (January 2026)",
+        "url": "https://www.sp.edu.sg/news/sp-in-the-news/detail/news-clippings/late-creative-technology-founder-sim-wong-hoo-s-nephew-to-take-over-as-ceo",
+        "type": "secondary"
+      },
+      {
+        "label": "Engadget: Creative Labs is crowdfunding a modular Sound Blaster audio hub (2025)",
+        "url": "https://www.engadget.com/audio/creative-labs-is-crowdfunding-a-modular-sound-blaster-audio-hub-161957129.html",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "high",
+    "lastChecked": "2026-12-09",
+    "openQuestions": [
+      "Did the Re:Imagine Kickstarter fund, how much did it raise, and has it shipped?",
+      "Is Pearl's Centre's original unit number on record, and is there an archival photo of the first shop?",
+      "What is Creative's current revenue, and how does Sim Li Ern plan to turn the losses around?",
+      "UEN and the exact year the company moved into Creative Resource.",
+      "Is the 'over 280 employees' figure current?"
+    ]
+  },
+  "images": [
+    {
+      "file": "img/creative-technology-1.jpg",
+      "asset": "",
+      "title": "Sound Blaster 1.0 (CT1320B) sound card, 1989/1990",
+      "maker": "Wdwd (Wikimedia Commons)",
+      "date": "2008-05-03 (upload)",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:Soundblaster-1.0-ct1320.jpg",
+      "look": "Green board, gold edge contacts and the line 'Made in Singapore' printed beside the Creative Labs copyright."
+    },
+    {
+      "file": "img/creative-technology-2.jpg",
+      "asset": "",
+      "title": "Creative Nomad Jukebox digital music player",
+      "maker": "Alex Peterson (Wikimedia Commons)",
+      "date": "2005-05-08",
+      "holder": "Wikimedia Commons",
+      "licence": "Public domain",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:Creative_Nomad_Jukebox_(DAP).jpg",
+      "look": "Metallic blue and silver body, the CREATIVE wordmark top left, and a green-grey LCD showing the current track."
+    },
+    {
+      "file": "img/creative-technology-3.jpg",
+      "asset": "",
+      "title": "Creative Music System (C/MS) sound card, 1988",
+      "maker": "Bratgoul (Wikimedia Commons)",
+      "date": "2014-12-08",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:Creative_Music_System.jpg",
+      "look": "The pre-Sound Blaster card, printed 'Copyright Creative Music Lab 1988, Made in Singapore'."
+    },
+    {
+      "file": "img/creative-technology-4.jpg",
+      "asset": "",
+      "title": "Creative and Sound Blaster stand at E3 2011, Los Angeles",
+      "maker": "The Conmunity - Pop Culture Geek (Wikimedia Commons)",
+      "date": "2011-06-07",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY 2.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:E3_2011_-_Creative_booth_(5822668994).jpg",
+      "look": "Black stand with the CREATIVE wordmark overhead and Sound Blaster and THX lockups on the curved wall."
+    },
+    {
+      "file": "img/creative-technology-5.jpg",
+      "asset": "",
+      "title": "Creative Labs office and sign in Milpitas, California",
+      "maker": "Coolcaesar (Wikimedia Commons)",
+      "date": "2006-08-24",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:Creativelabs.jpg",
+      "look": "The teal CREATIVE sign with its orange triangle A, set on a lawn in front of the US subsidiary's office."
+    }
+  ]
+}
