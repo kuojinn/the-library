@@ -1,0 +1,477 @@
+{
+  "slug": "apartment-coffee",
+  "name": "Apartment Coffee",
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "oneLine": "A filter-coffee studio and roastery founded in 2018, ranked sixth in the world and first in Asia twice.",
+  "basics": {
+    "legalName": "",
+    "uen": "",
+    "founded": "2018",
+    "founders": [
+      {
+        "name": "Yeo Qing He",
+        "role": "founder; 2018 Singapore Brewers Cup champion"
+      }
+    ],
+    "ledBy": "Yeo Qing He, founder",
+    "sector": "Food and drink: specialty coffee bar and roastery (filter coffee)",
+    "neighbourhood": "Began at 161 Lavender Street in 2018; home base since 2022 is 139 Selegie Road, near Rochor",
+    "outlets": "2 in Singapore (2025): the coffee studio at 139 Selegie Road, and Apartment Roastery at Jalan Riang, Serangoon, open weekends only",
+    "ownership": "founder-led",
+    "website": "https://www.apartmentcoffee.co/",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/apartmentcoffee/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "Yeo Qing He opened Apartment Coffee in 2018, the same year he won the Singapore Brewers Cup and placed sixth at the World Brewers Cup. The first shop sat at 161 Lavender Street, near Bendemeer. It was a white, bare room with Scandinavian-style wooden furniture, a long counter and a short menu of seasonal single-origin coffees, brewed by hand in front of the guest. Press at the opening said the idea was a place where people could feel at home and meet others who care about coffee. The name seems to follow that idea. The brand calls the shop a coffee studio, and it roasts its own beans.",
+    "timeline": [
+      {
+        "year": "2018",
+        "event": "Yeo Qing He wins the Singapore Brewers Cup.",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "year": "2018",
+        "event": "Apartment Coffee opens its coffee studio and roastery at 161 Lavender Street #01-12.",
+        "source": "https://www.ladyironchef.com/2018/10/apartment-coffee-singapore/"
+      },
+      {
+        "year": "2018",
+        "event": "Yeo places sixth at the World Brewers Cup.",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "year": "2019",
+        "event": "Apartment wins the Singapore Roaster Forum, plus its People's Choice award.",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "year": "2022",
+        "event": "The shop moves from Lavender to 139 Selegie Road and keeps its white, minimal look.",
+        "source": "https://misstamchiak.com/apartment-coffee-relocated"
+      },
+      {
+        "year": "2022",
+        "event": "The team places second at the Singapore Brewers Cup.",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "year": "2025",
+        "event": "Ranked sixth in the first World's 100 Best Coffee Shops list and named best coffee shop in Asia.",
+        "source": "https://e.vnexpress.net/news/business/companies/singapore-s-apartment-coffee-named-best-coffee-shop-in-asia-4853982.html"
+      },
+      {
+        "year": "2025",
+        "event": "Opens Apartment Roastery at Jalan Riang, a weekend-only, coffee-only bar with no takeaways.",
+        "source": "https://danielfooddiary.com/2025/07/13/apartmentroastery/"
+      },
+      {
+        "year": "2026",
+        "event": "Keeps sixth place in the world and the best-in-Asia title, announced at CoffeeFest Madrid on 16 February.",
+        "source": "https://www.asiaone.com/lifestyle/apartment-coffee-best-coffee-shop-world-2026"
+      },
+      {
+        "year": "2026",
+        "event": "Ranked No 1 in the first Asia-Pacific top 100 from the same organisers.",
+        "source": "https://littlebigreddot.com/asia-pacific-100-best-coffee-shops-2026-singapore-apartment-coffee/"
+      }
+    ],
+    "pivots": "The main move was the 2022 shift from Lavender Street to a larger, brighter room at Selegie Road. The look and the short filter menu came along unchanged. In 2025 the brand split in two. Selegie stays the daily coffee studio with tea and bakes. The new Jalan Riang roastery is a weekend bar for coffee only. No change of ownership is on record.",
+    "recognition": [
+      {
+        "what": "Singapore Brewers Cup, champion (Yeo Qing He)",
+        "year": "2018",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "what": "World Brewers Cup, sixth place (Yeo Qing He)",
+        "year": "2018",
+        "source": "https://eatbook.sg/apartment-coffee/"
+      },
+      {
+        "what": "Singapore Roaster Forum, champion and People's Choice",
+        "year": "2019",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "what": "Singapore Brewers Cup, second place",
+        "year": "2022",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "what": "World's 100 Best Coffee Shops, sixth; best in Asia",
+        "year": "2025",
+        "source": "https://e.vnexpress.net/news/business/companies/singapore-s-apartment-coffee-named-best-coffee-shop-in-asia-4853982.html"
+      },
+      {
+        "what": "World's 100 Best Coffee Shops, sixth; best in Asia (second year)",
+        "year": "2026",
+        "source": "https://www.asiaone.com/lifestyle/apartment-coffee-best-coffee-shop-world-2026"
+      },
+      {
+        "what": "Top 100 Coffee Shops Asia-Pacific, No 1",
+        "year": "2026",
+        "source": "https://littlebigreddot.com/asia-pacific-100-best-coffee-shops-2026-singapore-apartment-coffee/"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "The brand tells a story about coffee, not about itself. Its about page opens with one line: \"Every coffee tells a story.\" It credits the variety, the farm, the climate and the growers for how a cup tastes, and says its job is to source for quality and roast to show each coffee's terroir. The rest of the page is a list of competition results from 2018 to 2026. The founder is barely named on its own site. Its journal carries his bylines on coffee farms, brew guides and auction lots.",
+    "onRecord": "Press records show a barista-led business. Yeo Qing He founded it in 2018, the year he won the Singapore Brewers Cup and came sixth at the World Brewers Cup. The first shop was at 161 Lavender Street. It moved to 139 Selegie Road in 2022. A second site, Apartment Roastery at Jalan Riang, opened in mid-2025. The shop was ranked sixth in the World's 100 Best Coffee Shops in 2025 and 2026, best in Asia both years, and first in the 2026 Asia-Pacific list. Yeo told The Straits Times the shop does not do takeaways.",
+    "gap": "The site tells farm stories and lists trophies. It barely tells its own. Why a coffee bar is called Apartment, what the Lavender years were like, and why it says no to takeaway cups in a city that runs on them are all missing. Those are the stories a reader would want first.",
+    "signatures": [
+      {
+        "name": "Hand-brewed filter coffee",
+        "why": "Most of the short menu is single-origin pour-overs; espresso comes only as a plain 'White' or 'Black'."
+      },
+      {
+        "name": "No takeaways",
+        "why": "The founder says the focus is the experience in the room, so there are no takeaway cups at the studio or the roastery."
+      },
+      {
+        "name": "The white room",
+        "why": "White walls, pale wood and long bar seats have defined both shops since 2018."
+      },
+      {
+        "name": "Monthly subscription",
+        "why": "Freshly roasted beans in filter or espresso roast, with first access to small seasonal lots."
+      },
+      {
+        "name": "Plain white bags",
+        "why": "White pouches carry the 'Apartment' wordmark and a small label naming the farm, process and tasting notes."
+      }
+    ],
+    "place": "Two rooms carry the story. The first was 161 Lavender Street #01-12, a white ground-floor unit near Bendemeer. Since 2022 the home has been 139 Selegie Road #01-01, a high-ceilinged room six minutes' walk from Rochor MRT with a long bar and a communal table. Apartment Roastery at Jalan Riang, in the Serangoon Garden area, is where the roasting now has its own room.",
+    "language": [
+      {
+        "term": "Coffee studio",
+        "meaning": "The brand's own name for its shop: a place to taste and learn, not a grab-and-go counter."
+      },
+      {
+        "term": "Pour-over / filter",
+        "meaning": "Coffee brewed by pouring water by hand through a paper filter, cup by cup."
+      },
+      {
+        "term": "Terroir",
+        "meaning": "How a farm's soil, height and weather show in the taste of its coffee."
+      },
+      {
+        "term": "White / Black",
+        "meaning": "How the menu names its espresso drinks: with milk, or without."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "Every coffee tells a story.",
+        "who": "Apartment Coffee, About page",
+        "source": "https://www.apartmentcoffee.co/pages/about"
+      },
+      {
+        "quote": "This is also why we don't do takeaways at our coffee studio",
+        "who": "Yeo Qing He, founder (to The Straits Times, as quoted by Vulcan Post)",
+        "source": "https://vulcanpost.com/909407/apartment-coffee-world-100-best-coffee-shops-2026/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To share the stories behind each coffee, from variety and farm to the people who grow it, through careful sourcing and roasting.",
+      "source": "https://www.apartmentcoffee.co/pages/about",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Quality first",
+        "inTheirWords": "Our coffees are first sourced with the highest dedication to quality.",
+        "source": "https://www.apartmentcoffee.co/pages/about",
+        "evidence": "Five competition results from 2018 to 2022 and top world rankings in 2025 and 2026.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Respect for origin",
+        "inTheirWords": "They are then carefully roasted to highlight their terroir characteristics.",
+        "source": "https://www.apartmentcoffee.co/pages/about",
+        "evidence": "Journal pieces on named farms and a 2019 origin trip to Myanmar; bags and cards name the farm or region and tasting notes.",
+        "status": "evidenced"
+      },
+      {
+        "value": "The experience over convenience",
+        "inTheirWords": "",
+        "source": "https://vulcanpost.com/909407/apartment-coffee-world-100-best-coffee-shops-2026/",
+        "evidence": "No takeaways at either site; the roastery serves no food at all.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Community and learning",
+        "inTheirWords": "",
+        "source": "https://www.fzine.com/culture/apartment-coffee-singapore-best-coffee-shop-asia",
+        "evidence": "Press reports art displays, beginner brewing workshops and masterclasses at Selegie.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "A carefully sourced, carefully brewed cup, served to be drunk slowly in the room.",
+      "source": "https://www.apartmentcoffee.co/pages/about",
+      "proof": "Independent rankings (70% expert panel) placed it sixth in the world two years running; reviewers note queues of up to half an hour on weekends.",
+      "status": "evidenced"
+    },
+    "audience": "Specialty coffee drinkers who want to taste single origins, plus visitors on the coffee trail since the world rankings. Others come to sit, read or work in the calm room. Home brewers buy the beans and the subscription. Milk-coffee drinkers are served, but the menu is built for filter.",
+    "positioning": "Against Singapore's busy brunch cafes and fast kopi, it sells slowness: one short filter menu, no takeaway, a quiet white room. Against other specialty roasters, it leans on competition pedigree and its world ranking.",
+    "voice": {
+      "description": "Quiet, exact and modest. Short lines about farms, varieties and process. Bylined journal pieces rather than slogans. It lets the trophy list speak and rarely uses adjectives about itself.",
+      "samples": [
+        "Every coffee tells a story.",
+        "We hope to share these extraordinary stories through our passion and craft."
+      ]
+    },
+    "visual": {
+      "description": "Everything is white first. The rooms have white walls and ceilings, pale grey concrete floors, light oak or plywood chairs and long bar counters. Colour comes only from wood, plants and the odd framed artwork. Packaging follows the room: a matte white pouch, the 'Apartment' wordmark in a soft serif, and a small white label with origin and tasting notes in fine type. Photography is bright, airy and shot in daylight.",
+      "colours": [
+        {
+          "hex": "#e6e6e5",
+          "name": "Gallery white (walls and bags)"
+        },
+        {
+          "hex": "#c5baac",
+          "name": "Stone beige (concrete and ceramics)"
+        },
+        {
+          "hex": "#b69f83",
+          "name": "Pale oak (chairs and cabinets)"
+        },
+        {
+          "hex": "#7e5b3b",
+          "name": "Walnut brown (cabinet shadow, coffee)"
+        },
+        {
+          "hex": "#42403e",
+          "name": "Roaster charcoal"
+        }
+      ],
+      "type": "A soft, high-contrast serif wordmark reading 'Apartment', set in upper and lower case; labels use small serif and sans text.",
+      "logo": "A plain wordmark: 'Apartment' in serif, with no symbol. It is the same on the website header, bags and cards. No earlier mark is on record."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Apartment Roastery opened as a weekend-only site focused on small-batch roasting and unusual beans; it opens Saturdays and Sundays 'for now'.",
+        "year": "2025",
+        "source": "https://danielfooddiary.com/2025/07/13/apartmentroastery/"
+      }
+    ],
+    "tensions": [
+      "Fame brings queues and one-hour seating limits that can strain the calm the brand is built on.",
+      "Only two sites; growth means choosing between staying small and scaling a slow format.",
+      "Rankings mix public votes, so ratings can swing with social reach.",
+      "The story leans on one founder's competition record."
+    ],
+    "ourRead": "Opinion. Apartment has the rarest thing for a small cafe: proof from outside. But its own telling is nearly silent. The site lists trophies and farm notes and skips the human story: why 'Apartment', the Lavender beginning, the no-takeaway rule. There is room for a quiet, editorial voice about its own rooms and rituals that matches the white space. It would turn ranking-chasers into regulars and give the roastery a reason to exist beyond the weekend."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "Sixth in the world, and no takeaway cups",
+        "angle": "A sharp contrast that says what the brand values in one line."
+      },
+      {
+        "hook": "Why a coffee bar is called Apartment",
+        "angle": "The name hints at home, and the brand has never fully told the story."
+      },
+      {
+        "hook": "From Lavender to Selegie: eight years in two white rooms",
+        "angle": "A place story told through the same white look across two addresses."
+      },
+      {
+        "hook": "Five drinks and a kombucha",
+        "angle": "The roastery menu shows how a short list works as a quality strategy."
+      },
+      {
+        "hook": "The weekend roastery",
+        "angle": "A behind-the-scenes look at the room where beans are roasted and the bar is open only two days."
+      }
+    ],
+    "pillars": [
+      "The cup: origins, farms and brewing",
+      "The room: slow coffee and the white space",
+      "The craft: competitions, roasting and training"
+    ],
+    "formats": [
+      "60s vertical film of one pour-over from grind to glass, no music, only kettle sound",
+      "Carousel: one bag label decoded, line by line",
+      "Short interview series: 'Why no takeaway?' answered by the baristas",
+      "Photo essay comparing the Lavender and Selegie rooms"
+    ],
+    "calendar": [
+      {
+        "moment": "February: World's 100 Best Coffee Shops announcement",
+        "idea": "A calm thank-you post with the team, no shouting."
+      },
+      {
+        "moment": "International Coffee Day (1 October)",
+        "idea": "A farm story from one current origin, told by the person who sourced it."
+      },
+      {
+        "moment": "Anniversary (founded 2018)",
+        "idea": "Then-and-now of the two rooms."
+      },
+      {
+        "moment": "New Year",
+        "idea": "Picks up the journal's own 'setting intentions' theme with a slow-morning brew guide."
+      }
+    ],
+    "care": [
+      "Ranking claims: quote them exactly (sixth in the world, best in Asia, 2025 and 2026; No 1 Asia-Pacific 2026) and name the list.",
+      "Founder in his business role only; no personal details.",
+      "Staff and guests in photos need consent; the bar seats are close-up.",
+      "Brand imagery is copyrighted; get permission before reuse."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Apartment Coffee: About",
+        "url": "https://www.apartmentcoffee.co/pages/about",
+        "type": "primary"
+      },
+      {
+        "label": "Apartment Coffee: homepage and journal",
+        "url": "https://www.apartmentcoffee.co/",
+        "type": "primary"
+      },
+      {
+        "label": "Apartment Coffee: monthly subscription",
+        "url": "https://apartmentcoffee.co/products/monthly-subscription",
+        "type": "primary"
+      },
+      {
+        "label": "Vulcan Post: the only Singapore cafe on the World's 100 Best list twice (2026)",
+        "url": "https://vulcanpost.com/909407/apartment-coffee-world-100-best-coffee-shops-2026/",
+        "type": "secondary"
+      },
+      {
+        "label": "AsiaOne: best coffee shop in Asia for second year running (Feb 2026)",
+        "url": "https://www.asiaone.com/lifestyle/apartment-coffee-best-coffee-shop-world-2026",
+        "type": "secondary"
+      },
+      {
+        "label": "VnExpress: Apartment Coffee named best coffee shop in Asia (Feb 2025)",
+        "url": "https://e.vnexpress.net/news/business/companies/singapore-s-apartment-coffee-named-best-coffee-shop-in-asia-4853982.html",
+        "type": "secondary"
+      },
+      {
+        "label": "Little Big Red Dot: No 1 in the 2026 Asia-Pacific top 100 (Nov 2026)",
+        "url": "https://littlebigreddot.com/asia-pacific-100-best-coffee-shops-2026-singapore-apartment-coffee/",
+        "type": "secondary"
+      },
+      {
+        "label": "Lady Iron Chef: opening review at Lavender Street (Oct 2018)",
+        "url": "https://www.ladyironchef.com/2018/10/apartment-coffee-singapore/",
+        "type": "secondary"
+      },
+      {
+        "label": "Miss Tam Chiak: new home in Selegie (Sep 2022)",
+        "url": "https://misstamchiak.com/apartment-coffee-relocated",
+        "type": "secondary"
+      },
+      {
+        "label": "Daniel Food Diary: Apartment Roastery (Jul 2025)",
+        "url": "https://danielfooddiary.com/2025/07/13/apartmentroastery/",
+        "type": "secondary"
+      },
+      {
+        "label": "FZINE: Asia's best coffee shop in 2026",
+        "url": "https://www.fzine.com/culture/apartment-coffee-singapore-best-coffee-shop-asia",
+        "type": "secondary"
+      },
+      {
+        "label": "Eatbook: sixth best coffee shop in the world",
+        "url": "https://eatbook.sg/apartment-coffee/",
+        "type": "secondary"
+      },
+      {
+        "label": "Almanak: Apartment Coffee review (Aug 2025)",
+        "url": "https://almanak.com.au/cafe-apartment-coffee-singapore-19-20/",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-14",
+    "openQuestions": [
+      "Registered legal name and UEN (not checked on ACRA).",
+      "Why the name 'Apartment'? Opening press only says the owner wanted a place to feel at home.",
+      "Exact opening month in 2018 and of the Selegie move in 2022.",
+      "The Straits Times interview quoted by Vulcan Post and AsiaOne was not read directly; confirm the full quote.",
+      "Opening hours differ between sources (daily vs Fri-Tue); confirm current hours.",
+      "Whether all roasting now happens at Jalan Riang.",
+      "Who else is on the team and in what roles."
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "Interior with long window bar, oak chairs and a Christmas tree in white daylight",
+      "maker": "Apartment Coffee",
+      "date": "",
+      "holder": "Apartment Coffee website",
+      "licence": "© Apartment Coffee",
+      "rights": "reference",
+      "source": "https://www.apartmentcoffee.co/",
+      "look": "The house look: white everything, one row of pale oak chairs, and light doing the decorating."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Corner of the coffee studio: white counter, oak cabinet stacked with white coffee bags, illustrated portraits on the wall",
+      "maker": "Apartment Coffee",
+      "date": "",
+      "holder": "Apartment Coffee website",
+      "licence": "© Apartment Coffee",
+      "rights": "reference",
+      "source": "https://www.apartmentcoffee.co/pages/about",
+      "look": "Retail shelf and art wall show how the brand adds warmth with wood and illustration only."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "White coffee bag with the Apartment wordmark and an Ethiopia Wush Wush label",
+      "maker": "Apartment Coffee",
+      "date": "",
+      "holder": "Apartment Coffee website",
+      "licence": "© Apartment Coffee",
+      "rights": "reference",
+      "source": "https://apartmentcoffee.co/products/monthly-subscription",
+      "look": "Packaging as quiet as the room: serif wordmark, small origin label, nothing else."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Handmade ceramic cup beside a limited-release card for El Salvador Los Bellotos Bernardina",
+      "maker": "Apartment Coffee",
+      "date": "",
+      "holder": "Apartment Coffee website",
+      "licence": "© Apartment Coffee",
+      "rights": "reference",
+      "source": "https://apartmentcoffee.co/products/monthly-subscription",
+      "look": "The tasting card format: farm, variety and notes set in fine type on white."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Coffee roaster with a digital roast-profile screen",
+      "maker": "Apartment Coffee",
+      "date": "",
+      "holder": "Apartment Coffee website (journal: Singapore Roasters Forum 2019)",
+      "licence": "© Apartment Coffee",
+      "rights": "reference",
+      "source": "https://www.apartmentcoffee.co/blogs/journal/singapore-roasters-forum",
+      "look": "The data side of the craft: roast curves on a screen behind the calm cup."
+    }
+  ]
+}
