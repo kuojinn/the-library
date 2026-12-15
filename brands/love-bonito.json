@@ -1,0 +1,590 @@
+{
+  "slug": "love-bonito",
+  "name": "Love, Bonito",
+  "added": "2026-12-16",
+  "updated": "2026-12-16",
+  "oneLine": "A 2005 LiveJournal blogshop that became a regional womenswear brand, cut to fit Asian women.",
+  "basics": {
+    "legalName": "Lovebonito Singapore Pte. Ltd.",
+    "uen": "",
+    "founded": "2010 (began as the blogshop BonitoChico in 2005)",
+    "founders": [
+      {
+        "name": "Rachel Lim",
+        "role": "co-founder"
+      },
+      {
+        "name": "Viola Tan",
+        "role": "co-founder"
+      },
+      {
+        "name": "Velda Tan",
+        "role": "co-founder (left in 2013)"
+      }
+    ],
+    "ledBy": "Dione Song, CEO since April 2021",
+    "sector": "Fashion: womenswear, activewear and accessories",
+    "neighbourhood": "Began online; first permanent store at 313@Somerset, Orchard Road, in November 2017",
+    "outlets": "About 27 stores in seven markets (2026 press). The brand's store page lists eight Singapore locations, one of them a pop-up (December 2026).",
+    "ownership": "venture-backed",
+    "website": "https://www.lovebonito.com/",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/lovebonito/"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@lovebonito"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/lovebonito/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/lovebonito/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "In 2005 Rachel Lim and sisters Viola and Velda Tan began selling their pre-loved clothes on LiveJournal for pocket money. They called the blogshop BonitoChico and put in S$500 of savings. Everything was manual. They checked payments at the ATM, stuck stamps on parcels and walked them to the post office. First profits bought stock in bulk from Bangkok and Hong Kong. Then they hit a problem: the clothes were not cut for Asian women. In 2010 they renamed the business Love, Bonito and moved to designing their own pieces. None of the three had trained in fashion design.",
+    "timeline": [
+      {
+        "year": "2005",
+        "event": "Rachel Lim, Viola Tan and Velda Tan start BonitoChico, a LiveJournal blogshop for second-hand clothes.",
+        "source": "https://reference.nlb.gov.sg/launch/stories/love-bonito/"
+      },
+      {
+        "year": "2010",
+        "event": "The blogshop becomes Love, Bonito, moves to its own website and shifts towards original designs.",
+        "source": "https://www.lovebonito.com/intl/global/about-us"
+      },
+      {
+        "year": "2013",
+        "event": "Velda Tan leaves the business after eight years. She later founds Our Second Nature.",
+        "source": "https://www.channelnewsasia.com/lifestyle/style-beauty/our-second-nature-velda-tan-love-bonito-4135446"
+      },
+      {
+        "year": "2017",
+        "event": "The first permanent store opens at 313@Somerset in November, in 4,603 sq ft on the second floor.",
+        "source": "https://sg.news.yahoo.com/online-retailer-love-bonito-opens-first-flagship-store-022255522.html"
+      },
+      {
+        "year": "2019",
+        "event": "The third and largest Singapore store opens at Funan, with 13 fitting rooms, 2 VIP rooms and a community space.",
+        "source": "https://www.littledayout.com/love-bonito-funan-retail-playground-making-offline-shopping-great-again/"
+      },
+      {
+        "year": "2021",
+        "event": "Dione Song is appointed CEO in April. In October the company raises US$50 million, led by Primavera Capital Group.",
+        "source": "https://www.marketing-interactive.com/love-bonito-bags-us50m-in-funding-eyes-new-verticals-and-markets"
+      },
+      {
+        "year": "2022",
+        "event": "It buys Singapore activewear label butter. and relaunches it as cheak, and takes a small stake in Moom Health.",
+        "source": "https://vulcanpost.com/806208/love-bonito-launches-activewear-cheak/"
+      },
+      {
+        "year": "2024",
+        "event": "A year-long rebrand with Singapore practice Anak brings a heart monogram, a new palette and 60% fewer styles.",
+        "source": "https://www.marketing-interactive.com/love-bonito-redefines-womenswear-with-new-brand-identity-and-assortment-strategy"
+      },
+      {
+        "year": "2024",
+        "event": "The first permanent Philippine store opens at Greenbelt 3 in Metro Manila.",
+        "source": "https://www.marketing-interactive.com/love-bonito-first-retail-outlet-philippines"
+      },
+      {
+        "year": "2026",
+        "event": "The brand reaches its 16th anniversary and opens its first Cebu store, at SM Seaside City.",
+        "source": "https://keeta.ph/love-bonito-cebu-store-opening/"
+      }
+    ],
+    "pivots": "Four turns shaped it. In 2010 it stopped reselling and began designing. In 2017 an online label took on a mall unit that Forever 21 had left. In 2021 the founder handed the top job to a hired CEO, after a search of about five years. In 2024 it cut new styles by 60% and laid off about 7% of staff, 29 roles, 14 of them in Singapore.",
+    "recognition": [
+      {
+        "what": "Best Blogshop, Nuffnang Asia-Pacific Awards (as BonitoChico)",
+        "year": "2009",
+        "source": "https://reference.nlb.gov.sg/launch/stories/love-bonito/"
+      },
+      {
+        "what": "Rachel Lim named in Forbes 30 Under 30 Asia",
+        "year": "2016",
+        "source": "https://reference.nlb.gov.sg/launch/stories/love-bonito/"
+      },
+      {
+        "what": "Rachel Lim and Dione Song named in the Business of Fashion 500",
+        "year": "2023",
+        "source": "https://www.lofficielsingapore.com/fashion/love-bonito-makes-bof500-2023-list-as-the-first-singaporeans-in-8-years"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "The brand's history page is short. Bonito Chico was created on LiveJournal in 2005. In 2010 it became Love, Bonito and moved to its own site. Then come stores, funding rounds and new lines. The page spends more words on the clothes than the founders: garments 'engineered for women's real lives', from board meetings to an 'Asian squat'. It says the company has been 'breaking glass ceilings' since 2010 and wants to be the number one destination for Asian women.",
+    "onRecord": "The National Library's profile and press interviews agree on the main arc: a 2005 blogshop, a 2010 relaunch, a 2017 store. They add the costs. Rachel Lim left her studies and borrowed a five-figure sum from her mother to repay a teaching bond. Velda Tan left in 2013, saying it had grown too big and too fast for her. Revenue reached S$88 million in 2023, up 37%, and the company was still making a loss. A regulator fined it S$24,000 for a 2019 data breach, and its website was breached again in July 2026.",
+    "gap": "The brand's history page lists funding rounds but not the bond, the 2013 exit, the layoffs or the breaches. It does not name the three founders beside the 2005 entry. The stamps, the ATM checks and the crashed website are the human story, and they sit in other people's articles.",
+    "signatures": [
+      {
+        "name": "RuchedReady sleeves",
+        "why": "An inner band holds a blazer sleeve up, replacing the rubber band many women use."
+      },
+      {
+        "name": "The Asian fit",
+        "why": "Clothes are cut to Asian proportions and tried on Asian fit models."
+      },
+      {
+        "name": "Bloat-friendly waists and real pockets",
+        "why": "The site lets shoppers filter by features like these, not only by style."
+      },
+      {
+        "name": "The fitting rooms",
+        "why": "At Funan, shoppers switch between warm and cool light and queue digitally."
+      },
+      {
+        "name": "The heart monogram",
+        "why": "The initials L and B form one heart, drawn by Anak in 2024."
+      }
+    ],
+    "place": "The first place was a LiveJournal page. The first store was at 313@Somerset, where the Pink Room hosted styling workshops. Funan followed in 2019, with a tiled pink cash desk, a mirror room and a community space. Singapore stores now include ION Orchard, VivoCity, Jem, Waterway Point and Tampines 1. In March 2024 the rebrand had a pop-up at 4 Jiak Chuan Road.",
+    "language": [
+      {
+        "term": "Blogshop",
+        "meaning": "A Singapore term for a shop run from a blog, common in the mid-2000s before online stores were easy to build."
+      },
+      {
+        "term": "Asian squat",
+        "meaning": "The flat-footed deep squat. The brand uses it as a test for whether clothes move."
+      },
+      {
+        "term": "Ready-to-live",
+        "meaning": "The brand's 2024 twist on ready-to-wear: clothes for a full day, not only for a look."
+      },
+      {
+        "term": "Kebaya",
+        "meaning": "A traditional Southeast Asian blouse, reworked in lace for the 2026 collection with Indonesian label TOTON."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "Back then, we needed people to feel like they knew us and trust us",
+        "who": "Rachel Lim, co-founder, on the blogshop years",
+        "source": "https://www.marketing-interactive.com/it-s-not-about-the-biggest-title-in-the-room-love-bonito-founder-rachel-lim-on-closer-conversations"
+      },
+      {
+        "quote": "I had to be honest with myself that I wasn’t necessarily the best person to take it into the next stage of growth",
+        "who": "Rachel Lim, co-founder",
+        "source": "https://www.marketing-interactive.com/it-s-not-about-the-biggest-title-in-the-room-love-bonito-founder-rachel-lim-on-closer-conversations"
+      },
+      {
+        "quote": "There is no perfect Asian woman",
+        "who": "Dione Song, CEO",
+        "source": "https://www.marketing-interactive.com/women-who-lead-love-bonito-s-dione-song-on-redefining-asian-fashion-leadership"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To celebrate and uplift the Asian woman.",
+      "source": "https://www.marketing-interactive.com/women-who-lead-love-bonito-s-dione-song-on-redefining-asian-fashion-leadership",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Design for real days",
+        "inTheirWords": "clothes engineered for women’s real lives",
+        "source": "https://www.lovebonito.com/intl/global/about-us",
+        "evidence": "Named features such as crease-resistant fabric, nursing zips and adjustable waists, used as shop filters.",
+        "status": "evidenced"
+      },
+      {
+        "value": "People matter",
+        "inTheirWords": "People Matter",
+        "source": "https://www.lovebonito.com/intl/global/about-us",
+        "evidence": "Office staff must work store shifts for part of the year. Against that, 29 roles were cut in 2024.",
+        "status": "claimed"
+      },
+      {
+        "value": "Always keep it real",
+        "inTheirWords": "Always Keep It Real",
+        "source": "https://www.lovebonito.com/intl/global/about-us",
+        "evidence": "Campaigns use Asian women of different ages, and Rachel Lim speaks openly about stepping back.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Better together",
+        "inTheirWords": "We're Better Together",
+        "source": "https://www.lovebonito.com/intl/global/about-us",
+        "evidence": "Mostly free workshops at Funan from 2019, and the LB Women's Club events launched in 2026.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Women in leadership",
+        "inTheirWords": "Our dedication to gender equality is not just a statement but a practice embedded in our core values and daily operations.",
+        "source": "https://www.lovebonito.com/intl/global/about-us",
+        "evidence": "The company reports 67% women from director level up. The figure is its own and undated.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Ready-to-live, not just ready-to-wear.",
+      "source": "https://www.marketing-interactive.com/love-bonito-redefines-womenswear-with-new-brand-identity-and-assortment-strategy",
+      "proof": "The clothes carry specific working features, and the CEO said in 2024 that 30% of customers stay active ten years after a first purchase. Two data breaches count against trust in the online shop.",
+      "status": "evidenced"
+    },
+    "audience": "Asian women who want work-to-weekend clothes at mid-range prices. The CEO put the core customer in her 30s to 40s in 2024. Many grew up with the blogshop. The diaspora in the US and Australia is a second group.",
+    "positioning": "Against global high-street chains, it sells fit for Asian bodies. Against smaller local labels, it sells reach, a known fit and a store nearby. It argues from function: pockets, waists and sleeves before trends.",
+    "voice": {
+      "description": "Warm, cheeky and practical since 2024. It jokes about bloating and squats like a friend in the fitting room would. Company pages slip into corporate phrases about ecosystems and destinations.",
+      "samples": [
+        "Ready-to-live, not just ready-to-wear",
+        "Clothes designed to give you a breather – because the rest of your life rarely does.",
+        "Getting ready is about to get better.",
+        "Designed for the real lives of women"
+      ]
+    },
+    "visual": {
+      "description": "Two eras. Until 2024 the brand was pink and peach, with a stacked serif name and curved pink stores. Now Heart Red and Bold Brown lead, with peach and Cool Pink behind them. The heart monogram sits large on peach paper bags. Thin grid lines and corner marks, like a pattern cutter's guide, frame the layouts. Anak calls this the facet system. Stores have moved to pale walls, dark wood and arches. Photography favours laughing faces, warm light and close fabric detail.",
+      "colours": [
+        {
+          "hex": "#ba0215",
+          "name": "Heart Red (brand values graphic)"
+        },
+        {
+          "hex": "#3a2316",
+          "name": "Bold Brown (brand values graphic)"
+        },
+        {
+          "hex": "#ffd0b3",
+          "name": "Peach (brand values graphic)"
+        },
+        {
+          "hex": "#fec3d4",
+          "name": "Cool Pink (brand values graphic)"
+        },
+        {
+          "hex": "#d0978a",
+          "name": "Funan store pink, 2019"
+        }
+      ],
+      "type": "The wordmark is a wide sans in capitals with bevelled cuts. Headlines use a high-contrast, flared display face in sentence case.",
+      "logo": "A heart built from the letters L and B, with a capitals wordmark, launched in March 2024 by Anak. It replaced a stacked serif 'Love, Bonito'. The comma stayed. An earlier brand refresh with 72andSunny Singapore dates from 2018."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "To become the number one women's lifestyle group in Southeast Asia.",
+        "year": "2025",
+        "source": "https://vulcanpost.com/885064/love-bonito-to-be-profitable-by-2025/"
+      },
+      {
+        "plan": "To enter new Southeast Asian markets such as Thailand and Vietnam. The store page now lists two Bangkok stores; no Vietnam store is listed.",
+        "year": "2025",
+        "source": "https://vulcanpost.com/885064/love-bonito-to-be-profitable-by-2025/"
+      },
+      {
+        "plan": "To pass S$100 million in revenue and reach profit in 2025. The result is not confirmed here.",
+        "year": "2025",
+        "source": "https://vulcanpost.com/885064/love-bonito-to-be-profitable-by-2025/"
+      },
+      {
+        "plan": "To take the LB Women's Club to more markets as a long-term platform.",
+        "year": "2026",
+        "source": "https://www.marketing-interactive.com/is-community-the-new-currency-for-love-bonito"
+      }
+    ],
+    "tensions": [
+      "Two website breaches, in 2019 and 2026, for a brand built online.",
+      "The best-known co-founder now spends much of her time on her own platform, CLOSER.",
+      "Growth plans sit beside a 2024 round of layoffs and a loss still on the books in 2023.",
+      "'The Asian woman' is one phrase for very different markets, faiths and bodies.",
+      "Former co-founder Velda Tan runs a Singapore label for some of the same shoppers."
+    ],
+    "ourRead": "Opinion. The 2024 identity is strong because it starts from the product: a sleeve, a pocket, a waistband. The weak spot is memory. Shoppers who sent cash in envelopes are now the core customer, and the brand rarely speaks to that shared past. A small archive of the blogshop years would cost little and no global chain could copy it. The lesson for a young label is to name one daily annoyance, fix it, and give the fix a name."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The rubber band that became a blazer",
+        "angle": "One small habit explains the whole design approach in a single picture."
+      },
+      {
+        "hook": "From stamps and ATM slips to 27 stores",
+        "angle": "The manual blogshop years are concrete, and a generation of Singaporeans remembers them."
+      },
+      {
+        "hook": "The founder who said she wasn't the right person",
+        "angle": "Rachel Lim's handover is a rare, frank account of letting go."
+      },
+      {
+        "hook": "Why an online brand took Forever 21's old space",
+        "angle": "A local blogshop replacing a global chain gives a clear then-and-now."
+      },
+      {
+        "hook": "She asked to change the logo before she took the job",
+        "angle": "Dione Song wanted the right to change it agreed before she joined. It shows why identity talks belong at the start."
+      }
+    ],
+    "pillars": [
+      "Fixes: the small clothing problems and how they are solved",
+      "Blogshop years: Singapore's first online shopping generation",
+      "Handover: founders, CEOs and what changes"
+    ],
+    "formats": [
+      "30s vertical film: one garment, one problem, one fix",
+      "Carousel: the logo from stacked serif to heart",
+      "Oral history series with early blogshop customers",
+      "Side-by-side photo essay of the 2017, 2019 and 2024 store interiors"
+    ],
+    "calendar": [
+      {
+        "moment": "Lunar New Year",
+        "idea": "The 2026 mahjong set with artist Jodi Tan as a lesson in useful festive merchandise."
+      },
+      {
+        "moment": "International Women's Day (8 March)",
+        "idea": "How a brand talks about women all year, not for one day."
+      },
+      {
+        "moment": "November (first store anniversary)",
+        "idea": "Ten years since 313@Somerset falls in 2027."
+      },
+      {
+        "moment": "National Day (9 August)",
+        "idea": "A short history of the Singapore blogshop."
+      }
+    ],
+    "care": [
+      "Treat the data breaches as fact, with dates and sources. The 2026 case was under investigation when reported.",
+      "Keep the founders' family matters out of content. Use only what they have said on record about the business.",
+      "Do not speak for all Asian women. Quote real customers instead.",
+      "The heart monogram, product names and campaign photos belong to the brand and its partners."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Love, Bonito: Our Story and values",
+        "url": "https://www.lovebonito.com/intl/global/about-us",
+        "type": "primary"
+      },
+      {
+        "label": "Love, Bonito: store list (Dec 2026)",
+        "url": "https://www.lovebonito.com/intl/global/stores",
+        "type": "primary"
+      },
+      {
+        "label": "PDPC decision [2022] SGPDPC 3, Lovebonito Singapore Pte. Ltd.",
+        "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Commissions-Decisions/Decision--Lovebonito-Singapore-Pte-Ltd--21022022.pdf",
+        "type": "primary"
+      },
+      {
+        "label": "National Library Singapore: Love, Bonito profile",
+        "url": "https://reference.nlb.gov.sg/launch/stories/love-bonito/",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: Rachel Lim on CLOSER (2026)",
+        "url": "https://www.marketing-interactive.com/it-s-not-about-the-biggest-title-in-the-room-love-bonito-founder-rachel-lim-on-closer-conversations",
+        "type": "primary"
+      },
+      {
+        "label": "Marketing-Interactive: Women who lead, Dione Song (2026)",
+        "url": "https://www.marketing-interactive.com/women-who-lead-love-bonito-s-dione-song-on-redefining-asian-fashion-leadership",
+        "type": "primary"
+      },
+      {
+        "label": "Options, The Edge: Dione Song profile (May 2024)",
+        "url": "https://www.optionstheedge.com/topic/style/love-bonito%E2%80%99s-ceo-dione-song-steers-apparel-brand-data-driven-approaches-and-community",
+        "type": "primary"
+      },
+      {
+        "label": "Inside Retail Asia: Dione Song on the rebrand (Mar 2024)",
+        "url": "https://insideretail.asia/2024/03/15/love-bonito-ceo-talks-rebranding-and-subverting-stereotypes-about-asian-women/",
+        "type": "primary"
+      },
+      {
+        "label": "CNA Lifestyle: Velda Tan's fashion journey (2024)",
+        "url": "https://www.channelnewsasia.com/lifestyle/style-beauty/our-second-nature-velda-tan-love-bonito-4135446",
+        "type": "primary"
+      },
+      {
+        "label": "Entrepreneur Asia Pacific: Rachel Lim (Feb 2020)",
+        "url": "https://apac.entrepreneur.com/women-entrepreneur/love-bonitos-rachel-lim-sells-confidence-not-clothes/346251",
+        "type": "primary"
+      },
+      {
+        "label": "Campaign Brief Asia: Anak rebrands Love, Bonito (Mar 2024)",
+        "url": "https://campaignbriefasia.com/2024/03/11/anak-rebrands-womenswear-label-love-bonito/",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: new identity and assortment (Mar 2024)",
+        "url": "https://www.marketing-interactive.com/love-bonito-redefines-womenswear-with-new-brand-identity-and-assortment-strategy",
+        "type": "secondary"
+      },
+      {
+        "label": "CNA advertorial: new brand identity (Mar 2024, paid content)",
+        "url": "https://www.channelnewsasia.com/advertorial/homegrown-womenswear-label-love-bonito-comes-age-new-brand-identity-4172671",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post: from S$500 to first store (Dec 2017)",
+        "url": "https://vulcanpost.com/628312/love-bonito-turned-500-into-multi-million-fashion-powerhouse/",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post: revenue, layoffs and profit target (Apr 2025)",
+        "url": "https://vulcanpost.com/885064/love-bonito-to-be-profitable-by-2025/",
+        "type": "secondary"
+      },
+      {
+        "label": "Yahoo News Singapore: first flagship store (Nov 2017)",
+        "url": "https://sg.news.yahoo.com/online-retailer-love-bonito-opens-first-flagship-store-022255522.html",
+        "type": "secondary"
+      },
+      {
+        "label": "Little Day Out: Funan store (2019)",
+        "url": "https://www.littledayout.com/love-bonito-funan-retail-playground-making-offline-shopping-great-again/",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: first CEO (2021)",
+        "url": "https://www.marketing-interactive.com/love-bonito-promotes-dione-song-to-ceo-first-in-companys-11-year-history",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: US$50m Series C (Oct 2021)",
+        "url": "https://www.marketing-interactive.com/love-bonito-bags-us50m-in-funding-eyes-new-verticals-and-markets",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post: butter. acquisition and cheak (Oct 2022)",
+        "url": "https://vulcanpost.com/806208/love-bonito-launches-activewear-cheak/",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post: Hong Kong flagship (Sep 2023)",
+        "url": "https://vulcanpost.com/840329/spore-label-love-bonito-opens-largest-outlet-in-hk-sees-triple-digit-growth-in-h1-2023/",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: first Philippine store (2024)",
+        "url": "https://www.marketing-interactive.com/love-bonito-first-retail-outlet-philippines",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: S$24,000 fine (2022)",
+        "url": "https://www.marketing-interactive.com/love-bonito-faces-fine-over-2019-data-breach",
+        "type": "secondary"
+      },
+      {
+        "label": "Mothership: website breach (Jul 2026)",
+        "url": "https://mothership.sg/2026/07/love-bonito-website-experienced-security-vulnerability-some-customers-personal-info-possibly-exposed/",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: LB Women's Club (2026)",
+        "url": "https://www.marketing-interactive.com/is-community-the-new-currency-for-love-bonito",
+        "type": "secondary"
+      },
+      {
+        "label": "Marketing-Interactive: Lunar New Year mahjong set (2026)",
+        "url": "https://www.marketing-interactive.com/love-bonito-turns-lunar-new-year-into-a-stylish-game-of-mahjong",
+        "type": "secondary"
+      },
+      {
+        "label": "Pamper.My: Love, Bonito x TOTON (Jul 2026)",
+        "url": "https://www.pamper.my/news/lifestyle/fashion/love-bonito-x-toton-collection-malaysia/",
+        "type": "secondary"
+      },
+      {
+        "label": "Keeta: first Cebu store (2026)",
+        "url": "https://keeta.ph/love-bonito-cebu-store-opening/",
+        "type": "secondary"
+      },
+      {
+        "label": "L'Officiel Singapore: BoF 500 (Oct 2023)",
+        "url": "https://www.lofficielsingapore.com/fashion/love-bonito-makes-bof500-2023-list-as-the-first-singaporeans-in-8-years",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "openQuestions": [
+      "Did the company make a profit in 2025? The April 2025 target was on record; the result was not found in a page we could read.",
+      "A Dealroom headline says losses fell 36% and mentions Middle East plans. The article could not be opened, so neither is used as fact.",
+      "Start year: the brand, the National Library and CNA say 2005. Tatler says 2006.",
+      "When did Viola Tan leave the business, and what is her role now, if any?",
+      "Rachel Lim's current role and time split between Love, Bonito and CLOSER.",
+      "Exact store count. Press says about 27 in 2026; the brand's store page was not fully reconciled.",
+      "Is the Windsor House store in Hong Kong still open? It was photographed in March 2026 but is not on the December 2026 store page.",
+      "Outcome of the PDPC inquiry into the July 2026 breach. Mothership dates the earlier fine to 2024; the PDPC decision is dated 21 February 2022.",
+      "UEN (not checked on ACRA).",
+      "Designer of the 2019 Funan store and photographer of the store picture."
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "Funan store cash desk: pink curved walls, small square tiles and the old stacked serif logo",
+      "maker": "Love, Bonito (photographer not credited)",
+      "date": "2019",
+      "holder": "Entrepreneur Asia Pacific",
+      "licence": "© Love, Bonito",
+      "rights": "reference",
+      "source": "https://apac.entrepreneur.com/women-entrepreneur/love-bonitos-rachel-lim-sells-confidence-not-clothes/346251",
+      "look": "The pink era at full strength. Note the rounded tile column and the LB Concierge sign."
+    },
+    {
+      "file": "img/love-bonito-2.jpg",
+      "asset": "",
+      "title": "Windsor House store in Causeway Bay, Hong Kong, with the 2024 wordmark",
+      "maker": "MAIDNWOMWN BANKWO",
+      "date": "30 March 2026",
+      "holder": "Wikimedia Commons",
+      "licence": "CC0 1.0 (public domain dedication)",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_Great_George_Street_Windsor_House_mall_shop_Love_Bonito_female_clothing_March_2026_N13P_01.jpg",
+      "look": "The current look on an ordinary shopping day: brown frame, white capitals, one small comma."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Peach paper bags with the Heart Red LB monogram",
+      "maker": "Anak for Love, Bonito",
+      "date": "2024",
+      "holder": "Campaign Brief Asia",
+      "licence": "© Love, Bonito / Anak",
+      "rights": "reference",
+      "source": "https://campaignbriefasia.com/2024/03/11/anak-rebrands-womenswear-label-love-bonito/",
+      "look": "The L and B make one heart. Peach is kept from the old identity, and red and brown do the new work."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Lunar New Year mahjong set with floral tile backs and a heart on the dice",
+      "maker": "Love, Bonito with artist Jodi Tan",
+      "date": "2026",
+      "holder": "Marketing-Interactive",
+      "licence": "© Love, Bonito",
+      "rights": "reference",
+      "source": "https://www.marketing-interactive.com/love-bonito-turns-lunar-new-year-into-a-stylish-game-of-mahjong",
+      "look": "The in-house Vivid Blooms print moves from dresses to tiles, and the monogram becomes a die face."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "The three founders at an early brand event: Rachel Lim, Velda Tan and Viola Tan (left to right)",
+      "maker": "Not credited; Vulcan Post credits scene.sg",
+      "date": "",
+      "holder": "Vulcan Post",
+      "licence": "© scene.sg",
+      "rights": "reference",
+      "source": "https://vulcanpost.com/628312/love-bonito-turned-500-into-multi-million-fashion-powerhouse/",
+      "look": "Red and white outfits, a branded banner and a queue of shoppers behind the rope."
+    }
+  ]
+}
