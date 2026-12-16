@@ -1,0 +1,549 @@
+{
+  "added": "2026-12-17",
+  "basics": {
+    "founded": "2014",
+    "founders": [
+      {
+        "name": "Deon Phua",
+        "role": "co-founder; managing director"
+      },
+      {
+        "name": "Russell Ong",
+        "role": "co-founder; leads creative vision"
+      },
+      {
+        "name": "Kevin Too",
+        "role": "co-founder; runs people and projects"
+      },
+      {
+        "name": "Lydia Yang",
+        "role": "co-founder; creative work (role as of 2022)"
+      }
+    ],
+    "ledBy": "Deon Phua, managing director (2025). The 2026 team page lists Deon, Russell, Kevin and Shu.",
+    "legalName": "Tell Your Children Pte. Ltd.",
+    "neighbourhood": "First studio on Tanjong Katong Road (2015); now at 71 Ayer Rajah Crescent (2026)",
+    "outlets": "Online store, plus stockists in Singapore, Taipei, Bangkok, Amsterdam and Adelaide, and HBX online (brand stockist page, 2026). One takeaway coffee kiosk on Arab Street, run with the team behind Folkyard.",
+    "ownership": "founder-led, backed by Louken Group since 2025 (terms not public)",
+    "sector": "Design and retail: illustration studio, murals and streetwear",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tellyourchildren/"
+      },
+      {
+        "label": "Telegram",
+        "url": "https://t.me/tellyourchildren"
+      },
+      {
+        "label": "Shop",
+        "url": "https://www.tellyourchildren.shop/"
+      }
+    ],
+    "uen": "",
+    "website": "https://tellyourchildren.world/"
+  },
+  "brand": {
+    "audience": "Two groups. Marketing teams at large brands and public bodies who want local character in a campaign or space. Streetwear buyers and illustration fans who shop at Dover Street Market or HBX and enjoy fantasy games, cartoons and toys.",
+    "positioning": "Against agencies, it sells a drawn style and a cast of characters clients can borrow. Against streetwear labels, it sells real studio credentials and a story behind each graphic. Few local studios do both at this scale.",
+    "promise": {
+      "proof": "Burrows ran six weeks in public and the Punggol mural had 107 painters. Four of the seven worlds on the site can be entered; three are marked 'Coming Soon'.",
+      "source": "https://tellyourchildren.world/",
+      "status": "claimed",
+      "text": "Building worlds people belong to."
+    },
+    "purpose": {
+      "source": "https://www.tellyourchildren.shop/pages/about",
+      "status": "stated",
+      "text": "To offer a brief respite from the mundane, through image-making and storytelling."
+    },
+    "values": [
+      {
+        "evidence": "The same studio has made murals, jackets, a chair, ceramics, a zine game and a coffee kiosk.",
+        "inTheirWords": "We are all on a journey of endless curiosity.",
+        "source": "https://www.tellyourchildren.shop/pages/about",
+        "status": "evidenced",
+        "value": "Curiosity"
+      },
+      {
+        "evidence": "Murals are still painted by hand. The Punggol wall is 132 metres.",
+        "inTheirWords": "focusing on the craft as opposed to the profile of the client",
+        "source": "https://vulcanpost.com/641873/tell-your-children-creative-studio-singapore/",
+        "status": "evidenced",
+        "value": "Craft before client names"
+      },
+      {
+        "evidence": "107 people painted the Punggol mural. Products are shared with Snug Woodwork, rousong.ware and illustrator Kristal Melson.",
+        "inTheirWords": "We like to work with other creators",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "status": "evidenced",
+        "value": "Making with others"
+      },
+      {
+        "evidence": "The own-character work supports it. In 2019 the founders also said client briefs always set limits.",
+        "inTheirWords": "We’ve always stayed true to our beliefs, no matter the trend or expectation.",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "status": "claimed",
+        "value": "Staying true to their own taste"
+      },
+      {
+        "evidence": "Many of the murals are free to see in public places, and the core graphic tee is S$65.",
+        "inTheirWords": "Art doesn’t require an instruction manual",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "status": "evidenced",
+        "value": "Art without barriers"
+      }
+    ],
+    "visual": {
+      "colours": [
+        {
+          "hex": "#faf365",
+          "name": "Logo yellow (home page artwork)"
+        },
+        {
+          "hex": "#799f15",
+          "name": "Swamp green (home page artwork)"
+        },
+        {
+          "hex": "#54cde4",
+          "name": "Pond blue (home page artwork)"
+        },
+        {
+          "hex": "#967fa6",
+          "name": "Wizard purple (tee print)"
+        },
+        {
+          "hex": "#a2484d",
+          "name": "Coat red (A History of Healing mural)"
+        }
+      ],
+      "description": "Thick black outlines, flat bright colour and round-eyed characters, in the line of skate graphics and Saturday cartoons. The home page is one large drawing: a castle above a green swamp, with every character hiding in it. Dungeon pieces go darker, with purple, black and acid green. Public murals are calmer, with broad flat shapes, faces and plants. Product photos are plain and daylit, so the graphic does the work. Text on the site is set small around the art.",
+      "logo": "The full name in fat hand-drawn capitals, bent to fill an oval. It is recoloured and redrawn freely, as a badge, sticker or sign. The short form is TYC. When the oval was first used is not on record.",
+      "type": "Hand-drawn lettering, different for each project: swollen letters in the oval badge, jagged horror-comic letters on the wizard tee, blackletter for The Dungeon."
+    },
+    "voice": {
+      "description": "Dry, odd and warm. Short sentences that set up a world, then undercut it. Project pages often open with a 'what if' question. The shop's FAQ answers questions about curiosity with emoticons. In interviews the founders are blunt about money and effort.",
+      "samples": [
+        "The Wizard calls them experiments. They have other ideas.",
+        "Some Things Are Just Happy To Be Here",
+        "What if the thing you loved making became the place that kept you in?",
+        "Things we have drawn, painted, built, launched and occasionally made much larger than expected.",
+        "An unlikely pairing. An inevitable result."
+      ]
+    }
+  },
+  "content": {
+    "calendar": [
+      {
+        "idea": "Look back at Burrows and the 100-metre tunnel under Funan.",
+        "moment": "January (Light to Night Singapore)"
+      },
+      {
+        "idea": "Paradise Shores then, and the new Paradise Shores world to come.",
+        "moment": "8 May (first studio opening, 2015)"
+      },
+      {
+        "idea": "Walls that hold neighbourhood memory, from a Joo Chiat clinic to Punggol's kampung.",
+        "moment": "National Day (9 August)"
+      },
+      {
+        "idea": "Return to the wall with some of the people who painted it.",
+        "moment": "November (Punggol mural anniversary)"
+      }
+    ],
+    "care": [
+      "Characters, murals and lettering are TYC's copyright. Ask before reusing any of them.",
+      "Client marks (Nike, McDonald's, Godzilla, CHAGEE, Pizza Hut) need their owners' permission.",
+      "The film behind the name is an anti-drug picture. State the fact and do not play on drug references.",
+      "Lydia Yang is a co-founder but is not on the 2026 team page. Do not guess why.",
+      "Credit Shaping Hearts artists Simeon Tan and Ezra Chan Yi, and Design Factory @ SIT, for the Punggol mural."
+    ],
+    "formats": [
+      "60s vertical film: one mural from sketch to last coat",
+      "Carousel: the Wizard's story told against the studio's own timeline",
+      "Walking map of TYC walls in Joo Chiat, Chinatown and Punggol",
+      "Object close-up: how a construction barrier became the Seating Duck"
+    ],
+    "hooks": [
+      {
+        "angle": "A real number and a very Singaporean decision in one line.",
+        "hook": "They made S$11,000 in a year, then went full time"
+      },
+      {
+        "angle": "A fantasy clothing line turns out to be about creative burnout.",
+        "hook": "The wizard is the founders"
+      },
+      {
+        "angle": "The odd name has a traceable source most fans may not know.",
+        "hook": "A studio named after a 1936 film's working title"
+      },
+      {
+        "angle": "In 2019 they said their own murals bored them too quickly to live with.",
+        "hook": "The mural studio with plain white walls"
+      },
+      {
+        "angle": "The record matters less than who held the brushes.",
+        "hook": "107 people, 132 metres, one wall"
+      }
+    ],
+    "pillars": [
+      "Walls: the places in Singapore that TYC has painted, and what stood there before",
+      "Worlds: how a doodle becomes a character, a tee and a tunnel",
+      "Work: the honest business of running a studio with friends"
+    ]
+  },
+  "evidence": {
+    "confidence": "high",
+    "lastChecked": "2026-12-17",
+    "openQuestions": [
+      "UEN and incorporation date (not checked on ACRA).",
+      "What Louken Group's 2025 partnership involves: a stake, funding or services.",
+      "Lydia Yang's current role; she is not on the 2026 team page.",
+      "When the studio left Tanjong Katong Road, and whether the Neighbor shop still runs.",
+      "When the Arab Street coffee kiosk opened, and whether it is still trading.",
+      "Who drew the oval logo and when it was first used.",
+      "Straatosphere (2015) says artists Gilbert & George used a TYC sticker found in East London in one of their works. Which work?",
+      "What became of the NFT project mentioned in 2022."
+    ],
+    "sources": [
+      {
+        "label": "Tell Your Children: About",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/about"
+      },
+      {
+        "label": "Tell Your Children: Universe",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/universe"
+      },
+      {
+        "label": "Tell Your Children: The Dungeon",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/universe/the-dungeon"
+      },
+      {
+        "label": "Tell Your Children: Our Punggol Story project",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/projects/ourpunggolstory-pdd"
+      },
+      {
+        "label": "Tell Your Children: A History of Healing project",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/projects/ahistoryofhealing"
+      },
+      {
+        "label": "Tell Your Children: Burrows project",
+        "type": "primary",
+        "url": "https://tellyourchildren.world/projects/lighttonightsg"
+      },
+      {
+        "label": "Tell Your Children shop: About",
+        "type": "primary",
+        "url": "https://www.tellyourchildren.shop/pages/about"
+      },
+      {
+        "label": "Tell Your Children shop: Stockists",
+        "type": "primary",
+        "url": "https://www.tellyourchildren.shop/pages/stockists"
+      },
+      {
+        "label": "Her World: interview with Deon Phua and Russell Ong (Dec 2025)",
+        "type": "primary",
+        "url": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children"
+      },
+      {
+        "label": "SNKRDUNK Magazine: interview with the founders (Aug 2022)",
+        "type": "primary",
+        "url": "https://snkrdunk.com/en/magazine/2022/08/08/interview-how-to-start-your-own-creative-studio-in-singapore-tell-your-children/?slide=right"
+      },
+      {
+        "label": "Hype & Stuff: interview with the founders (Nov 2019)",
+        "type": "primary",
+        "url": "https://hypeandstuff.com/meet-tellyourchildren-studios/"
+      },
+      {
+        "label": "Vulcan Post: interview with the founders (Jul 2018)",
+        "type": "primary",
+        "url": "https://vulcanpost.com/641873/tell-your-children-creative-studio-singapore/"
+      },
+      {
+        "label": "Home & Decor, from The Business Times (Apr 2017)",
+        "type": "secondary",
+        "url": "https://www.homeanddecor.com.sg/design/news/tell-your-children-singapore-mural-artist-collective-part-2-of-4/"
+      },
+      {
+        "label": "Straatosphere: studio launch (May 2015)",
+        "type": "secondary",
+        "url": "https://straatosphere.com/tell-your-children-art-collective-studio-launch-may-2015/"
+      },
+      {
+        "label": "Straatosphere: feature on the collective (Sep 2015)",
+        "type": "secondary",
+        "url": "https://straatosphere.com/tell-your-children-interview/"
+      },
+      {
+        "label": "National Gallery Singapore: Burrows, Light to Night 2026",
+        "type": "primary",
+        "url": "https://www.nationalgallery.sg/sg/en/festivals/light-to-night-singapore-2026/events/Burrows.html"
+      },
+      {
+        "label": "Singapore Institute of Technology: Punggol mural (Dec 2025)",
+        "type": "primary",
+        "url": "https://www.singaporetech.edu.sg/news/people-pdd-co-creating-inclusive-mural-punggol-digital-district"
+      },
+      {
+        "label": "SG Mark: Our Punggol Story",
+        "type": "primary",
+        "url": "https://sgmark.org/winners/our-punggol-story/"
+      },
+      {
+        "label": "Louken Group: 2025 Year in Review",
+        "type": "primary",
+        "url": "https://www.loukengroup.com/year-in-review-2025"
+      },
+      {
+        "label": "Marketing-Interactive: Pizza Hut capsule (Jun 2025)",
+        "type": "secondary",
+        "url": "https://www.marketing-interactive.com/pizza-hut-singapore-serves-style-with-first-streetwear-collab"
+      },
+      {
+        "label": "Her World: Kampong Glam guide (coffee kiosk)",
+        "type": "secondary",
+        "url": "https://www.herworld.com/life/full-day-kampong-glam-where-eat-shop-and-wander?ai-allowed=1"
+      }
+    ]
+  },
+  "future": {
+    "ourRead": "The studio's best story is the one it hides: four friends, S$11,000 and a wizard who forgot why he made things. We would put the founders back beside the characters. Pick one lead, the Wizard, and let the others follow. Show the hand at work, because painted walls are proof no software can fake. The lesson for small labels is simple. Own something a client can borrow, and the next brief starts with you.",
+    "stated": [
+      {
+        "plan": "Open three more worlds online: Office Daze, Paradise Shores and Forbidden Pond, all marked 'Coming Soon'.",
+        "source": "https://tellyourchildren.world/universe",
+        "year": "2026"
+      },
+      {
+        "plan": "Place its characters in other brands' campaigns, products and spaces; the Badlands page invites proposals for Cowboy Bob.",
+        "source": "https://tellyourchildren.world/universe/badlands",
+        "year": "2026"
+      },
+      {
+        "plan": "New merchandise, new events and collaborations it could not yet name.",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "year": "2025"
+      }
+    ],
+    "tensions": [
+      "Client work pays; original characters take time. The founders have named this pull since 2019.",
+      "Seven worlds at once can blur which character leads.",
+      "Own characters now share the shop with licensed ones such as Godzilla.",
+      "Outside backing arrived just as the studio turned to its own voice.",
+      "Discounted studio-sale stock sits close to full-price pieces."
+    ]
+  },
+  "history": {
+    "origin": "Deon Phua, Russell Ong, Kevin Too and Lydia Yang all studied visual communication at Temasek Polytechnic. Deon had the idea of a studio while the three men were serving National Service. None of them wanted to go to university. They began as an art collective in 2014. A friend's recommendation brought their first mural, for the drinks brands Hendrick's Gin and Sailor Jerry. They earned S$11,000 in that whole first year, by Russell's account. They took it as a reason to go full time in 2015, not to stop. That May they opened a studio inside Glitch, an urban art gallery on Tanjong Katong Road.",
+    "pivots": "Covid-19 cancelled projects while rent and wages carried on. By 2022 the team of seven also ran a shop called Neighbor and a podcast, and was working on an NFT project. The larger turn came in 2025. After a decade of commercial work, the studio put its own characters first: a clothing line, then a public installation. Its website now calls it a 'culture-led creative IP studio'.",
+    "recognition": [
+      {
+        "source": "https://sgmark.org/winners/our-punggol-story/",
+        "what": "Singapore Good Design Mark (SG Mark), Experience Design, for Our Punggol Story (shared with Design Factory @ SIT and Shaping Hearts artists)",
+        "year": "2026"
+      },
+      {
+        "source": "https://tellyourchildren.world/projects/ourpunggolstory-pdd",
+        "what": "Singapore Book of Records: longest hand-painted mural in Singapore, 132 metres (as stated by TYC)",
+        "year": "2025"
+      },
+      {
+        "source": "https://www.nationalgallery.sg/sg/en/festivals/light-to-night-singapore-2026/events/Burrows.html",
+        "what": "Commissioned artist, Light to Night Singapore, National Gallery Singapore",
+        "year": "2026"
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Four Temasek Polytechnic design graduates start Tell Your Children as an art collective.",
+        "source": "https://tellyourchildren.world/about",
+        "year": "2014"
+      },
+      {
+        "event": "The first studio opens inside Glitch Singapore on Tanjong Katong Road on 8 May, with an art show called Paradise Shores.",
+        "source": "https://straatosphere.com/tell-your-children-art-collective-studio-launch-may-2015/",
+        "year": "2015"
+      },
+      {
+        "event": "The four take their work on tour to six cities in the US and Canada.",
+        "source": "https://vulcanpost.com/641873/tell-your-children-creative-studio-singapore/",
+        "year": "2015"
+      },
+      {
+        "event": "TYC paints A History of Healing in Joo Chiat for the Singapore Tourism Board's Katong Joo Chiat Art Circuit.",
+        "source": "https://tellyourchildren.world/projects/ahistoryofhealing",
+        "year": "2019"
+      },
+      {
+        "event": "A capsule with US label The Hundreds draws on Singapore housing flats and the sitcom Under One Roof.",
+        "source": "https://tellyourchildren.world/projects/thehundreds",
+        "year": "2021"
+      },
+      {
+        "event": "TYC curates a three-day festival at Foot Locker Orchard Central for the Nike Air Force 1's 40th anniversary.",
+        "source": "https://tellyourchildren.world/projects/joinforceswithtyc",
+        "year": "2022"
+      },
+      {
+        "event": "The studio releases a unisex clothing line built around a wizard character, stocked at Dover Street Market Singapore.",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "year": "2025"
+      },
+      {
+        "event": "Louken Group, a Singapore brand and venture firm, says it partnered with TYC during the year.",
+        "source": "https://www.loukengroup.com/year-in-review-2025",
+        "year": "2025"
+      },
+      {
+        "event": "Our Punggol Story, a 132-metre community mural, is unveiled at Punggol Digital District on 16 November.",
+        "source": "https://www.singaporetech.edu.sg/news/people-pdd-co-creating-inclusive-mural-punggol-digital-district",
+        "year": "2025"
+      },
+      {
+        "event": "Burrows, a world of TYC's own characters, fills the Funan underground link for Light to Night Singapore from 9 January to 22 February.",
+        "source": "https://www.nationalgallery.sg/sg/en/festivals/light-to-night-singapore-2026/events/Burrows.html",
+        "year": "2026"
+      }
+    ]
+  },
+  "images": [
+    {
+      "asset": "",
+      "date": "2019 (mural)",
+      "file": "",
+      "holder": "Tell Your Children website",
+      "licence": "© Tell Your Children",
+      "look": "The old shutters and windows stay in place, so the mother holds her child around a working building.",
+      "maker": "Tell Your Children (photographer not credited)",
+      "rights": "reference",
+      "source": "https://tellyourchildren.world/projects/ahistoryofhealing",
+      "title": "A History of Healing mural on a former maternal and child health clinic, Joo Chiat"
+    },
+    {
+      "asset": "",
+      "date": "2026",
+      "file": "",
+      "holder": "Tell Your Children website",
+      "licence": "© Tell Your Children",
+      "look": "Dozens of small goggle-eyed creatures share one mushroom village, and the tunnel keeps going.",
+      "maker": "Tell Your Children (photographer not credited)",
+      "rights": "reference",
+      "source": "https://tellyourchildren.world/projects/lighttonightsg",
+      "title": "Burrows mural panels in the Funan underground link, Light to Night Singapore"
+    },
+    {
+      "asset": "",
+      "date": "2025",
+      "file": "",
+      "holder": "Tell Your Children website",
+      "licence": "© Tell Your Children",
+      "look": "A kampung house and bicycle open the wall; it runs on almost out of sight.",
+      "maker": "Tell Your Children (photographer not credited)",
+      "rights": "reference",
+      "source": "https://tellyourchildren.world/projects/ourpunggolstory-pdd",
+      "title": "Our Punggol Story, the 132-metre community mural at Punggol Digital District"
+    },
+    {
+      "asset": "",
+      "date": "",
+      "file": "",
+      "holder": "Tell Your Children website",
+      "licence": "© Tell Your Children",
+      "look": "The wizard's claws grip the studio's own name, drawn like a horror-comic burst.",
+      "maker": "Tell Your Children (photographer not credited)",
+      "rights": "reference",
+      "source": "https://tellyourchildren.world/universe/the-dungeon",
+      "title": "Wizard graphic tee from the Dungeon clothing line, back print"
+    },
+    {
+      "asset": "",
+      "date": "2026",
+      "file": "",
+      "holder": "Tell Your Children website",
+      "licence": "© Tell Your Children",
+      "look": "Characters from several worlds hide around the swamp, with a sign that reads 'Trust the detours'.",
+      "maker": "Tell Your Children (photographer not credited)",
+      "rights": "reference",
+      "source": "https://tellyourchildren.world/",
+      "title": "Home page artwork with the oval Tell Your Children logo"
+    }
+  ],
+  "name": "Tell Your Children",
+  "oneLine": "Singapore illustration studio, started by four polytechnic friends in 2014, that now builds its own characters, clothing and worlds.",
+  "slug": "tell-your-children",
+  "story": {
+    "asTold": "The studio says it began when a group of friends shared an impatience with the conventional paths laid out for them. An art collective grew through illustration, murals and visual experiments. One wall led to another. Paper became products. Projects became campaigns, spaces and installations. The shop puts it another way: the studio was founded as a reaction to the monotony of everyday life. Its motto is that there is no final destination, only a journey of endless curiosity.",
+    "gap": "The brand tells the poetic half and leaves out the practical one. Its About page skips the S$11,000 year, the name's film origin and the four founders' full names. Louken's backing appears only as a footer line. The wizard locked in his own dungeon is the founders' story, but a shopper has to read an interview to learn that.",
+    "language": [
+      {
+        "meaning": "The original working title of Reefer Madness, a 1936 American cult film. Deon also says it fits a wish to leave a legacy for the next generation.",
+        "term": "Tell Your Children"
+      },
+      {
+        "meaning": "Operationally Ready Date: the day a Singaporean finishes full-time National Service. The studio's start is timed by it.",
+        "term": "ORD"
+      },
+      {
+        "meaning": "Singlish for 'all right then'. The words Russell uses for the decision to go full time.",
+        "term": "Ok lah"
+      },
+      {
+        "meaning": "Intellectual property. Here it means characters and worlds the studio owns and can license.",
+        "term": "IP"
+      },
+      {
+        "meaning": "The main campaign image that every other piece of artwork is drawn from.",
+        "term": "Key visual"
+      }
+    ],
+    "onRecord": "Press fills in the numbers. The four founders are named in every early feature. They made S$11,000 in 2014. In 2017 a mural cost S$4,000 to S$15,000 and took a day to a week. By 2018 the client list included Uniqlo, Razer and MTV. National Gallery Singapore, SG Mark and the Singapore Institute of Technology all document recent public work. Deon told Her World in 2025 that the wizard story mirrors the studio's own: after more than a decade of commercial work, they wanted to reconnect with their creative identity.",
+    "place": "Tanjong Katong Road is the origin address. In 2019 the shopfront had no signboard, only the words 'By Appointment Only', and the walls inside were plain white. The public story sits on other people's walls: a former maternal and child health clinic in Joo Chiat, the CHAGEE shophouse on Pagoda Street, the promenade at Punggol Digital District. The coffee kiosk is at 43 Arab Street. The studio now lists an address at 71 Ayer Rajah Crescent.",
+    "quotes": [
+      {
+        "quote": "Ok lah, let’s full time this!",
+        "source": "https://snkrdunk.com/en/magazine/2022/08/08/interview-how-to-start-your-own-creative-studio-in-singapore-tell-your-children/?slide=right",
+        "who": "Russell Ong, co-founder, on learning they had made S$11,000 in a year (2022)"
+      },
+      {
+        "quote": "Back then, it was hard to find clients, but now, it’s hard to find clients who have the budget to do what we want.",
+        "source": "https://hypeandstuff.com/meet-tellyourchildren-studios/",
+        "who": "Deon Phua, co-founder (2019)"
+      },
+      {
+        "quote": "After more than a decade of commercial work, we wanted to reconnect with our creative identity",
+        "source": "https://www.herworld.com/pov/affordable-art-singapore-dungeons-dragons-meets-streetwear-tell-your-children",
+        "who": "Deon Phua, co-founder (2025)"
+      }
+    ],
+    "signatures": [
+      {
+        "name": "Large hand-painted murals",
+        "why": "Walls made the studio's name, from a drinks office to a 132-metre promenade."
+      },
+      {
+        "name": "The Wizard and the Dungeon",
+        "why": "A maker trapped by the thing he loved making: the founders' own story as a character, sold as tees, zines and jackets."
+      },
+      {
+        "name": "Sunny Patch (Fruits & Veggies)",
+        "why": "Sleepy-eyed produce with no purpose, now also ceramics made with rousong.ware."
+      },
+      {
+        "name": "The Seating Duck",
+        "why": "A flat-packed birch chair made with Snug Woodwork, inspired by construction barriers and playgrounds."
+      },
+      {
+        "name": "Burrows",
+        "why": "The first of TYC's own worlds to run as a public installation, along 100 metres under Funan."
+      }
+    ]
+  },
+  "updated": "2026-12-17"
+}
