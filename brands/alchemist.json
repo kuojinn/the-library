@@ -1,0 +1,489 @@
+{
+  "slug": "alchemist",
+  "name": "Alchemist",
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "oneLine": "Singapore coffee bar chain, founded 2016 by barista Will Leow, that sells good coffee without the jargon, now in Tokyo and Taipei.",
+  "basics": {
+    "legalName": "Alchemist Works Pte. Ltd.",
+    "uen": "201600882E",
+    "founded": "2016 (company incorporated 14 January 2016)",
+    "founders": [
+      {
+        "name": "Will Leow",
+        "role": "founder and CEO"
+      }
+    ],
+    "ledBy": "Will Leow, founder and CEO (Inside Retail, July 2025)",
+    "sector": "Food and drink: coffee bars and roastery",
+    "neighbourhood": "International Plaza, Anson Road, in the CBD (first bar)",
+    "outlets": "22 coffee bars in December 2026: 16 in Singapore, 3 in Tokyo, 3 in Taipei (brand store list)",
+    "ownership": "founder-led",
+    "website": "https://alchemist.global",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/alchemist.sg/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/alchemistsg/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "Alchemist opened in 2016 as one small coffee bar at International Plaza on Anson Road. Will Leow, a barista, founded it. Third-wave coffee was at its peak and cafes opened and closed fast. The brand says it chose one job: serve quality coffee and make it easy to come back to. The bar sat at the front, facing the customer. Machines went to the back. A black-and-white letterboard held the menu. Stainless steel counters and plain wooden shelves were picked because they last. Those choices became the template for every store since.",
+    "timeline": [
+      {
+        "year": "2016",
+        "event": "Alchemist Works Pte. Ltd. is incorporated on 14 January as a cafe business.",
+        "source": "https://www.sgpbusiness.com/id/EACR0201600882EO"
+      },
+      {
+        "year": "2016",
+        "event": "The first coffee bar opens at International Plaza, 10 Anson Road.",
+        "source": "https://alchemist.global/blogs/news/chapter-1-from-day-one"
+      },
+      {
+        "year": "2023",
+        "event": "Design studio Wynk Collaborative starts working on Alchemist stores, beginning with 71 Robinson.",
+        "source": "https://alchemist.global/blogs/news/chapter-4-familiar-corners"
+      },
+      {
+        "year": "2025",
+        "event": "Alchemist opens its first two stores outside Singapore, in Aoyama (24 June) and Asakusa (30 June), Tokyo.",
+        "source": "https://asiafoodjournal.com/crafted-in-singapore-brewed-in-tokyo-home-grown-alchemist-opens-first-japan-outposts/"
+      },
+      {
+        "year": "2025",
+        "event": "The chain runs 11 stores in Singapore and sets a target of 10 stores in Japan by 2028.",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "year": "2026",
+        "event": "A Taipei flagship opens in Da'an, inside a Japanese-era official residence from around 1930.",
+        "source": "https://www.tatlerasia.com/dining/food/alchemist-daan-flagship-store-grand-opening-de"
+      },
+      {
+        "year": "2026",
+        "event": "A 10th-anniversary pop-up and exhibition runs from 1 June to 31 August at the new Arab Street store.",
+        "source": "https://alchemist.global/blogs/news/chapter-1-from-day-one"
+      },
+      {
+        "year": "2026",
+        "event": "The Khong Guan Building bar ranks No. 36 on the Asia Pacific 100 Best Coffee Shops 2026 list.",
+        "source": "https://danielfooddiary.com/2026/11/12/asiapacifics100best/"
+      },
+      {
+        "year": "2026",
+        "event": "The store list shows 16 Singapore bars, 3 in Tokyo (Aoyama, Asakusa, Kyobashi) and 3 in Taipei (Dihua, Da'an, Dunhua).",
+        "source": "https://alchemist.global/pages/stores"
+      }
+    ],
+    "pivots": "Alchemist grew from one CBD bar to 16 Singapore stores in ten years, mostly weekday office locations with 8am to 5pm hours, then malls such as Plaza Singapura, Funan and Tampines Mall. In 2025 it went abroad, to Tokyo, through Alchemist Japan Co., Ltd. Taipei followed. It also moved into retail coffee: beans, drip bags, capsules and soluble.",
+    "recognition": [
+      {
+        "what": "Asia Pacific 100 Best Coffee Shops 2026, No. 36 (Khong Guan Building)",
+        "year": "2026",
+        "source": "https://danielfooddiary.com/2026/11/12/asiapacifics100best/"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "Alchemist tells a ten-year story in ten chapters on its own site. It started with one bar and one aim: serve a good cup of coffee. It calls itself a company of baristas. Its founding team all started behind the bar. The name, it says, pays tribute to the craft of the barista. It rejects the label 'specialty coffee' because the word can breed complacency. It wants coffee that needs no vocabulary, served from a short menu where a 'White' is the default milk coffee.",
+    "onRecord": "The company register shows Alchemist Works Pte. Ltd. incorporated on 14 January 2016, live, with cafes as its main activity. Trade press in July 2025 counted 11 Singapore stores and reported the first Tokyo stores in Aoyama and Asakusa, run by Alchemist Japan Co., Ltd. Press describe the first site as a CBD coffee stand, but give its size as 4 square metres or 12 square metres. Tatler reported the Taipei Da'an flagship in March 2026.",
+    "gap": "The brand's own history is told almost entirely without names. Will Leow appears in the press, not in the anniversary chapters. The story is about baristas, but the founder's barista years and the first stand's real size go untold. The 'not specialty' stance also sits beside a top-40 ranking on a specialty coffee list.",
+    "signatures": [
+      {
+        "name": "The 'White'",
+        "why": "A single default milk coffee replaces the usual flat white, latte and cappuccino choice."
+      },
+      {
+        "name": "Black-and-white letterboard menu",
+        "why": "Used since the first bar and kept in every store as a fixed sign of the brand."
+      },
+      {
+        "name": "Stainless steel counter, machines at the back",
+        "why": "The bar stays open so nothing sits between the customer and the barista."
+      },
+      {
+        "name": "Dark Matter, Equilibrium and Lumos blends",
+        "why": "Three house blends map to the bold, balanced and bright profiles the roastery uses."
+      },
+      {
+        "name": "Coffee Waste Initiative",
+        "why": "Spent grounds become hand and body soap and test textile boards, shown at Dihua and The Sail."
+      }
+    ],
+    "place": "International Plaza on Anson Road is the first bar and still trades on weekday office hours. The Khong Guan Building bar on MacTaggart Road, near Tai Seng, is the one ranked in the Asia Pacific top 100 and opens on weekends. The Arab Street store hosted the 10th-anniversary pop-up. In Taipei, the Da'an flagship sits in a restored Japanese-era house.",
+    "language": [
+      {
+        "term": "White",
+        "meaning": "Alchemist's one default milk-based coffee on the menu."
+      },
+      {
+        "term": "Bold, balanced, bright",
+        "meaning": "The three taste profiles used to roast and sort its coffees."
+      },
+      {
+        "term": "Ready to Brew",
+        "meaning": "The brand's range of drip bags, capsules and soluble coffee."
+      },
+      {
+        "term": "Third wave",
+        "meaning": "Trade term for the craft-led coffee movement that peaked when Alchemist opened in 2016."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "We always seek opportunities to create meaningful stores rather than mindless expansion.",
+        "who": "Will Leow, founder and CEO",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "quote": "The name 'Alchemist' itself pays tribute to the daily work of baristas and the craft of coffee.",
+        "who": "Will Leow, founder and CEO",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "quote": "We've always admired Japan's deep-rooted coffee culture and attention to detail,",
+        "who": "Will Leow, founder",
+        "source": "https://asiafoodjournal.com/crafted-in-singapore-brewed-in-tokyo-home-grown-alchemist-opens-first-japan-outposts/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "Making quality coffee approachable and accessible to all.",
+      "source": "https://alchemist.global/pages/about",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Quality and consistency",
+        "inTheirWords": "Simplicity, for us, is a system guided by five principles: quality, consistency, simplicity, approachability, and accessibility.",
+        "source": "https://alchemist.global/blogs/news/chapter-2-simply-coffee",
+        "evidence": "Two espresso choices and two to four filters across every store; own roastery with set roast profiles.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Barista as a career",
+        "inTheirWords": "Made of 100% baristas.",
+        "source": "https://alchemist.global/pages/about",
+        "evidence": "Named staff in operations, training, Japan and Taiwan roles who started at the bar; a Singapore National Brewer's Cup champion leads learning and development.",
+        "status": "claimed"
+      },
+      {
+        "value": "Restraint",
+        "inTheirWords": "If something doesn't add value, we leave it out.",
+        "source": "https://alchemist.global/blogs/news/chapter-6-the-small-things",
+        "evidence": "Short menu, limited text on bags, one colour family of blues, whites and greys.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Belonging to the place",
+        "inTheirWords": "The aim isn't to stand out but to belong.",
+        "source": "https://alchemist.global/blogs/news/chapter-4-familiar-corners",
+        "evidence": "Each store's design changes with its building, from a CBD bar to a 1930s house in Taipei.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Taking responsibility for waste",
+        "inTheirWords": "We no longer believe our work ends with serving coffee.",
+        "source": "https://alchemist.global/blogs/news/chapter-7-more-than-coffee",
+        "evidence": "Soap made from spent grounds is on sale; the brand says it has not yet earned the word 'sustainability'.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "A good, consistent cup of coffee you can come back to every day, without needing the right words to order it.",
+      "source": "https://alchemist.global/blogs/news/chapter-2-simply-coffee",
+      "proof": "Same menu structure across 22 stores in three cities and a top-40 Asia Pacific ranking in 2026. No public data on consistency checks.",
+      "status": "inferred"
+    },
+    "audience": "Office workers in the CBD who want a fast, reliable cup, plus mall shoppers and weekend visitors to the larger stores. The brand also aims at people not yet into coffee. Abroad it targets Tokyo and Taipei city crowds who already know good coffee.",
+    "positioning": "Sits between the hushed, single-store specialty cafe and mass chains like Starbucks. It takes third-wave quality and strips out the jargon, theatre and long menus. Its edge is scale with consistency: many small bars, one menu logic, its own roastery.",
+    "voice": {
+      "description": "Calm, plain and lower-case in places. Short declarative sentences. Talks about care, restraint and the barista. Avoids hype and the word 'specialty'. Reads more like a design studio than a cafe.",
+      "samples": [
+        "Coffee Made Accessible",
+        "Making quality coffee approachable and accessible to all.",
+        "Made of 100% baristas.",
+        "Good coffee should be easy to enjoy."
+      ]
+    },
+    "visual": {
+      "description": "Deep navy is the brand colour, set against white, grey and brushed stainless steel. The wordmark is a wide, all-caps sans serif. Coffee comes in navy flat-bottom bags with a white label panel. Every store has a black letterboard menu, a steel counter and dark timber shelving stacked with navy bags. Around that kit, each store changes: blue-panelled bar at Khong Guan, plain steel at International Plaza, warm timber posts in Taipei. Agency 360&5 designed the website.",
+      "colours": [
+        {
+          "hex": "#112c47",
+          "name": "Alchemist navy (wordmark)"
+        },
+        {
+          "hex": "#1f4064",
+          "name": "Bag blue (Dark Matter bag)"
+        },
+        {
+          "hex": "#e7e8ea",
+          "name": "Counter white (International Plaza)"
+        },
+        {
+          "hex": "#aaa7a8",
+          "name": "Stainless steel grey"
+        },
+        {
+          "hex": "#c38e66",
+          "name": "Taipei timber (Da'an store)"
+        }
+      ],
+      "type": "A wide geometric all-caps sans serif for ALCHEMIST, spaced out. Menus use a condensed sans in white on black letterboards.",
+      "logo": "A plain wordmark, ALCHEMIST, in navy or white, with no symbol. No record of earlier logos was found."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Reach 10 stores in Japan by 2028, starting in Tokyo.",
+        "year": "2025",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "plan": "Open two stores in Taipei in 2025.",
+        "year": "2025",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "plan": "Work across several markets at the same time over the next few years.",
+        "year": "2025",
+        "source": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/"
+      },
+      {
+        "plan": "Keep growing the Coffee Waste Initiative as an ongoing, unfinished project.",
+        "year": "2026",
+        "source": "https://alchemist.global/blogs/news/chapter-7-more-than-coffee"
+      }
+    ],
+    "tensions": [
+      "Rising green coffee costs against a promise of accessible prices.",
+      "Keeping one feel across 22 stores and three countries.",
+      "Many CBD stores close on weekends, tying sales to office life.",
+      "Crowded Singapore market, including Apartment Coffee and Homeground on the same 2026 list."
+    ],
+    "ourRead": "Alchemist has done what few Singapore cafes manage: it scaled quietly and kept a design language. Its weak spot is that the story has no faces. Ten chapters, and the founder barely appears. There is a strong content seam in the people: baristas who became managers in Tokyo and Taipei, a national brewing champion who trains staff, the decision to put machines at the back. Human stories would give the calm brand some warmth without breaking its restraint."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The cafe chain that refuses to call itself specialty",
+        "angle": "A counter-intuitive stance from a brand ranked in Asia's top 40."
+      },
+      {
+        "hook": "Why the espresso machine is at the back",
+        "angle": "One layout decision explains the whole brand in a single shot."
+      },
+      {
+        "hook": "From a CBD stand to a 1930s house in Taipei",
+        "angle": "Ten years of growth told through three very different buildings."
+      },
+      {
+        "hook": "Just order a White",
+        "angle": "How a single menu word removed the fear of ordering coffee."
+      },
+      {
+        "hook": "Your coffee grounds, back as soap",
+        "angle": "The waste project shows a takeaway business facing its own bins."
+      }
+    ],
+    "pillars": [
+      "The bar: barista craft and the people behind it",
+      "The space: one kit of parts, many buildings",
+      "The cup: plain-language coffee from their own roastery"
+    ],
+    "formats": [
+      "30s vertical film from behind the bar at International Plaza at 8am",
+      "Carousel of 6 stores side by side: what stays, what changes",
+      "Short profiles of baristas who now run the Tokyo and Taipei stores",
+      "Close-up product film on the letterboard menu being changed"
+    ],
+    "calendar": [
+      {
+        "moment": "Late May / June (founding anniversary)",
+        "idea": "A yearly 'chapter' post on one decision from the first bar."
+      },
+      {
+        "moment": "National Day (9 August)",
+        "idea": "Singapore discipline and efficiency as the brand's home ground, from Chapter 9."
+      },
+      {
+        "moment": "Christmas and year-end",
+        "idea": "Notes for the Season: a coffee that reminds you of someone."
+      },
+      {
+        "moment": "International Coffee Day (1 October)",
+        "idea": "Meet the roastery team and the three profiles."
+      }
+    ],
+    "care": [
+      "Use the Alchemist name and wordmark only as reference; do not mimic packaging.",
+      "Staff are named on the brand site; feature them only in their work roles and with consent.",
+      "Figures on the first stand differ between sources; do not state its size.",
+      "Avoid calling the waste project 'sustainable'; the brand itself avoids that word."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Alchemist: Our Philosophy",
+        "url": "https://alchemist.global/pages/about",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist: Our Stores",
+        "url": "https://alchemist.global/pages/stores",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 1: From Day One",
+        "url": "https://alchemist.global/blogs/news/chapter-1-from-day-one",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 2: Simply Coffee",
+        "url": "https://alchemist.global/blogs/news/chapter-2-simply-coffee",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 3: Behind Every Cup",
+        "url": "https://alchemist.global/blogs/news/chapter-3-behind-every-cup",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 4: Familiar Corners",
+        "url": "https://alchemist.global/blogs/news/chapter-4-familiar-corners",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 6: The Small Things",
+        "url": "https://alchemist.global/blogs/news/chapter-6-the-small-things",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 7: More Than Coffee",
+        "url": "https://alchemist.global/blogs/news/chapter-7-more-than-coffee",
+        "type": "primary"
+      },
+      {
+        "label": "Alchemist 10th anniversary, Chapter 9: From Here On",
+        "url": "https://alchemist.global/blogs/news/chapter-9-from-here-on",
+        "type": "primary"
+      },
+      {
+        "label": "SGPBusiness: Alchemist Works Pte. Ltd. (ACRA data)",
+        "url": "https://www.sgpbusiness.com/id/EACR0201600882EO",
+        "type": "primary"
+      },
+      {
+        "label": "Inside Retail: Alchemist's CEO on the roadmap for Japan and beyond (24 July 2025)",
+        "url": "https://insideretail.us/alchemists-ceo-on-the-singaporean-coffee-chains-roadmap-for-japan-and-beyond/",
+        "type": "secondary"
+      },
+      {
+        "label": "Asia Food Journal: Alchemist opens first Japan outposts (15 July 2025)",
+        "url": "https://asiafoodjournal.com/crafted-in-singapore-brewed-in-tokyo-home-grown-alchemist-opens-first-japan-outposts/",
+        "type": "secondary"
+      },
+      {
+        "label": "Gen-Z Magazine: Alchemist opens Tokyo outlets (14 July 2025)",
+        "url": "https://genz-mag.com/alchemist-coffee-singapore-opens-tokyo-outlets/winedine",
+        "type": "secondary"
+      },
+      {
+        "label": "Tatler Asia: Alchemist Da'an flagship opening (19 March 2026)",
+        "url": "https://www.tatlerasia.com/dining/food/alchemist-daan-flagship-store-grand-opening-de",
+        "type": "secondary"
+      },
+      {
+        "label": "Daniel Food Diary: Asia Pacific 100 Best Coffee Shops 2026 (12 November 2026)",
+        "url": "https://danielfooddiary.com/2026/11/12/asiapacifics100best/",
+        "type": "secondary"
+      },
+      {
+        "label": "Time Out Singapore: Alchemist at The Mill",
+        "url": "https://www.timeout.com/singapore/restaurants/alchemist-the-mill",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-19",
+    "openQuestions": [
+      "Did Will Leow found Alchemist alone? The brand site speaks of a founding team but names no one.",
+      "How big was the first bar: 4 sq m or 12 sq m? Press figures differ.",
+      "Where is the roastery and when did Alchemist start roasting its own coffee?",
+      "Which year did Alistair Seetho win the Singapore National Brewer's Cup?",
+      "Is the Japan target still 10 stores by 2028, and is it Tokyo only or all of Japan?",
+      "Is there a Thailand plan? The site offers a Thai baht currency option."
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "Khong Guan Building store: navy-panelled bar, white counter top, arched steel windows",
+      "maker": "Alchemist",
+      "date": "",
+      "holder": "Alchemist website",
+      "licence": "© Alchemist",
+      "rights": "reference",
+      "source": "https://alchemist.global/pages/stores",
+      "look": "The brand navy used as architecture: the whole bar front is painted in it."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Da'an, Taipei: steel counter and espresso machines under the timber frame of a Japanese-era house",
+      "maker": "Alchemist",
+      "date": "2026",
+      "holder": "Alchemist website",
+      "licence": "© Alchemist",
+      "rights": "reference",
+      "source": "https://alchemist.global/pages/stores",
+      "look": "Same steel counter and letterboard menu, dropped into 1930s timber."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "International Plaza, the first bar: stainless counter, letterboard menu, shelves of navy bags",
+      "maker": "Alchemist",
+      "date": "",
+      "holder": "Alchemist website",
+      "licence": "© Alchemist",
+      "rights": "reference",
+      "source": "https://alchemist.global/pages/stores",
+      "look": "The original kit of parts: steel, black menu, machines set back from the customer."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Dark Matter signature blend, 200g navy bag with white label panel",
+      "maker": "Alchemist",
+      "date": "2026",
+      "holder": "Alchemist website",
+      "licence": "© Alchemist",
+      "rights": "reference",
+      "source": "https://alchemist.global/products/dark-matter",
+      "look": "Limited text on the bag: name, tasting notes, origins and nothing else."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Black letterboard menu with ALCHEMIST at the top and white prices",
+      "maker": "Alchemist",
+      "date": "2026",
+      "holder": "Alchemist website",
+      "licence": "© Alchemist",
+      "rights": "reference",
+      "source": "https://alchemist.global/blogs/news/chapter-4-familiar-corners",
+      "look": "Espresso, Black, White, Mocha, Filter: the whole menu fits one board."
+    }
+  ]
+}
