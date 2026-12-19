@@ -1,0 +1,476 @@
+{
+  "slug": "strutt",
+  "name": "Strutt",
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "oneLine": "Singapore robotics start-up behind the ev¹, a lidar-guided four-wheel personal vehicle that won the 2025 Red Dot: Luminary.",
+  "basics": {
+    "legalName": "Strutt Pte. Ltd. (listed by CES; press releases say Strutt Inc.)",
+    "uen": "",
+    "founded": "2023",
+    "founders": [
+      {
+        "name": "Tony Hong",
+        "role": "founder and CEO"
+      }
+    ],
+    "ledBy": "Tony Hong, founder and CEO; Barney Mason, head of design (company releases, 2025-2026)",
+    "sector": "Design and retail: consumer tech (smart personal mobility vehicle)",
+    "neighbourhood": "Bulim Square, Jurong Innovation District (1 Bulim Lane 2): office and production space since 2025",
+    "outlets": "No own stores. Sells online, through authorised dealers and test-drive roadshows; Singapore retail partner Mobot (2025); deliveries in the UK and Europe by August 2026; EU arm Strutt B.V. in Eindhoven",
+    "ownership": "venture-backed",
+    "website": "https://strutt.inc",
+    "socials": []
+  },
+  "history": {
+    "origin": "Tony Hong trained in optics and sensor systems. From 2016 to 2019 he led lidar development for drones at DJI in Shenzhen, then became an assistant professor at the Southern University of Science and Technology. Ageing populations in Asia, Europe and North America pushed him to leave academia. His grandmother's move from a bicycle to a tricycle, and the family worry that followed, is the story the company tells. He founded Strutt in 2023 with a team from robotics, hardware, software and industrial design. The aim: put car-grade sensing into a seat-sized vehicle.",
+    "timeline": [
+      {
+        "year": "2023",
+        "event": "Tony Hong founds Strutt, headquartered in Singapore.",
+        "source": "https://eu.strutt.inc/pages/about-us"
+      },
+      {
+        "year": "2025",
+        "event": "Strutt shows the ev¹ prototype at CES 2025 in Las Vegas, with no price or production date yet.",
+        "source": "https://newatlas.com/urban-transport/strutt-ev1-obstacle-avoiding-personal-transporter"
+      },
+      {
+        "year": "2025",
+        "event": "The ev¹ wins Red Dot: Best of the Best and the Red Dot: Luminary, the single top prize of the Red Dot Award: Design Concept.",
+        "source": "https://www.red-dot.org/design-concept/news/strutt-ev1-is-the-winner-of-red-dot-luminary-2025-1"
+      },
+      {
+        "year": "2025",
+        "event": "Strutt moves into JTC's Bulim Square in Jurong Innovation District to set up production, aiming for 1,000 units a month, and signs retailer Mobot as its Singapore partner.",
+        "source": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/strutt-redefines-next-gen-mobility"
+      },
+      {
+        "year": "2025",
+        "event": "The ev¹ is named CES 2026 Best of Innovation in Vehicle Tech and Advanced Mobility; Strutt holds a press 'Strutt Day' in San Francisco on 13 November.",
+        "source": "https://www.aap.com.au/aapreleases/cision20251105ae16361"
+      },
+      {
+        "year": "2026",
+        "event": "Official launch at CES 2026 on 5-6 January, with early-bird pre-orders at US$5,299 against a US$7,499 list price.",
+        "source": "https://www.aap.com.au/aapreleases/cision20260105ae55355"
+      },
+      {
+        "year": "2026",
+        "event": "Strutt says pre-orders beat targets within a month and sets first customer deliveries for Q2 2026.",
+        "source": "https://www.aap.com.au/aapreleases/cision20260220ae91411/"
+      },
+      {
+        "year": "2026",
+        "event": "After first ev¹c deliveries in the UK and Europe, Strutt enters Europe at IFA Berlin and adds the ev¹e, a model without the sensor suite, at €4,199.",
+        "source": "https://www.gettex.de/en/news-overview/newsdetail/eqs-news-strutt-enters-europe-expands-product-lineup-with-new-ev1e-variant-and-showcases-evolving-smart-ecosystem-at-ifa-2026/"
+      }
+    ],
+    "pivots": "Strutt is three years old, so the shifts are recent. The CES 2025 prototype became a production design within 12 months. The single ev¹ split into two models in 2026: the ev¹c with the full evSense sensor suite, and the cheaper ev¹e without it. Production moved from plan to a fitted-out site in Jurong in 2025. The pitch also moved from 'mobility device' to 'smart everyday vehicle'.",
+    "recognition": [
+      {
+        "what": "Red Dot: Luminary, Red Dot Award: Design Concept",
+        "year": "2025",
+        "source": "https://www.red-dot.org/design-concept/news/strutt-ev1-is-the-winner-of-red-dot-luminary-2025-1"
+      },
+      {
+        "what": "Red Dot: Best of the Best, Red Dot Award: Design Concept (Ready for Market, Ageing and Geriatrics)",
+        "year": "2025",
+        "source": "https://www.red-dot.org/de/project/strutt-ev1-83596"
+      },
+      {
+        "what": "CES Innovation Awards: Best of Innovation, Vehicle Tech and Advanced Mobility",
+        "year": "2026",
+        "source": "https://www.ces.tech/ces-innovation-awards/2026/strutt-ev1/"
+      },
+      {
+        "what": "CES Innovation Awards: Honoree, Accessibility and Longevity",
+        "year": "2026",
+        "source": "https://www.ces.tech/ces-innovation-awards/2026/strutt-ev1/"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "Strutt says it makes 'the world's first smart everyday vehicle' to free up time and energy for its users. The founder story starts with Tony Hong's grandmother, whose safety on a tricycle became a family worry, and with mobility aids that lacked good design. The company frames the ev¹ as car technology shrunk to one seat: 360-degree sensing, four motors, over-the-air updates. It stresses co-design: early buyers get a 'Co-Designer Edition' and a certificate. Its mantra is 'Care, Listen, Innovate.'",
+    "onRecord": "Independent records confirm the awards: Red Dot names the ev¹ its 2025 Luminary winner, and CES lists it as a 2026 Best of Innovation winner and an Accessibility and Longevity honoree. JTC hosts the October 2025 production release, though Strutt wrote it. IEEE Spectrum counts 2 lidar units, 2 cameras, 10 time-of-flight sensors and 6 ultrasonic sensors, all processed on board. It also quotes a US disability advocate: 'A retail price of $7,500 raises serious equity concerns.' Tom's Guide rode it at CES 2026. Sales, conversion and delivery figures come only from Strutt.",
+    "gap": "The brand says 'everyday vehicle for everyone'. The record shows a product judged in accessibility and ageing categories, sold through mobility dealers, at a price that critics say shuts out people on public insurance. Its own users' quotes are mostly about disability and independence. The 'not a wheelchair' line is a design stance; whether buyers see it that way is still open.",
+    "signatures": [
+      {
+        "name": "evSense 360-degree sensing",
+        "why": "Lidar, cameras, time-of-flight and ultrasonic sensors let the vehicle brake or steer around obstacles, which is the core of the product."
+      },
+      {
+        "name": "Quad-Drive four-motor chassis",
+        "why": "Four independent motors with active steering give 120 N·m peak torque and a 13-degree climb, per the company."
+      },
+      {
+        "name": "Waypoints voice navigation",
+        "why": "Saved destinations plus a language model: say 'I want some milk' and it drives to the fridge."
+      },
+      {
+        "name": "Co-Designer Edition",
+        "why": "First-batch buyers get a special edition and certificate, turning early customers into named contributors."
+      }
+    ],
+    "place": "The public story sits in two places. Bulim Square in Jurong Innovation District is the Singapore base: JTC says Strutt was its first active-mobility tenant there, fitting out space to make up to 1,000 units a month. The launch stages were abroad: CES in Las Vegas in 2025 and 2026, a press day in San Francisco, and IFA Berlin in September 2026. Strutt B.V. in Eindhoven handles Europe.",
+    "language": [
+      {
+        "term": "smart everyday vehicle",
+        "meaning": "Strutt's name for its new category: a personal vehicle with car-grade sensing, positioned apart from wheelchairs and scooters."
+      },
+      {
+        "term": "Co-Pilot / Co-Pilot+",
+        "meaning": "Drive-assist modes: Co-Pilot stops before a collision; Co-Pilot+ steers around obstacles while holding the rider's direction."
+      },
+      {
+        "term": "ev-Pilot",
+        "meaning": "Riderless features, such as Follow Mode, where the empty vehicle follows its owner."
+      },
+      {
+        "term": "PMD / PMA",
+        "meaning": "Singapore shorthand for personal mobility devices and aids; Strutt's local partner Mobot is described as the largest PMD retailer."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "The Strutt ev¹ is not a conventional mobility device; it is a smart everyday vehicle designed to expand people's worlds.",
+        "who": "Tony Hong, founder and CEO",
+        "source": "https://www.aap.com.au/aapreleases/cision20260105ae55355"
+      },
+      {
+        "quote": "We don’t think of this as a wheelchair.",
+        "who": "Tony Hong, cofounder and CEO",
+        "source": "https://spectrum.ieee.org/assistive-technology-lidar-wheelchair"
+      },
+      {
+        "quote": "Sometimes people are just tired. They have limited energy, and mobility shouldn’t consume it.",
+        "who": "Tony Hong, cofounder and CEO",
+        "source": "https://spectrum.ieee.org/assistive-technology-lidar-wheelchair"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To enhance everyday mobility and quality of life, particularly as ageing populations grow.",
+      "source": "https://eu.strutt.inc/pages/about-us",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Care",
+        "inTheirWords": "Care, Listen, Innovate.",
+        "source": "https://eu.strutt.inc/pages/about-us",
+        "evidence": "IEEE Spectrum reports all perception and planning run on board and sensor data stays on the device unless the user uploads logs.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Listen",
+        "inTheirWords": "Care, Listen, Innovate.",
+        "source": "https://eu.strutt.inc/pages/about-us",
+        "evidence": "A Singapore user-testing workshop on 14 October 2025 (JTC release), a Facebook co-design group and a Co-Designer Edition for first buyers.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Innovate",
+        "inTheirWords": "Care, Listen, Innovate.",
+        "source": "https://eu.strutt.inc/pages/about-us",
+        "evidence": "Red Dot: Luminary 2025 and CES 2026 Best of Innovation, judged by outside panels.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Dignity in design",
+        "inTheirWords": "a mobility solution empowers the everyday with uncompromising dignity",
+        "source": "https://www.aap.com.au/aapreleases/cision20260105ae55355",
+        "evidence": "The design deliberately avoids medical styling; independent proof that users feel less stigma is not yet published.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Free up time and energy for users, with fewer practical barriers and less stress.",
+      "source": "https://eu.strutt.inc/pages/about-us",
+      "proof": "Sensing and obstacle avoidance are confirmed by hands-on press tests at CES 2026. Delivery and satisfaction claims come from Strutt's own releases; no independent long-term reviews yet.",
+      "status": "claimed"
+    },
+    "audience": "Older adults whose strength or stamina is falling, people with mobility disabilities who want more independence, and their families. Also pitched at anyone who wants a smart short-trip vehicle. Early buyers are tech-curious and can pay US$5,000-7,500 out of pocket. Main markets so far: the US, UK and Europe, with Singapore via Mobot.",
+    "positioning": "Against conventional power wheelchairs and mobility scooters, which it calls dated and stigmatised. Its edge is car-style sensing, four-motor drive and software updates, plus award-winning industrial design. It sits at the premium end on price, and the ev¹e adds a lower rung without sensors.",
+    "voice": {
+      "description": "Upbeat tech-launch voice with a care-sector vocabulary: 'independence', 'confidence', 'dignity'. Heavy on coined names (evSense, Quad-Drive, Co-Pilot+). Press releases lean on superlatives and 'world's first'. The product pages are shorter and warmer.",
+      "samples": [
+        "Say hello to the world's first Smart Everyday Vehicle",
+        "Expand your everyday",
+        "Care, Listen, Innovate.",
+        "We make the world’s first smart everyday vehicle–to free up time and energy for our users."
+      ]
+    },
+    "visual": {
+      "description": "The product is matte black with silver accents on the seat shell and armrest ends, four chunky wheels and a small screen on the armrest. Studio renders use soft grey backgrounds. Lifestyle photos are shot like car ads: golden-hour streets, parks, homes, with riders smiling and no ramps or clinical settings. Sensing is shown as rings of white light on a white floor. The site is mostly white with black type.",
+      "colours": [
+        {
+          "hex": "#1a1a1a",
+          "name": "Chassis black (studio render)"
+        },
+        {
+          "hex": "#4d4d4d",
+          "name": "Graphite trim (studio render)"
+        },
+        {
+          "hex": "#d8d7d5",
+          "name": "Studio grey backdrop"
+        },
+        {
+          "hex": "#fdfcf8",
+          "name": "Golden-hour sky (lifestyle photo)"
+        },
+        {
+          "hex": "#3f4a34",
+          "name": "Park green (lifestyle photo)"
+        }
+      ],
+      "type": "STRUTT set in wide, spaced capitals; model names use a superscript one (ev¹), which works as a small typographic signature.",
+      "logo": "A spaced capital STRUTT wordmark, printed on the chassis side and on team T-shirts. No change recorded since launch."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Produce up to 1,000 units a month at Bulim Square when fully operational.",
+        "year": "2025",
+        "source": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/strutt-redefines-next-gen-mobility"
+      },
+      {
+        "plan": "Roll out more riderless ev-Pilot features through over-the-air updates.",
+        "year": "2026",
+        "source": "https://www.aap.com.au/aapreleases/cision20260105ae55355"
+      },
+      {
+        "plan": "Grow in Europe and the UK while expanding in the US and Asia-Pacific; ev¹e on sale in Europe from September 2026.",
+        "year": "2026",
+        "source": "https://www.gettex.de/en/news-overview/newsdetail/eqs-news-strutt-enters-europe-expands-product-lineup-with-new-ev1e-variant-and-showcases-evolving-smart-ecosystem-at-ifa-2026/"
+      }
+    ],
+    "tensions": [
+      "Price: US$7,499 list puts it out of reach for many users on public insurance.",
+      "Scale: promises of 1,000 units a month and fast delivery are unverified.",
+      "Category: 'not a wheelchair' messaging versus a buyer base that mostly needs one.",
+      "Regulation: road and footpath rules for PMDs differ by country, including Singapore.",
+      "Hype: heavy reliance on self-issued press releases."
+    ],
+    "ourRead": "Opinion. Strutt has the rarest thing in Singapore hardware: a design prize the whole industry recognises, won before it shipped. The gap is local. Almost all its story happens in Las Vegas, San Francisco and Berlin, yet the product is made in Jurong. A Singapore-first story about the factory, the 2 million test cycles and the people in the 14 October workshop would make it feel rooted. The design language is strong but borrowed from cars; a warmer, plainer voice would carry the dignity claim better than superlatives."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The best concept design in the world, made in Jurong",
+        "angle": "One Red Dot: Luminary a year, and in 2025 it went to a Singapore start-up with a factory in Bulim."
+      },
+      {
+        "hook": "Not a wheelchair",
+        "angle": "The founder's own line opens a real debate about design, stigma and who the product is for."
+      },
+      {
+        "hook": "2 lidars, 2 cameras, 10 depth sensors, 6 ultrasonics",
+        "angle": "A spec list that reads like a car's, on a seat; numbers carry the story."
+      },
+      {
+        "hook": "\"I want some milk\"",
+        "angle": "Voice navigation to a saved waypoint is a simple, filmable moment."
+      },
+      {
+        "hook": "From drone lidar to his grandmother's tricycle",
+        "angle": "A founder path from DJI to an ageing-society product, told through one family detail."
+      }
+    ],
+    "pillars": [
+      "Design you can measure: sensors, torque, test cycles",
+      "Made in Singapore, judged abroad",
+      "Independence without stigma"
+    ],
+    "formats": [
+      "Carousel: the ev¹ sensor map, one slide per sensor type with its count",
+      "45-second vertical film: the 'I want some milk' waypoint run, shot from floor level",
+      "Side-by-side poster study: Strutt's car-ad visual language against a classic mobility-scooter ad",
+      "Type study: how the superscript ¹ in ev¹ works as a brand device"
+    ],
+    "calendar": [
+      {
+        "moment": "CES (early January)",
+        "idea": "One year since launch: what shipped versus what was promised."
+      },
+      {
+        "moment": "International Day of Persons with Disabilities (3 December)",
+        "idea": "Design and dignity: the 'not a wheelchair' debate, with both sides."
+      },
+      {
+        "moment": "Red Dot Design Concept results (autumn)",
+        "idea": "Look back at the 2025 Luminary and what it takes to win."
+      }
+    ],
+    "care": [
+      "Disability language: avoid 'wheelchair-bound' or pity framing; do not repeat Strutt's 'stigma' framing as fact.",
+      "Do not show or name the private users from Strutt's testimonials; use Strutt's own product images only as reference.",
+      "Make no medical or safety claims beyond what the company and tests state; it is not presented here as a medical device.",
+      "Red Dot and CES award names and logos are trademarks: describe the awards, do not reuse the marks."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Strutt global site (home)",
+        "url": "https://strutt.inc",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt EU: About us",
+        "url": "https://eu.strutt.inc/pages/about-us",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt: About us (global)",
+        "url": "https://strutt.inc/pages/about-us",
+        "type": "primary"
+      },
+      {
+        "label": "Red Dot: Strutt ev¹ is the winner of Red Dot: Luminary 2025",
+        "url": "https://www.red-dot.org/design-concept/news/strutt-ev1-is-the-winner-of-red-dot-luminary-2025-1",
+        "type": "primary"
+      },
+      {
+        "label": "Red Dot: Strutt ev¹ project page (design team credits)",
+        "url": "https://www.red-dot.org/de/project/strutt-ev1-83596",
+        "type": "primary"
+      },
+      {
+        "label": "CES Innovation Awards 2026: Strutt ev¹",
+        "url": "https://www.ces.tech/ces-innovation-awards/2026/strutt-ev1/",
+        "type": "primary"
+      },
+      {
+        "label": "JTC: Strutt redefines next-gen mobility (Strutt release, Oct 2025)",
+        "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/strutt-redefines-next-gen-mobility",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: CES 2026 launch (AAP/PR Newswire, Jan 2026)",
+        "url": "https://www.aap.com.au/aapreleases/cision20260105ae55355",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: CES Best of Innovation and Strutt Day (Nov 2025)",
+        "url": "https://www.aap.com.au/aapreleases/cision20251105ae16361",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: Strutt Day (Nov 2025)",
+        "url": "https://www.aap.com.au/aapreleases/cision20251114ae24303",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: Super Early Bird (Dec 2025)",
+        "url": "https://www.aap.com.au/aapreleases/cision20251206ae40499",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: pre-orders beat targets (Feb 2026)",
+        "url": "https://www.aap.com.au/aapreleases/cision20260220ae91411/",
+        "type": "primary"
+      },
+      {
+        "label": "Strutt release: enters Europe, ev¹e (EQS, Aug 2026)",
+        "url": "https://www.gettex.de/en/news-overview/newsdetail/eqs-news-strutt-enters-europe-expands-product-lineup-with-new-ev1e-variant-and-showcases-evolving-smart-ecosystem-at-ifa-2026/",
+        "type": "primary"
+      },
+      {
+        "label": "IEEE Spectrum: Lidar mobility device assists navigation (Feb 2026)",
+        "url": "https://spectrum.ieee.org/assistive-technology-lidar-wheelchair",
+        "type": "secondary"
+      },
+      {
+        "label": "New Atlas: Obstacle-avoiding personal transporter (Jan 2025)",
+        "url": "https://newatlas.com/urban-transport/strutt-ev1-obstacle-avoiding-personal-transporter",
+        "type": "secondary"
+      },
+      {
+        "label": "Notebookcheck: Strutt unveils ev¹ at CES 2025",
+        "url": "https://www.notebookcheck.net/Strutt-unveils-ev1-personal-mobility-vehicle-with-360-degree-object-avoidance-and-3D-terrain-mapping.941248.0.html",
+        "type": "secondary"
+      },
+      {
+        "label": "Tom's Guide: hands-on at CES 2026",
+        "url": "https://www.tomsguide.com/vehicle-tech/electric-scooters/i-just-rode-this-self-driving-four-wheeled-vehicle-and-its-so-fun-im-going-to-lose-my-step-goals-for-the-year",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-20",
+    "openQuestions": [
+      "UEN and exact legal entity: CES lists Strutt Pte. Ltd.; releases say Strutt Inc.",
+      "IEEE calls Tony Hong a cofounder: who are the other cofounders?",
+      "Has Bulim Square started volume production, and how many units shipped by end-2026?",
+      "Is the ev¹ on sale and delivered in Singapore, at what price, and how does it fit LTA rules for PMAs and PMDs on footpaths?",
+      "Where does engineering sit: Singapore, Shenzhen or both?",
+      "Naming: is 'ev¹' now only the family name, with ev¹c and ev¹e as the models?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "A rider on a Strutt ev¹ on a hillside pavement at golden hour, city buildings and trees behind",
+      "maker": "Strutt",
+      "date": "",
+      "holder": "Strutt website",
+      "licence": "© Strutt",
+      "rights": "reference",
+      "source": "https://strutt.inc/pages/about-us",
+      "look": "Shot like a car ad, not a care brochure: warm light, open street, no ramp in sight."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Studio render of the Strutt ev¹c: matte black chassis, four wheels, silver trim on the seat and armrests",
+      "maker": "Strutt",
+      "date": "",
+      "holder": "Strutt website",
+      "licence": "© Strutt",
+      "rights": "reference",
+      "source": "https://strutt.inc",
+      "look": "Note the STRUTT wordmark on the side skirt and the screen and joystick on the armrests."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Render of the ev¹ in a white living room with rings of light showing its 360-degree sensing",
+      "maker": "Strutt",
+      "date": "",
+      "holder": "Strutt website",
+      "licence": "© Strutt",
+      "rights": "reference",
+      "source": "https://strutt.inc/pages/about-us",
+      "look": "The invisible feature made visible: sensing drawn as light on the floor around sofa and table."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "A Strutt presentation of the Co-Pilot feature to a seated audience in a hall with steel trusses",
+      "maker": "Strutt",
+      "date": "",
+      "holder": "Strutt website",
+      "licence": "© Strutt",
+      "rights": "reference",
+      "source": "https://strutt.inc/pages/about-us",
+      "look": "The launch-event style: big screen, product close-up, a film crew at the side."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Strutt team members on stage with a Red Dot trophy at the award ceremony",
+      "maker": "Strutt",
+      "date": "2025",
+      "holder": "Strutt website",
+      "licence": "© Strutt",
+      "rights": "reference",
+      "source": "https://strutt.inc/pages/about-us",
+      "look": "The Red Dot runway moment the company leans on in all its releases."
+    }
+  ]
+}
