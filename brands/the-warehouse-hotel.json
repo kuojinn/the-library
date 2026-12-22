@@ -1,0 +1,455 @@
+{
+  "slug": "the-warehouse-hotel",
+  "name": "The Warehouse Hotel",
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "oneLine": "A 37-room hotel in three 1895 riverside godowns: opium den, disco, then Singapore's Design of the Year 2018.",
+  "basics": {
+    "legalName": "",
+    "uen": "",
+    "founded": "2017 (opened January 2017; the building dates from 1895)",
+    "founders": [
+      {
+        "name": "The Lo & Behold Group",
+        "role": "operator at opening, 2017"
+      },
+      {
+        "name": "Wee Teng Wen",
+        "role": "managing partner, The Lo & Behold Group (2017)"
+      },
+      {
+        "name": "Asylum (Chris Lee)",
+        "role": "design lead"
+      }
+    ],
+    "ledBy": "General manager listed as Shue on the hotel's website (2026). The operating company in 2026 is not confirmed.",
+    "sector": "Hospitality: boutique heritage hotel, restaurant and bar",
+    "neighbourhood": "320 Havelock Road, Robertson Quay, on the Singapore River",
+    "outlets": "One hotel: 37 rooms, the restaurant Po, The Warehouse Lobby Bar and a rooftop pool (2026)",
+    "ownership": "Privately owned. The 2018 President's Design Award lists the client as I Hotel Pte Ltd and says the hotel was managed by The Lo & Behold Group.",
+    "website": "https://www.thewarehousehotel.com/",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/thewarehousehotel/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/thewarehousehotel/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "In 1895 Lim Ho Puah, who had inherited the shipping firm Wee Bin & Co., built a row of three gabled godowns on the Singapore River. The street was known in Hokkien as Chiu Long Lo, Spirits Shed Street, for its home distilleries. The buildings stored spices and goods, housed an opium den until 1951, became the Warehouse Disco from 1986 to 1996, then stood empty. After a government tender in 2013, the F&B group Lo & Behold, design firm Asylum and architects Zarch Collaboratives spent over two years turning them into a 37-room hotel. It opened in January 2017.",
+    "timeline": [
+      {
+        "year": "1895",
+        "event": "Lim Ho Puah of Wee Bin & Co. builds the riverside godowns at Havelock Road.",
+        "source": "https://www.thewarehousehotel.com/about/"
+      },
+      {
+        "year": "1934",
+        "event": "Ho Hong Oil Mills Limited owns the site until 1975; its name is written in Chinese on the far left gable.",
+        "source": "https://www.cnn.com/travel/article/warehouse-hotel-singapore/"
+      },
+      {
+        "year": "1986",
+        "event": "The site becomes the Warehouse Disco, which closes in 1996; the buildings then stand empty.",
+        "source": "https://www.cnn.com/travel/article/warehouse-hotel-singapore/"
+      },
+      {
+        "year": "2013",
+        "event": "The government releases the warehouses for tender; construction of the hotel begins the following year.",
+        "source": "https://www.cnn.com/travel/article/warehouse-hotel-singapore/"
+      },
+      {
+        "year": "2017",
+        "event": "The Warehouse Hotel opens in January with 37 rooms, operated by The Lo & Behold Group, its first hotel.",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/"
+      },
+      {
+        "year": "2017",
+        "event": "Wins a URA Architectural Heritage Award for restoration and innovation (announced November).",
+        "source": "https://www.edgeprop.sg/property-news/warehouse-hotel-wins-uras-architectural-heritage-awards"
+      },
+      {
+        "year": "2018",
+        "event": "Wins four AHEAD Asia awards, including The Hotel of the Year.",
+        "source": "https://www.dezeen.com/2018/03/26/ahead-asia-2018-hospitality-awards-winners-hotels/"
+      },
+      {
+        "year": "2018",
+        "event": "Named Design of the Year (Interior Design) at the President's Design Award.",
+        "source": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/"
+      }
+    ],
+    "pivots": "The building has had four lives: spice and goods store, opium den and distillery lane, disco, then hotel. About 20 years of vacancy separate the disco from the hotel. Lo & Behold was a restaurant group with no hotel experience; Wee Teng Wen said it 'never set out to run a hotel'. Who runs the hotel in 2026 is not on record.",
+    "recognition": [
+      {
+        "what": "URA Architectural Heritage Award (restoration and innovation)",
+        "year": "2017",
+        "source": "https://www.edgeprop.sg/property-news/warehouse-hotel-wins-uras-architectural-heritage-awards"
+      },
+      {
+        "what": "AHEAD Asia: The Hotel of the Year, Guestrooms, Lobby & Public Space, Urban Hotel – Conversion",
+        "year": "2018",
+        "source": "https://www.dezeen.com/2018/03/26/ahead-asia-2018-hospitality-awards-winners-hotels/"
+      },
+      {
+        "what": "President's Design Award, Design of the Year (Interior Design)",
+        "year": "2018",
+        "source": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/"
+      },
+      {
+        "what": "Listed in the MICHELIN Guide hotel selection",
+        "year": "2026",
+        "source": "https://guide.michelin.com/en/hotels-stays/singapore/the-warehouse-hotel-8530"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "The hotel tells a story of trade and vice. Lim Ho Puah built 'a particularly beautiful structure in 1895' on the river. The street was Spirits Shed Street, the hub of secret societies, with gambling, prostitution and opium; Havelock Road was the city's red-light district, 'with The Warehouse standing firmly at its heart'. Today it calls itself a 'meticulously restored' 37-room boutique hotel that honours heritage and local culture, open since January 2017 and part of Design Hotels.",
+    "onRecord": "Press and awards back the outline and add detail. CNN dates the opium den to 1895–1951, the Ho Hong Oil Mills ownership to 1934–1975 and the disco to 1986–1996. URA gave it a 2017 heritage award for restoring the godown. The 2018 President's Design Award credits Asylum (design), Zarch Collaboratives (architecture), Switch Lighting Design, client I Hotel Pte Ltd and Lo & Behold as manager. AHEAD Asia named it Hotel of the Year 2018.",
+    "gap": "The hotel's own story stops at 1895 and the vice years. It leaves out the disco that many Singaporeans remember, the 20 empty years, the 2013 tender, and the people who built it: Lo & Behold, Asylum and Zarch go unnamed on its site. Sources also disagree on who acquired the buildings.",
+    "signatures": [
+      {
+        "name": "Pulley-and-wheel lobby lights",
+        "why": "Asylum's custom installation along the vaulted lobby ceiling nods to the machines that hauled sacks of spice and grain (Monocle)."
+      },
+      {
+        "name": "Restored Chinese characters on the gable",
+        "why": "The Ho Hong Oil Mills name was brought back into view and used as a secondary brand mark (CNN, PDA)."
+      },
+      {
+        "name": "Dusty-pink pool tiles",
+        "why": "Wee Teng Wen pushed for a heritage colour found in local coffee shops (The Peak)."
+      },
+      {
+        "name": "Vice-themed room details",
+        "why": "Key cards, retail and a minibar with handcuffs and blindfolds carry the building's illicit past (PDA)."
+      },
+      {
+        "name": "Local makers in the rooms",
+        "why": "Matter Prints bed linen with the hotel's silhouette, Amuse Projects tea, Mud Rock Ceramics cups (Monocle)."
+      }
+    ],
+    "place": "Three gabled godowns at 320 Havelock Road, on the Singapore River near Robertson Quay, 2,102 square metres in all. The lobby keeps the original roof trusses and a large brick wall under a high ceiling. The far left gable carries the old oil-mill name in Chinese. A rooftop pool looks over the river. The street around it was once Chiu Long Lo, a lane of home distilleries.",
+    "language": [
+      {
+        "term": "godown",
+        "meaning": "A riverside warehouse; the hotel's term for its own building."
+      },
+      {
+        "term": "Chiu Long Lo",
+        "meaning": "Hokkien name for the old street, 'Spirits Shed Street', after its home-made arrack, tuak and toddy."
+      },
+      {
+        "term": "popiah",
+        "meaning": "Fresh spring roll; at Po, guests assemble their own (Monocle)."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "After all, a hotel is like one long extended meal - it's 24 hours instead of three.",
+        "who": "Wee Teng Wen, managing partner, The Lo & Behold Group",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/"
+      },
+      {
+        "quote": "We wanted the experience to be distinctly local.",
+        "who": "Chris Lee, founder, Asylum",
+        "source": "https://www.dezeen.com/2018/04/06/the-warehouse-hotel-in-singapore-provides-a-distinctly-local-experience-says-chris-lee-of-asylu/"
+      },
+      {
+        "quote": "The Warehouse Hotel has set the benchmark for a Singaporean boutique hotel.",
+        "who": "President's Design Award jury, 2018",
+        "source": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To be a portal to local culture: a hotel guests use as a prism to the city.",
+      "source": "https://monocle.com/travel/the-warehouse-hotel-singapore/",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Local makers",
+        "inTheirWords": "everything will be rooted in our local heritage and what we believe is the best of Singapore",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/",
+        "evidence": "Linen by Matter Prints, tea by Amuse Projects, cups by Mud Rock Ceramics; mugs and bed throws by local designers.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Restore, don't theme",
+        "inTheirWords": "meticulously restored",
+        "source": "https://www.thewarehousehotel.com/about/",
+        "evidence": "URA heritage award 2017; Asylum dropped stock 'industrial' props, adding only the pulley lights as a throwback (PDA).",
+        "status": "evidenced"
+      },
+      {
+        "value": "Singaporean-made",
+        "inTheirWords": "100% owned, operated and designed by Singaporeans",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/",
+        "evidence": "Design, architecture and operation were Singaporean firms at opening. Current ownership is not confirmed.",
+        "status": "claimed"
+      },
+      {
+        "value": "Informal service",
+        "inTheirWords": "service that is intuitive and informal",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/",
+        "evidence": "Its site presents staff as 'your storytellers, your fixers, your friendly faces'. No independent check.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "A stay rooted in Singapore's culture, with historically detailed rooms, local dishes and craft cocktails.",
+      "source": "https://www.thewarehousehotel.com/about/",
+      "proof": "Local-maker amenities, the restored gable sign, Po's local menu and four design and heritage awards in 2017–2018.",
+      "status": "evidenced"
+    },
+    "audience": "Design-minded travellers and Singaporeans. In 2017 its general manager said locals made up 50% of guests, many from creative industries, with others from the UK, US and Australia (CNN). Also diners at Po, bar guests and event hosts.",
+    "positioning": "Between big-brand hotels and small boutiques, on story and local depth rather than size. Wee Teng Wen said the market lacked 'a portal to local culture'. It competes with other heritage boutique hotels on design awards and its riverside godown setting.",
+    "voice": {
+      "description": "Polished hospitality copy with a heritage hook. Warm, second-person and lightly playful about the staff; the history is told frankly, vice and all. Leans on 'understated luxury' and 'curated'.",
+      "samples": [
+        "More than just hoteliers —we’re your storytellers, your fixers, your friendly faces.",
+        "Business or pleasure, we do both and we do it well.",
+        "A refined take on understated luxury, our rooms blend unique design elements that celebrate both the history and modernity of Singapore."
+      ]
+    },
+    "visual": {
+      "description": "White lime-washed gables with dark green shutters and round vents along the river. Inside: exposed trusses, a brick wall, brown leather seating and clusters of pendant lights on black wheels. Rooms are spare and muted: grey, timber, white linen with a printed silhouette of the hotel. The old Ho Hong Oil Mills characters on the gable serve as a secondary mark. Before restoration (2011) the facade was mint green with blue-grey shutters.",
+      "colours": [
+        {
+          "hex": "#423429",
+          "name": "Dark timber and leather (lobby)"
+        },
+        {
+          "hex": "#93765f",
+          "name": "Exposed brick (lobby wall)"
+        },
+        {
+          "hex": "#ded8ce",
+          "name": "Lime-wash white (walls and facade)"
+        },
+        {
+          "hex": "#c0cbbf",
+          "name": "Pre-restoration mint (2011 facade)"
+        },
+        {
+          "hex": "#647158",
+          "name": "River green (Singapore River, 2022)"
+        }
+      ],
+      "type": "A clean wordmark in its web header; traditional Chinese characters from the gable used as a secondary brand (PDA).",
+      "logo": "'The Warehouse' wordmark, shown in white on the site. The restored gable characters act as a heritage mark. How the mark has changed since 2017 is not on record."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Have guests use the hotel 'as a prism to the city', with the same recommendations the team gives its own friends.",
+        "year": "2017",
+        "source": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/"
+      },
+      {
+        "plan": "Be 'a real portal to local culture', working with regional designers and artists.",
+        "year": "2017",
+        "source": "https://monocle.com/travel/the-warehouse-hotel-singapore/"
+      }
+    ],
+    "tensions": [
+      "Who runs the hotel in 2026 is unclear: the Lo & Behold Group's website is now private.",
+      "Its design awards are from 2017–2018, and the opening look is nearly ten years old.",
+      "37 rooms cap revenue; the restaurant, bar and events carry more of the load.",
+      "Its own story skips the disco years and the people who made the hotel."
+    ],
+    "ourRead": "Opinion. The Warehouse Hotel has the rare thing: a building with four true lives, each dated. Its own site tells only one, the vice years. January 2027 is its tenth year. A decade is the moment to tell the full arc, warehouse to disco to empty to hotel, and to credit the Singaporean firms that made it. The 2011 mint-green photo next to today's white facade is the story in one frame. That is archive and editing work, not a redesign."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "Opium den, disco, Design of the Year.",
+        "angle": "Three dated lives of one building in five words."
+      },
+      {
+        "hook": "The pool tiles came from the coffee shop.",
+        "angle": "A small, checkable design choice that carries the whole 'local' idea."
+      },
+      {
+        "hook": "A hotel is one long meal: 24 hours, not three.",
+        "angle": "A restaurant group's logic for running its first hotel, in its founder's words."
+      },
+      {
+        "hook": "The sign they uncovered: Ho Hong Oil Mills, 1934 to 1975.",
+        "angle": "A restored gable inscription is a visual detail people walk past."
+      },
+      {
+        "hook": "Mint green in 2011, white in 2022.",
+        "angle": "Two open-licence photos show the restoration without a single press image."
+      }
+    ],
+    "pillars": [
+      "The building's four lives",
+      "Design decisions and who made them",
+      "Local makers in a hotel room"
+    ],
+    "formats": [
+      "Before-and-after slider: 2011 mint facade to 2022 white facade, same river angle",
+      "Save-worthy carousel: one slide per life of the building, 1895 to 2017",
+      "Desk opinion: why the pink pool tiles matter, 45 seconds",
+      "Numbered series: one signature detail per episode (lights, gable sign, minibar, linen)"
+    ],
+    "calendar": [
+      {
+        "moment": "January 2027: tenth year since opening",
+        "idea": "A dated timeline post: 1895, 1934, 1986, 1996, 2013, 2017."
+      },
+      {
+        "moment": "Singapore HeritageFest",
+        "idea": "The Chiu Long Lo street name and the godowns of the river."
+      },
+      {
+        "moment": "National Day",
+        "idea": "'Owned, operated and designed by Singaporeans': credit the firms behind it."
+      }
+    ],
+    "care": [
+      "Tell the vice history (opium, gambling, prostitution) as fact, without glamorising it.",
+      "The hotel's photos are copyrighted; use the Commons images for anything public.",
+      "Its website profiles staff with personal details; keep staff out of content beyond public roles.",
+      "Don't name a current owner or operator until confirmed; never imply the hotel is a client or endorses Folklore."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "The Warehouse Hotel: Our Story",
+        "url": "https://www.thewarehousehotel.com/about/",
+        "type": "primary"
+      },
+      {
+        "label": "The Warehouse Hotel: home page",
+        "url": "https://www.thewarehousehotel.com/",
+        "type": "primary"
+      },
+      {
+        "label": "The Peak: Wee Teng Wen on The Warehouse Hotel (9 Jan 2017)",
+        "url": "https://www.thepeakmagazine.com.sg/interviews/interview-wee-teng-wen-shares-his-vision-for-newly-launched-the-warehouse-hotel-2/",
+        "type": "primary"
+      },
+      {
+        "label": "CNN Travel: Singapore's Warehouse Hotel, ex-opium den, disco (2017)",
+        "url": "https://www.cnn.com/travel/article/warehouse-hotel-singapore/",
+        "type": "secondary"
+      },
+      {
+        "label": "EdgeProp: The Warehouse Hotel wins at URA's Architectural Heritage Awards (2 Nov 2017)",
+        "url": "https://www.edgeprop.sg/property-news/warehouse-hotel-wins-uras-architectural-heritage-awards",
+        "type": "secondary"
+      },
+      {
+        "label": "President's Design Award 2018: The Warehouse Hotel",
+        "url": "https://pda.designsingapore.org/award-recipients/2018/the-warehouse-hotel/",
+        "type": "primary"
+      },
+      {
+        "label": "Dezeen: AHEAD Asia 2018 winners",
+        "url": "https://www.dezeen.com/2018/03/26/ahead-asia-2018-hospitality-awards-winners-hotels/",
+        "type": "secondary"
+      },
+      {
+        "label": "Dezeen: Chris Lee of Asylum on The Warehouse Hotel (2018)",
+        "url": "https://www.dezeen.com/2018/04/06/the-warehouse-hotel-in-singapore-provides-a-distinctly-local-experience-says-chris-lee-of-asylu/",
+        "type": "secondary"
+      },
+      {
+        "label": "Monocle: National treasure (2017)",
+        "url": "https://monocle.com/travel/the-warehouse-hotel-singapore/",
+        "type": "secondary"
+      },
+      {
+        "label": "MICHELIN Guide: The Warehouse Hotel",
+        "url": "https://guide.michelin.com/en/hotels-stays/singapore/the-warehouse-hotel-8530",
+        "type": "secondary"
+      },
+      {
+        "label": "Design Anthology: The Warehouse Hotel",
+        "url": "https://design-anthology.com/story/warehouse-hotel",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-23",
+    "openQuestions": [
+      "Who owns and operates the hotel in 2026? At opening it was managed by The Lo & Behold Group for client I Hotel Pte Ltd; the group's website is now private.",
+      "CNN says Lo & Behold acquired the warehouses in 2013; Wee Teng Wen told The Peak the group came in after the building had been acquired. Which is right, and who won the 2013 tender?",
+      "Does the hotel hold a MICHELIN Key? Its site shows a MICHELIN badge, but the guide page read did not state one.",
+      "Are the vice-themed minibar and key cards still in use?",
+      "What does the restaurant name Po mean, and is anything planned for the tenth year in January 2027?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "The lobby: original roof trusses, brick wall, brown leather seating and pulley-wheel pendant lights",
+      "maker": "The Warehouse Hotel",
+      "date": "2025",
+      "holder": "The Warehouse Hotel website",
+      "licence": "© The Warehouse Hotel",
+      "rights": "reference",
+      "source": "https://www.thewarehousehotel.com/",
+      "look": "Black wheels of pendant lights hang from the trusses: Asylum's nod to the godown's hauling machines."
+    },
+    {
+      "file": "img/the-warehouse-hotel-2.jpg",
+      "asset": "",
+      "title": "The warehouses before restoration, 2011: mint-green facade and blue-grey shutters on the river",
+      "maker": "Bryanmackinnon",
+      "date": "2011-07-31",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore-RobertsonsQuay-Warehouses.jpg",
+      "look": "The same three gables about five years before opening, still empty after the disco closed."
+    },
+    {
+      "file": "img/the-warehouse-hotel-3.jpg",
+      "asset": "",
+      "title": "The Warehouse Hotel from across the Singapore River, 2022: three white gables reflected in the water",
+      "maker": "Wikimedia Commons contributor (own work)",
+      "date": "2022-08-14",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Warehouse_boutique_hotel,_Robertson_Quay_-_2022-08-14.jpg",
+      "look": "Compare with 2011: same angle, white lime-wash and dark shutters replace the mint."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "The restored Chinese characters on the hotel's gable, with a round vent",
+      "maker": "The Warehouse Hotel",
+      "date": "2025",
+      "holder": "The Warehouse Hotel website",
+      "licence": "© The Warehouse Hotel",
+      "rights": "reference",
+      "source": "https://www.thewarehousehotel.com/about/",
+      "look": "The old business name, raised in plaster, now works as a secondary brand mark."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "A guest room: grey walls, timber, and a printed bed throw",
+      "maker": "The Warehouse Hotel",
+      "date": "2025",
+      "holder": "The Warehouse Hotel website",
+      "licence": "© The Warehouse Hotel",
+      "rights": "reference",
+      "source": "https://www.thewarehousehotel.com/",
+      "look": "Spare and muted: the story sits in the objects, not the walls."
+    }
+  ]
+}
