@@ -1,0 +1,471 @@
+{
+  "slug": "igloohome",
+  "name": "igloohome",
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "oneLine": "Singapore smart-lock maker, started by Airbnb hosts in 2015, whose locks make PIN codes offline.",
+  "basics": {
+    "legalName": "igloocompany Pte. Ltd. (formerly igloohome Pte. Ltd.)",
+    "uen": "201528946R",
+    "founded": "2015 (company incorporated 14 July 2015, per ACRA)",
+    "founders": [
+      {
+        "name": "Anthony Chow",
+        "role": "co-founder, chief executive officer"
+      },
+      {
+        "name": "Kelvin Ho",
+        "role": "co-founder"
+      },
+      {
+        "name": "Walter Wang Yue",
+        "role": "co-founder (described as 'then-co-founder' in 2020)"
+      }
+    ],
+    "ledBy": "Anthony Chow, co-founder and CEO (EY Entrepreneur Of The Year Singapore page, 2024)",
+    "sector": "Design and retail: consumer tech (smart locks, padlocks and keyboxes)",
+    "neighbourhood": "Ayer Rajah Crescent, one-north, Singapore (head office)",
+    "outlets": "Sold in 80+ countries; 500,000+ devices shipped by 2024; head office in Singapore plus regional offices including Austin, Texas (brand figures, 2024-2025)",
+    "ownership": "venture-backed",
+    "website": "https://www.igloohome.co/",
+    "socials": []
+  },
+  "history": {
+    "origin": "The founders hosted homes on Airbnb and kept running across town to hand over keys. They asked whether guests could get in without a physical key. Their first lock used WiFi; when the connection dropped, PIN codes stopped updating. So the team built a lock that needs no WiFi: it generates time-limited PIN codes offline, synced to an app by time and a secret token, like a banking token. The first prototype took two months, about 50 Airbnb hosts tested it, and the first shippable product came nine months after founding.",
+    "timeline": [
+      {
+        "year": "2015",
+        "event": "Company incorporated on 14 July 2015 as igloohome Pte. Ltd.; the brand dates its start to a $1M seed fund and prototypes tested in New York and Philadelphia.",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next"
+      },
+      {
+        "year": "2016",
+        "event": "Launches the Bluetooth Smart Deadbolt 02 and the first Airbnb-integrated Smart Keybox.",
+        "source": "https://kr-asia.com/no-keys-no-problem-for-these-singaporean-entrepreneurs"
+      },
+      {
+        "year": "2017",
+        "event": "Enters five new markets: Malaysia, Indonesia, Thailand, France and Hong Kong.",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next"
+      },
+      {
+        "year": "2018",
+        "event": "Raises a US$4M Series A led by Insignia Ventures Partners and launches a Mortise Lock.",
+        "source": "https://e27.co/igloohome-co-founder-anthony-chow-turned-hack-airbnb-home-startup-20180618/"
+      },
+      {
+        "year": "2019",
+        "event": "Smart Padlock wins a Red Dot Design Concept award; launches iglooworks for businesses.",
+        "source": "https://www.red-dot.org/project/igloohome-smart-padlock-40359"
+      },
+      {
+        "year": "2020",
+        "event": "Company renames itself igloocompany; igloohome stays as the product brand.",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next"
+      },
+      {
+        "year": "2021",
+        "event": "Opens direct US operations and wins a second Red Dot Design Concept award, for the Smart Swing Handle Lock.",
+        "source": "https://www.igloohome.co/blog/igloocompany-wins-the-2021-red-dot-design-concept-award"
+      },
+      {
+        "year": "2022",
+        "event": "Raises a US$12M Series B1, taking total funding to US$32M; products reach 1,352 Lowe's stores in the US.",
+        "source": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding"
+      },
+      {
+        "year": "2024",
+        "event": "Reports 500,000 devices shipped; Anthony Chow named EY Entrepreneur Of The Year for Technology Solutions.",
+        "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2024-award-winners/anthony-chow"
+      },
+      {
+        "year": "2025",
+        "event": "Marks ten years with a published plan for US and European growth and biometric products.",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next"
+      }
+    ],
+    "pivots": "The first WiFi lock failed when the internet dropped, which pushed the team to offline PIN technology, now its core. In 2020 the company renamed itself igloocompany as it moved from selling locks to selling access systems for businesses; in 2022 its CEO said, \"When igloocompany first started, we were smart-lock makers.\" The US became its main growth market from 2021.",
+    "recognition": [
+      {
+        "what": "Red Dot Award: Design Concept, igloohome Smart Padlock",
+        "year": "2019",
+        "source": "https://www.red-dot.org/project/igloohome-smart-padlock-40359"
+      },
+      {
+        "what": "iF Design Award, Padlock 2",
+        "year": "2019 and 2023",
+        "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/igloo"
+      },
+      {
+        "what": "Red Dot Award: Design Concept, Smart Swing Handle Lock",
+        "year": "2021",
+        "source": "https://www.igloohome.co/blog/igloocompany-wins-the-2021-red-dot-design-concept-award"
+      },
+      {
+        "what": "CES Innovation Award Honoree, Retrofit Lock",
+        "year": "2022",
+        "source": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding"
+      },
+      {
+        "what": "EY Entrepreneur Of The Year Singapore, Technology Solutions (Anthony Chow)",
+        "year": "2024",
+        "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2024-award-winners/anthony-chow"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "igloohome tells it as a hosts' problem. The founders were Airbnb hosts frustrated by physical key exchanges, and asked one question: \"Is there a way to do this without keys?\" The answer was a lock that issues PIN codes remotely and works offline. Its ten-year account runs as steady progress: seed fund and prototypes in 2015, an Airbnb partnership, new markets, Lowe's shelves, a padlock sent to space in 2023 and 500,000 devices by 2024. Its line is \"A World Without Keys\".",
+    "onRecord": "ACRA shows igloocompany Pte. Ltd., UEN 201528946R, incorporated 14 July 2015 and still live, with igloohome as its former name. Press records the money: over US$5.3M before a US$4M Series A in 2018 (e27), and a US$12M Series B1 in 2022 for US$32M in total (company release). Red Dot lists the Smart Padlock as a 2019 Design Concept winner. WIPO records four international design registrations covering markets including the US, Japan and the EU. EY named the CEO its 2024 technology winner.",
+    "gap": "The brand's ten-year story skips the first product: a WiFi lock that stopped updating codes when the internet dropped (Vulcan Post, 2020). That failure is why the offline PIN exists. Dates also blur: Enterprise Singapore says 2016, ACRA says July 2015. And the company is igloocompany while the products still say igloohome.",
+    "signatures": [
+      {
+        "name": "algoPIN",
+        "why": "Its offline PIN system: lock and app stay in step by time and a secret token, so codes work with no WiFi."
+      },
+      {
+        "name": "Smart Keybox",
+        "why": "The 2016 key box built for Airbnb check-ins, the product closest to the founding problem."
+      },
+      {
+        "name": "Smart Padlock",
+        "why": "Its 2019 Red Dot Design Concept winner: a keypad padlock for gates, lockers and sheds."
+      },
+      {
+        "name": "Smart Deadbolt",
+        "why": "The door lock line that started with the Deadbolt 02 in 2016 and now runs to the Deadbolt 2S."
+      },
+      {
+        "name": "iglooworks",
+        "why": "The 2019 platform that moved the company from locks to managed access for businesses."
+      }
+    ],
+    "place": "The company was built in Singapore's one-north tech district; its head office is at 71 Ayer Rajah Crescent. The first prototypes were tested on Airbnb doors in New York and Philadelphia. Its US base is Austin, Texas. The real 'place' of the story is the front door of a short-term rental, where a guest arrives and the host is not there.",
+    "language": [
+      {
+        "term": "algoPIN",
+        "meaning": "igloohome's trademarked system for generating time-limited PIN codes offline."
+      },
+      {
+        "term": "keybox",
+        "meaning": "A small locked box fixed by a door that holds a physical key, opened by PIN code."
+      },
+      {
+        "term": "mortise lock",
+        "meaning": "A lock fitted into a pocket cut in the edge of the door; igloohome launched its first in 2018."
+      },
+      {
+        "term": "access credential",
+        "meaning": "Industry term for any PIN, Bluetooth key or card that opens a door; igloohome counts 25 million issued a year."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "We faced constant frustrations at the inconvenience of physical key exchanges.",
+        "who": "Anthony Chow, CEO and co-founder",
+        "source": "https://technode.global/2019/06/19/founders-interview-igloohome/"
+      },
+      {
+        "quote": "the locks and our apps are synced via time and a secret token, very similar to how a banking token works.",
+        "who": "Anthony Chow, co-founder",
+        "source": "https://e27.co/igloohome-co-founder-anthony-chow-turned-hack-airbnb-home-startup-20180618/"
+      },
+      {
+        "quote": "When igloocompany first started, we were smart-lock makers.",
+        "who": "Anthony Chow, co-founder and CEO",
+        "source": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To make access to homes and property work without physical keys.",
+      "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2024-award-winners/anthony-chow",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Works offline",
+        "inTheirWords": "Our smart products work offline, using innovative technology involving cryptography and synchronisation.",
+        "source": "https://technode.global/2019/06/19/founders-interview-igloohome/",
+        "evidence": "algoPIN generates codes with no WiFi; built after the first WiFi lock failed.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Design as a moat",
+        "inTheirWords": "",
+        "source": "https://www.wipo.int/en/web/ip-advantage/w/stories/igloo",
+        "evidence": "Two Red Dot Design Concept awards (2019, 2021), iF awards (2019, 2023) and four international design registrations.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Convenience for hosts and operators",
+        "inTheirWords": "We built this company because we believed access shouldn't slow people down—it should work for them.",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next",
+        "evidence": "Products built around Airbnb check-in, property showings and rentals; 2,000+ business customers by 2024.",
+        "status": "claimed"
+      },
+      {
+        "value": "Customer-first",
+        "inTheirWords": "customer-first solution reimagining the future of keyless security access",
+        "source": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding",
+        "evidence": "Stated in its own release; no independent measure found.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "A World Without Keys.",
+      "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2024-award-winners/anthony-chow",
+      "proof": "500,000+ devices shipped and 25 million access credentials a year (brand figures, 2025); independent unit data not found.",
+      "status": "claimed"
+    },
+    "audience": "Two groups. Homeowners who want a keypad or app lock, sold through its online stores and US retail such as Lowe's. And businesses that manage many doors: short-term rental hosts, property managers, realtors and utilities, who buy access software and integrations.",
+    "positioning": "Against mainstream smart locks that rely on WiFi, a hub or a connection, igloohome sells offline PIN generation: a code can be sent to a guest even if the lock has no internet. Against traditional lock makers, it sells software and integrations with rental and property platforms.",
+    "voice": {
+      "description": "Plain, product-led, slightly corporate. It talks about access, not security fear. Short benefit lines, US spelling on the global site, and big round numbers in milestone posts.",
+      "samples": [
+        "A World Without Keys",
+        "Is there a way to do this without keys?",
+        "We built this company because we believed access shouldn't slow people down—it should work for them."
+      ]
+    },
+    "visual": {
+      "description": "Products are matte black with a glossy black keypad face and white backlit numbers; the lowercase igloohome wordmark is printed small on the body. Lifestyle photos stage the locks on pale oak doors in warm, light Scandinavian-style rooms. Campaign graphics use white space, dark type and a coral red accent, as in its 2025 ten-year key visual.",
+      "colours": [
+        {
+          "hex": "#0b0c0e",
+          "name": "Matte lock black (product body)"
+        },
+        {
+          "hex": "#9c3c48",
+          "name": "Deep coral red (10-year key visual)"
+        },
+        {
+          "hex": "#6e6660",
+          "name": "Warm grey (lifestyle photo)"
+        },
+        {
+          "hex": "#be9678",
+          "name": "Pale oak door (product staging)"
+        },
+        {
+          "hex": "#f9fafc",
+          "name": "Cool white (campaign background)"
+        }
+      ],
+      "type": "A clean geometric sans serif in lowercase for the wordmark and headlines; numbers on keypads in a simple rounded sans.",
+      "logo": "A lowercase 'igloohome' wordmark, with a small square mark that reads as a door; the company name igloocompany uses the same style."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Expand across the US and Europe; develop next-generation products including biometric authentication; use more sustainable materials; strengthen API and cloud security.",
+        "year": "2025",
+        "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next"
+      },
+      {
+        "plan": "Triple growth and deploy one million devices across the US.",
+        "year": "2022",
+        "source": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding"
+      }
+    ],
+    "tensions": [
+      "A crowded smart-lock market with much larger hardware brands.",
+      "Two names, igloohome and igloocompany, for one business.",
+      "Growth now centres on the US, far from its Singapore story.",
+      "Depends on partners in short-term rentals and property tech."
+    ],
+    "ourRead": "Opinion: igloohome has a better origin than most hardware brands and barely uses it. The WiFi lock that failed is the story: it explains the offline PIN in one sentence anyone can repeat. Its visuals look like every premium lock in a Scandinavian room. A Singapore-made product with Red Dot awards, design registrations in seven-plus markets and a padlock in space could carry a sharper, more local voice without losing its US buyers."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The first lock failed when the WiFi did.",
+        "angle": "A failure that explains the core technology in one line."
+      },
+      {
+        "hook": "A lock that keeps time like a bank token.",
+        "angle": "Makes algoPIN graspable using an object Singaporeans have held."
+      },
+      {
+        "hook": "Started by Airbnb hosts tired of key runs.",
+        "angle": "A founding problem everyone who has rented a flat understands."
+      },
+      {
+        "hook": "igloohome or igloocompany? Same business.",
+        "angle": "Brand-architecture lesson in a name change, checkable on ACRA."
+      },
+      {
+        "hook": "500,000 doors, no keys.",
+        "angle": "A single brand number for a scale post (label it as the brand's figure)."
+      }
+    ],
+    "pillars": [
+      "Offline by design: how the technology works",
+      "Made in Singapore, sold to the world",
+      "The door as a stage: hosts, guests, handovers"
+    ],
+    "formats": [
+      "45s search-answer video: 'How does a smart lock work without WiFi?'",
+      "Spec-sheet carousel: anatomy of the Smart Padlock, numbered callouts, mono plus red",
+      "Timeline carousel: 2015 to 2025, one dated slide per year",
+      "Desk opinion: why the WiFi failure is the best brand story they don't tell"
+    ],
+    "calendar": [
+      {
+        "moment": "July 2027: 12 years since incorporation",
+        "idea": "A dated slide on the July 2015 start and the first 50 Airbnb host testers."
+      },
+      {
+        "moment": "Red Dot results season (mid-year)",
+        "idea": "Its two Design Concept wins as a Singapore design-awards study."
+      },
+      {
+        "moment": "Year-end travel season",
+        "idea": "The guest arriving at an empty flat: the problem the brand was built to fix."
+      }
+    ],
+    "care": [
+      "Do not make security or safety claims about the locks; stick to dated, sourced facts.",
+      "Product and founder photos are © igloocompany; no open-licence images were found, so the public site shows none.",
+      "Never show a real home's door number or address in content.",
+      "Label brand figures (500,000 devices, 80+ countries) as the company's own; never imply igloohome is a client or endorses Folklore."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "igloohome: Celebrating 10 Years of Unlocking Access (2025)",
+        "url": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next",
+        "type": "primary"
+      },
+      {
+        "label": "ACRA corporate entities data via data.gov.sg (igloocompany Pte. Ltd., UEN 201528946R)",
+        "url": "https://data.gov.sg/collections/2/view",
+        "type": "primary"
+      },
+      {
+        "label": "igloocompany: Series B1 release (March 2022)",
+        "url": "https://www.igloohome.co/media/igloocompany-raises-us-12-million-in-series-b1-funding",
+        "type": "primary"
+      },
+      {
+        "label": "igloohome: 2021 Red Dot Design Concept award post",
+        "url": "https://www.igloohome.co/blog/igloocompany-wins-the-2021-red-dot-design-concept-award",
+        "type": "primary"
+      },
+      {
+        "label": "igloohome website and About page",
+        "url": "https://www.igloohome.co/",
+        "type": "primary"
+      },
+      {
+        "label": "Red Dot: igloohome Smart Padlock (2019)",
+        "url": "https://www.red-dot.org/project/igloohome-smart-padlock-40359",
+        "type": "secondary"
+      },
+      {
+        "label": "WIPO IP Advantage: igloo Company Pte. Ltd. (2023)",
+        "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/igloo",
+        "type": "secondary"
+      },
+      {
+        "label": "e27: Anthony Chow interview (June 2018)",
+        "url": "https://e27.co/igloohome-co-founder-anthony-chow-turned-hack-airbnb-home-startup-20180618/",
+        "type": "secondary"
+      },
+      {
+        "label": "TechNode Global: founder's interview (June 2019)",
+        "url": "https://technode.global/2019/06/19/founders-interview-igloohome/",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post via KrASIA: No keys, no problem (October 2020)",
+        "url": "https://kr-asia.com/no-keys-no-problem-for-these-singaporean-entrepreneurs",
+        "type": "secondary"
+      },
+      {
+        "label": "Enterprise Singapore: inspiring stories, igloohome",
+        "url": "https://www.enterprisesg.gov.sg/resources/inspiring-stories/igloohome",
+        "type": "secondary"
+      },
+      {
+        "label": "EY Entrepreneur Of The Year Singapore 2024: Anthony Chow",
+        "url": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2024-award-winners/anthony-chow",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-24",
+    "openQuestions": [
+      "Founding year: Enterprise Singapore says 2016; ACRA and the brand say 2015. Confirm the brand's preferred date.",
+      "Was the first shipped lock the Smart Deadbolt 01 (e27, 2018) or the Deadbolt 02 (Vulcan Post, 2020)?",
+      "Was there an Indiegogo campaign, and when? e27 hints at one; no record found.",
+      "How many patents does the company hold, and where? Only four international design registrations were found (WIPO).",
+      "Details of the padlock sent to space in 2023 (the brand's claim): mission, date and partner.",
+      "Office count: 8 (EY, 2024) or 13 (WIPO, 2023)? Are co-founders Kelvin Ho and Walter Wang Yue still in the business?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "Hands opening an igloohome keybox by a door, keys inside, keypad lit blue",
+      "maker": "igloocompany",
+      "date": "",
+      "holder": "igloohome website",
+      "licence": "© igloocompany Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.igloohome.co/",
+      "look": "The founding problem in one frame: a physical key, handed over by a box instead of a person."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Smart Deadbolt 2S on a pale oak door, living room behind",
+      "maker": "igloocompany",
+      "date": "",
+      "holder": "igloohome website",
+      "licence": "© igloocompany Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.igloohome.co/",
+      "look": "Glossy black keypad, white backlit numbers and a small lowercase wordmark: the house product look."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Keypad smart padlock hung on a grey metal locker",
+      "maker": "igloocompany",
+      "date": "",
+      "holder": "igloohome website",
+      "licence": "© igloocompany Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.igloohome.co/",
+      "look": "The padlock line, a 2019 Red Dot Design Concept winner, shown in a plain utility setting."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "A person unlocks an igloohome deadbolt on a white door with a phone",
+      "maker": "igloocompany",
+      "date": "",
+      "holder": "igloohome About page",
+      "licence": "© igloocompany Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.igloohome.co/about-us",
+      "look": "The app side of the system; the lock needs no WiFi for the phone to open it."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Ten-year key visual: '10 Years In, Smart Access Is Now Smarter and More Accessible'",
+      "maker": "igloocompany",
+      "date": "2025",
+      "holder": "igloohome Singapore store blog",
+      "licence": "© igloocompany Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://store-sg.igloohome.co/blogs/articles/celebrating-10-years-of-unlocking-access-the-igloohome-journey-what-s-next",
+      "look": "White space, dark sans type and a coral red '10' filled with team photos: the current campaign style."
+    }
+  ]
+}
