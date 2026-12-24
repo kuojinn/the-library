@@ -1,0 +1,456 @@
+{
+  "added": "2026-12-25",
+  "basics": {
+    "founded": "1965 (Tan Kim Seh took over the 1940s kiln site; company incorporated 16 August 1974)",
+    "founders": [
+      {
+        "name": "Tan Kim Seh",
+        "role": "founder"
+      }
+    ],
+    "ledBy": "The Tan family: Tan Teck Yoke (second generation) and Yulianti Tan; Stella Tan runs workshops, retail and social media (studio director, per ROOTS, 2020)",
+    "legalName": "Thow Kwang Industry Pte. Ltd.",
+    "neighbourhood": "85 Lorong Tawas, off Jalan Bahar, Western Water Catchment (near NTU)",
+    "outlets": "One site: a 27 m dragon kiln, a ceramics shop and 3 studios for up to 120 people with 20 potter's wheels (company website, undated); open daily 9am to 5pm",
+    "ownership": "heritage family",
+    "sector": "Craft: wood-fired dragon kiln, pottery retail and workshops",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tkpotteryjungle/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/tkpotteryjungle/"
+      }
+    ],
+    "uen": "197401478W (per RecordOwl's copy of the ACRA record)",
+    "website": "https://www.potteryjungle.com/"
+  },
+  "brand": {
+    "audience": "Schools and MOE programmes, families on weekend outings, corporate team-building groups, hobby potters, and cafes, restaurants and hotels buying custom ware. Also heritage visitors and tour groups who come to see the kiln.",
+    "positioning": "Against mall pottery studios on authenticity and scale: a real kiln, a yard of stock and 60 years on one site. Against importers and homeware shops on story: every piece is sold beside Singapore's last working dragon kiln.",
+    "promise": {
+      "proof": "Open daily 9am to 5pm; 3 studios for up to 120 people; public firings and potluck sessions reported by Mothership in 2017.",
+      "source": "https://thowkwang.com.sg/?p=2",
+      "status": "evidenced",
+      "text": "A place where potters can draw inspiration, and where anyone can make something by hand."
+    },
+    "purpose": {
+      "source": "https://thowkwang.com.sg/?p=2",
+      "status": "stated",
+      "text": "To build on the concept of the 'Pottery Jungle', where people can discover beauty in its simplest state."
+    },
+    "values": [
+      {
+        "evidence": "Workshops since 2000 for schools and the public; MOE programme contracts in 2025 and 2026; NHB award for transmission in 2020.",
+        "inTheirWords": "",
+        "source": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln",
+        "status": "evidenced",
+        "value": "Passing the craft on"
+      },
+      {
+        "evidence": "Firings still run 30 to 40 hours with hand-fed wood.",
+        "inTheirWords": "there are no short cuts around it",
+        "source": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf",
+        "status": "evidenced",
+        "value": "No shortcuts"
+      },
+      {
+        "evidence": "Run by the Tan family since 1965, from Tan Kim Seh to Tan Teck Yoke to Stella Tan.",
+        "inTheirWords": "",
+        "source": "https://www.potteryjungle.com/our-story",
+        "status": "evidenced",
+        "value": "Family continuity"
+      },
+      {
+        "evidence": "Yulianti Tan credits the Thow Kwang Clay Artists who have fired with the family for years; no outside check of how firings are staffed.",
+        "inTheirWords": "",
+        "source": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln",
+        "status": "claimed",
+        "value": "Teamwork at the kiln"
+      }
+    ],
+    "visual": {
+      "colours": [
+        {
+          "hex": "#dc8743",
+          "name": "Firebox orange (kiln mouth)"
+        },
+        {
+          "hex": "#465ca2",
+          "name": "Cobalt glaze (blue-and-white ware)"
+        },
+        {
+          "hex": "#946255",
+          "name": "Fired clay"
+        },
+        {
+          "hex": "#dbd2c3",
+          "name": "Kiln ash"
+        },
+        {
+          "hex": "#21201b",
+          "name": "Soot black"
+        }
+      ],
+      "description": "The look is the yard: brick kiln mouth, stacked firewood, rusted roof sheets and floor-to-ceiling cobalt-and-white vases. The old signboard reads 陶光工藝私人有限公司 in red brush characters over 'THOW KWANG INDUSTRY (PTE) LTD.' on weathered timber. A later carved wooden sign at the gate pairs the Chinese name with a painted vase. The current logo is warm red-to-orange, like the fire.",
+      "logo": "A single-line vase outline with a bird's head at the lip, in a red-to-orange gradient, beside 陶光 and 'THOW KWANG POTTERY'. Earlier signage used the full company name in Chinese and English with no mark.",
+      "type": "Red brush-style Chinese characters on the old sign; the logo uses a high-contrast serif for THOW KWANG set vertically, red 陶光 and spaced capitals for POTTERY."
+    },
+    "voice": {
+      "description": "Warm, chatty and family-run. First person ('my grandpa'), exclamation marks, plain claims about size and age. Reads like the owner talking at the counter, not like a heritage plaque.",
+      "samples": [
+        "Many say that we are the pottery paradise!",
+        "What you see in our online store is just 1/10 of what we have!",
+        "We fire up our family kiln aka Singapore's oldest surviving dragon kiln 2-3 times a year."
+      ]
+    }
+  },
+  "content": {
+    "calendar": [
+      {
+        "idea": "A numbered 'firing log' post per firing, using the published facts only.",
+        "moment": "Each scheduled kiln firing (2 to 3 a year)"
+      },
+      {
+        "idea": "Six decades, six objects.",
+        "moment": "2025-2026: 60 years since 1965"
+      },
+      {
+        "idea": "Made-in-Singapore clay, fired in Singapore's last working kiln.",
+        "moment": "National Day (9 August)"
+      },
+      {
+        "idea": "Blue-and-white ware and the family's Fengxi roots.",
+        "moment": "Chinese New Year"
+      }
+    ],
+    "care": [
+      "Pre-firing prayers and offerings at the kiln altar: show with respect, no jokes.",
+      "Lease and land use are live issues; state only what is on record.",
+      "Generation counts and the founder's village differ by source; don't pick one as fact.",
+      "Photos of family members and clay artists need consent; press and Facebook images are reference only."
+    ],
+    "formats": [
+      "45-second cutaway of the kiln as a diagram: 27 m, 17 stokeholes, heat climbing the slope",
+      "Four-card carousel: one product per decade since 1965",
+      "Night timelapse brief: the firebox over 30 to 40 hours",
+      "Type-only poster of the kiln's dimensions in fired-clay colours"
+    ],
+    "hooks": [
+      {
+        "angle": "A clear number and a living-versus-dead contrast, both on record.",
+        "hook": "Singapore has two dragon kilns. Only one still breathes."
+      },
+      {
+        "angle": "Three products trace 60 years of Singapore's economy in clay.",
+        "hook": "From rubber cups to burial urns to your coffee mug."
+      },
+      {
+        "angle": "The owner's own line, and a time cost anyone can feel.",
+        "hook": "30 to 40 hours, no shortcuts."
+      },
+      {
+        "angle": "The gap between the story and the land, handled plainly.",
+        "hook": "A 27 m kiln on a short lease."
+      },
+      {
+        "angle": "Growth shown in counts from the company's own site.",
+        "hook": "1 small studio, 2 wheels. Now 3 studios, 20 wheels."
+      }
+    ],
+    "pillars": [
+      "The kiln: how a dragon kiln works",
+      "The trades: latex cups, urns, imports, classes",
+      "The hands: family and the clay artists who fire it"
+    ]
+  },
+  "evidence": {
+    "confidence": "medium",
+    "lastChecked": "2026-12-25",
+    "openQuestions": [
+      "What are the current lease terms and expiry date for 85 Lorong Tawas?",
+      "When is the next kiln firing, and how much wood and how many pieces go in now?",
+      "Which generation count does the family use: third (ROOTS, MCCY) or fifth (Vulcan Post)?",
+      "Founder's home village: Fengxi (company), Swatow/Shantou (company site, Wikipedia) or Fujian (Mothership)?",
+      "Is Vulcan Post's 2020 article sponsored? A sponsored marker appears in the page code.",
+      "Who designed the current vase-and-bird logo, and when?"
+    ],
+    "sources": [
+      {
+        "label": "Thow Kwang: About Us (company website)",
+        "type": "primary",
+        "url": "https://thowkwang.com.sg/?p=2"
+      },
+      {
+        "label": "TK Pottery Jungle: Our Story",
+        "type": "primary",
+        "url": "https://www.potteryjungle.com/our-story"
+      },
+      {
+        "label": "ROOTS (NHB): Thow Kwang Pottery Jungle, Stoking the Fires of Singapore's Dragon Kiln (2020)",
+        "type": "primary",
+        "url": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln"
+      },
+      {
+        "label": "ROOTS (NHB): The Dragon Kiln Breathes, MuseSG 2015",
+        "type": "primary",
+        "url": "https://www.roots.gov.sg/stories-landing/stories/the-dragon-kiln-breathes-thow-kwang-dragon-kiln/story"
+      },
+      {
+        "label": "MCCY Culture Bytes: An Interview with Ms Stella Tan (Jan 2021)",
+        "type": "primary",
+        "url": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf"
+      },
+      {
+        "label": "Vulcan Post: fifth-generation potter, Thow Kwang Pottery Jungle (2020)",
+        "type": "primary",
+        "url": "https://vulcanpost.com/708813/fifth-generation-potter-thow-kwang-pottery-jungle"
+      },
+      {
+        "label": "Mothership: dragon kiln lease extension (2017)",
+        "type": "secondary",
+        "url": "https://mothership.sg/2017/12/dragon-kiln-singapore/"
+      },
+      {
+        "label": "Wikipedia: Thow Kwang Pottery Jungle",
+        "type": "secondary",
+        "url": "https://en.wikipedia.org/wiki/Thow_Kwang_Pottery_Jungle"
+      },
+      {
+        "label": "RecordOwl: Thow Kwang Industry Pte. Ltd. (ACRA data)",
+        "type": "secondary",
+        "url": "https://recordowl.com/company/thow-kwang-industry-pte-ltd"
+      },
+      {
+        "label": "NUS Singapore Radio and Network photobank: Thow Kwang Industry signboard",
+        "type": "secondary",
+        "url": "https://fass.nus.edu.sg/srn/photobanks/thow-kwang-industry-signboard/"
+      },
+      {
+        "label": "Wikimedia Commons: TKPJ photos by Pupsocket50 (2025)",
+        "type": "secondary",
+        "url": "https://commons.wikimedia.org/wiki/File:TKPJ_Front.jpg"
+      }
+    ]
+  },
+  "future": {
+    "ourRead": "Opinion: Thow Kwang owns the one asset no rival can copy, a working 1940s kiln, but its public face is a busy shop page. The opportunity is to make the firing calendar the brand: a dated, numbered record of each firing, the wood, the heat and the pieces. That turns three days a year into a year-round story and gives schools and buyers a reason to return.",
+    "stated": [
+      {
+        "plan": "Make Thow Kwang a pottery hub, 'one that comes to mind instinctively whenever people think about pottery'.",
+        "source": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf",
+        "year": "2021"
+      },
+      {
+        "plan": "Carry the practice from grandfather to father to Stella Tan 'and to future generations'.",
+        "source": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf",
+        "year": "2021"
+      }
+    ],
+    "tensions": [
+      "Land: the site runs on lease extensions; the last term on record (Mothership, 2017) ran to December 2023, and the current term is not public.",
+      "URA Master Plan 2025 zones the land as Park, and two MRT stations are planned nearby (per RecordOwl).",
+      "Firing is now ceremonial, 2 to 3 times a year; income rests on workshops and retail.",
+      "Succession beyond Stella Tan is not stated."
+    ]
+  },
+  "history": {
+    "origin": "The kiln came first. Teochew and Hokkien immigrants built it on a slope off Jalan Bahar in the 1940s, from brick and clay dug nearby. In 1965 Tan Kim Seh, a potter from a kiln village near Swatow (Shantou), bought the site. With his 5 children and a few workers he supplied pottery, mostly latex cups for Malaysian rubber estates, firing up to four times a month. The yard is a working kiln, a shop and a school in one.",
+    "pivots": "Three markets came and went. Latex cups for rubber estates ended, then burial urns, and by the mid-1990s commercial firing had stopped. The family switched to trading imported ceramics, then in 2000 to teaching. A 2013 lease extension kept the site alive after a 2012 public firing drew attention. The third generation moved bookings and sales online, which carried the business through COVID-19.",
+    "recognition": [
+      {
+        "source": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln",
+        "what": "Stewards of Intangible Cultural Heritage Award, National Heritage Board (inaugural year, one of six recipients)",
+        "year": "2020"
+      },
+      {
+        "source": "https://www.roots.gov.sg/stories-landing/stories/the-dragon-kiln-breathes-thow-kwang-dragon-kiln/story",
+        "what": "Featured in MuseSG, 'The Dragon Kiln Breathes'",
+        "year": "2015"
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Teochew and Hokkien immigrants build a 27 m brick dragon kiln with 17 stokeholes on a slope off Jalan Bahar.",
+        "source": "https://en.wikipedia.org/wiki/Thow_Kwang_Pottery_Jungle",
+        "year": "1940s"
+      },
+      {
+        "event": "Tan Kim Seh buys the site and, with his 5 children and a few workers, starts supplying pottery wares.",
+        "source": "https://thowkwang.com.sg/?p=2",
+        "year": "1965"
+      },
+      {
+        "event": "Thow Kwang Industry Pte. Ltd. is incorporated on 16 August 1974.",
+        "source": "https://recordowl.com/company/thow-kwang-industry-pte-ltd",
+        "year": "1974"
+      },
+      {
+        "event": "Son Tan Teck Yoke and his wife Yulianti take over; the yard makes burial urns as cremation spreads.",
+        "source": "https://en.wikipedia.org/wiki/Thow_Kwang_Pottery_Jungle",
+        "year": "1980s"
+      },
+      {
+        "event": "The family turns to importing and exporting pottery from Southeast Asia and from Fengxi in China as production demand falls.",
+        "source": "https://en.wikipedia.org/wiki/Thow_Kwang_Pottery_Jungle",
+        "year": "1990s"
+      },
+      {
+        "event": "Pottery workshops begin with 1 small studio and 2 potter's wheels.",
+        "source": "https://thowkwang.com.sg/?p=2",
+        "year": "2000"
+      },
+      {
+        "event": "The 'Awaken the Dragon' festival fires the public's clay pieces in the kiln and shows them at the National Museum of Singapore.",
+        "source": "https://en.wikipedia.org/wiki/Thow_Kwang_Pottery_Jungle",
+        "year": "2012"
+      },
+      {
+        "event": "The lease, close to expiry, is extended for two years to 2015, then for a three-year term renewable twice.",
+        "source": "https://vulcanpost.com/708813/fifth-generation-potter-thow-kwang-pottery-jungle",
+        "year": "2013"
+      },
+      {
+        "event": "Classes move to Zoom, an online shop opens and a mini potter's wheel lets students work at home during COVID-19.",
+        "source": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf",
+        "year": "2020"
+      },
+      {
+        "event": "Named a recipient of the National Heritage Board's first Stewards of Intangible Cultural Heritage Award.",
+        "source": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln",
+        "year": "2020"
+      }
+    ]
+  },
+  "images": [
+    {
+      "asset": "",
+      "date": "2017",
+      "file": "",
+      "holder": "Mothership / TK Pottery Jungle Facebook",
+      "licence": "© Thow Kwang Pottery Jungle",
+      "look": "The brick mound of the kiln rises behind the orange firebox: the whole brand in one frame.",
+      "maker": "Thow Kwang Pottery Jungle (Facebook photo, via Mothership)",
+      "rights": "reference",
+      "source": "https://mothership.sg/2017/12/dragon-kiln-singapore/",
+      "title": "The dragon kiln's firebox alight, with stacked firewood and offerings on the altar above the mouth"
+    },
+    {
+      "asset": "",
+      "date": "2025-03-01",
+      "file": "img/thow-kwang-pottery-jungle-2.jpg",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "look": "Cobalt on white, repeated hundreds of times: the 'jungle' in the name.",
+      "maker": "Pupsocket50",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:TKPJ_Inside_4.jpg",
+      "title": "Blue-and-white vases stacked floor to roof in the retail shed"
+    },
+    {
+      "asset": "",
+      "date": "2025-03-01",
+      "file": "img/thow-kwang-pottery-jungle-3.jpg",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "look": "Low zinc-roofed sheds with new campus blocks behind: old yard, growing city.",
+      "maker": "Pupsocket50",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:TKPJ_Front.jpg",
+      "title": "Front entrance of Thow Kwang Pottery Jungle, with timber sheds and pottery in the yard"
+    },
+    {
+      "asset": "",
+      "date": "",
+      "file": "",
+      "holder": "TK Pottery Jungle website",
+      "licence": "© Thow Kwang Pottery Jungle",
+      "look": "Red Chinese brush lettering on white over weathered planks: the original identity.",
+      "maker": "Tan family archive",
+      "rights": "reference",
+      "source": "https://www.potteryjungle.com/our-story",
+      "title": "Archival photo: the old Thow Kwang Industry (Pte) Ltd signboard over glazed urns"
+    },
+    {
+      "asset": "",
+      "date": "2025-03-01",
+      "file": "img/thow-kwang-pottery-jungle-5.jpg",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "look": "The business today: classes, shown as a dozen empty wheels waiting.",
+      "maker": "Pupsocket50",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:TKPJ_Inside_1.jpg",
+      "title": "Workshop area with rows of potter's wheels and yellow splash pans"
+    }
+  ],
+  "name": "Thow Kwang Pottery Jungle",
+  "oneLine": "Family pottery yard off Jalan Bahar since 1965, keeper of Singapore's last working dragon kiln, built in the 1940s.",
+  "slug": "thow-kwang-pottery-jungle",
+  "story": {
+    "asTold": "The family tells it as a three-generation business started in 1965 by Tan Kim Seh, 'my grandpa', born in Fengxi, the '100 kilns village' in China. It began as a cottage industry around a dragon kiln, then became a major exporter and importer. The kiln, built in 1940 by migrants from Chaozhou, is called Singapore's oldest surviving dragon kiln and is fired 2 to 3 times a year. A family member calls the kiln 'a living fossil'. Today the pitch is a 'Pottery Jungle' where people discover beauty in its simplest state.",
+    "gap": "The told version is about fire and lineage. The record adds the land. The kiln stood because of short lease extensions, not ownership, and a public festival in 2012 helped keep it. The family's own counts of generations differ: 'third generation' in Stella Tan's own words, 'fifth' in Vulcan Post. Even the founder's home village is given three ways.",
+    "language": [
+      {
+        "meaning": "Dragon kiln: a long, sloping tunnel kiln fired from the bottom, so the fire climbs like a dragon.",
+        "term": "longyao (龙窑)"
+      },
+      {
+        "meaning": "The firm's Chinese name; the characters mean pottery and light.",
+        "term": "Thow Kwang (陶光)"
+      },
+      {
+        "meaning": "The side openings, 17 on this kiln, where wood is fed in to push the heat up the slope.",
+        "term": "stokehole"
+      },
+      {
+        "meaning": "The clay cup tapped rubber dripped into; the yard's main product after 1965.",
+        "term": "latex cup"
+      }
+    ],
+    "onRecord": "Records agree on the core: a 27 m kiln from the 1940s, bought by Tan Kim Seh in 1965, the only one of Singapore's two surviving dragon kilns still fired. ACRA records show the company incorporated in 1974. Mothership reported in 2017 that the lease had been extended to December 2023. Vulcan Post in 2020 described the lease as able to expire at any time. NHB named Thow Kwang a 2020 Steward of Intangible Cultural Heritage. RecordOwl shows annual returns filed in July 2026 and MOE pottery programme contracts awarded in 2025 and 2026.",
+    "place": "Lorong Tawas is a dead-end road off Jalan Bahar, behind NTU, in the Western Water Catchment. The kiln sits on its own slope under a long roof, with stacked firewood at its mouth. Guan Huat, the second surviving kiln, stands at 97 Lorong Tawas and no longer fires. Two MRT stations, Tawas and Nanyang Gateway, are due nearby from 2028 (RecordOwl, citing LTA plans).",
+    "quotes": [
+      {
+        "quote": "I never thought I would be part of this family business – never.",
+        "source": "https://vulcanpost.com/708813/fifth-generation-potter-thow-kwang-pottery-jungle",
+        "who": "Stella Tan, Thow Kwang Pottery Jungle"
+      },
+      {
+        "quote": "The process can take up to 30-40hours, and more importantly, there are no short cuts around it.",
+        "source": "https://www.mccy.gov.sg/-/media/Mccy-Ca/Feature/Resources/Newsletters/Culture-Bytes-Jan-2021/Thow-Kwang-Interview.pdf",
+        "who": "Stella Tan, third-generation owner, Thow Kwang Industry"
+      },
+      {
+        "quote": "We conduct interesting workshops like hand-building (clay) and (working) pottery wheels.",
+        "source": "https://www.roots.gov.sg/stories-landing/stories/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln/Thow-Kwang-Pottery-Jungle-Stoking-the-fires-of-Singapores-dragon-kiln",
+        "who": "Stella Tan, studio director"
+      }
+    ],
+    "signatures": [
+      {
+        "name": "The dragon kiln (longyao)",
+        "why": "27 m of brick on a slope, fired with wood through 17 stokeholes; Singapore's only working one."
+      },
+      {
+        "name": "The firing",
+        "why": "Held 2 to 3 times a year, it runs 30 to 40 hours in shifts and passes 1,200°C, with prayers at the altar first."
+      },
+      {
+        "name": "The pottery jungle",
+        "why": "Sheds stacked floor to roof with blue-and-white vases, urns and planters; the shop says the online store shows 1/10 of the stock."
+      },
+      {
+        "name": "Workshops",
+        "why": "Hand-building and wheel classes since 2000, now 3 studios and 20 wheels."
+      },
+      {
+        "name": "Mini potter's wheel",
+        "why": "The 2020 home kit that kept students working through COVID-19."
+      }
+    ]
+  },
+  "updated": "2026-12-25"
+}
