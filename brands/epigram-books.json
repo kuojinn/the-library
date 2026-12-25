@@ -1,0 +1,457 @@
+{
+  "added": "2026-12-26",
+  "basics": {
+    "founded": "1991 (Epigram, design firm); 2011 (Epigram Books trade imprint)",
+    "founders": [
+      {
+        "name": "Edmund Wee",
+        "role": "founder and publisher"
+      }
+    ],
+    "ledBy": "Edmund Wee, founder and director",
+    "legalName": "Epigram Literary Foundation (company limited by guarantee, incorporated 1 May 2025, per The Straits Times)",
+    "neighbourhood": "Office at Toa Payoh North; its two coffee bookshops were at Maxwell Road and Balestier, both now closed",
+    "outlets": "No physical shop as of 2026; sells online through Epigrambookshop.sg. Upwards of 50 titles a year, 13 full-time and 2 part-time staff (The Straits Times, 2025)",
+    "ownership": "founder-led (non-profit company limited by guarantee since 2025)",
+    "sector": "Books and media: independent publisher of Singapore and Southeast Asian fiction",
+    "socials": [
+      {
+        "label": "Online bookshop",
+        "url": "https://epigrambookshop.sg/"
+      }
+    ],
+    "uen": "",
+    "website": "https://www.epigram.sg/"
+  },
+  "brand": {
+    "audience": "Singapore readers who want local stories, from parents buying picture books to adults reading literary fiction; schools and libraries; and, since 2020, writers and readers across Southeast Asia. A second audience is donors and corporate sponsors who fund the prize and, since 2025, the foundation.",
+    "positioning": "Against large overseas publishers and online sellers that can price books cheaply in Singapore's open market. Epigram competes on local stories, house design and a prize no one else offers. By its own account it is the only publisher putting out Singapore fiction at this volume.",
+    "promise": {
+      "proof": "List runs from picture books and the Sherlock Sam series to adult novels and plays; titles such as The Formidable Miss Cassidy have sold rights abroad. Financial stability, the 2017 goal, is still not met.",
+      "source": "https://publishingperspectives.com/2017/04/edmund-wee-juergen-boos-interview-singapore/",
+      "status": "evidenced",
+      "text": "Good Singapore fiction for readers of every age, from the very young to adults, published well."
+    },
+    "purpose": {
+      "source": "https://www.epigram.sg/about-us",
+      "status": "stated",
+      "text": "To provide a platform for local creatives and champion homegrown literary talents."
+    },
+    "values": [
+      {
+        "evidence": "More than 300 titles and nearly 100 first-time authors, translators, illustrators and photographers by 2017; a prize that publishes its finalists.",
+        "inTheirWords": "champion homegrown literary talents",
+        "source": "https://www.epigram.sg/about-us",
+        "status": "evidenced",
+        "value": "Champion local writers"
+      },
+      {
+        "evidence": "In-house editors and designers; an Eisner for Best Publication Design in 2017; Red Dot Grand Prix in 2006 and 2007 for the design studio.",
+        "inTheirWords": "Our goal is, of course, not just to publish these stories—it’s to do them well.",
+        "source": "https://publishingperspectives.com/2017/04/edmund-wee-juergen-boos-interview-singapore/",
+        "status": "evidenced",
+        "value": "Design quality"
+      },
+      {
+        "evidence": "Prize opened to Southeast Asian writers in 2020; six-market release pact signed in October 2025.",
+        "inTheirWords": "the stories we champion deserve to be read not just at home, but across the region",
+        "source": "https://www.epigram.sg/about-us",
+        "status": "evidenced",
+        "value": "Regional reach"
+      },
+      {
+        "evidence": "Kept publishing 50+ titles a year through a lost grant, a closed UK arm and two closed shops, then restructured rather than cut to 3 or 4 books a year.",
+        "inTheirWords": "",
+        "source": "",
+        "status": "inferred",
+        "value": "Staying the course"
+      }
+    ],
+    "visual": {
+      "colours": [
+        {
+          "hex": "#bb0104",
+          "name": "Cover red, from the wall of Epigram Books covers"
+        },
+        {
+          "hex": "#3e3d4f",
+          "name": "Ink navy, from the cover wall"
+        },
+        {
+          "hex": "#f8ead4",
+          "name": "Paper cream, from the cover wall"
+        },
+        {
+          "hex": "#fdc603",
+          "name": "Signal yellow, from the Those Who Dared box set"
+        },
+        {
+          "hex": "#335680",
+          "name": "Print blue, from the Those Who Dared box set"
+        }
+      ],
+      "description": "The look is the books. Covers use flat, saturated colour, bold illustration and hand-drawn or condensed display type, so a shelf of the list reads as one family. The design studio's commissioned work is quieter: cloth, embossing, boxed sets and big type. The Balestier coffee bookshop used pale timber, white walls and a full-height grid of face-out covers. The bookshop mark is a single white capital E on black.",
+      "logo": "The Epigram Bookshop mark is a bold white sans-serif capital E on a black square. The fiction prize has its own mark, a stacked-page book form with a ribbon. Earlier versions of the company logo were not checked.",
+      "type": "Covers vary title by title: condensed sans display, hand-lettering and playful serifs. The site and bookshop signage use a clean geometric sans in capitals."
+    },
+    "voice": {
+      "description": "Plain, earnest and direct. The site talks in first person plural and names its failures without spin. Wee's interviews are blunt about money and generous about writers. Little marketing gloss; facts, titles and prize amounts carry the copy.",
+      "samples": [
+        "Epigram is a Singaporean independent publisher offering a full suite of publishing solutions.",
+        "We Design / We Publish / We Distribute",
+        "In 2021, we made the difficult decision to close our UK operations to focus our energies on our home base in Singapore."
+      ]
+    }
+  },
+  "content": {
+    "calendar": [
+      {
+        "idea": "Study the winning cover as design, not as endorsement.",
+        "moment": "Epigram Books Fiction Prize announcement (January)"
+      },
+      {
+        "idea": "Carousel of the house cover style across 10 titles.",
+        "moment": "Singapore Writers Festival (November)"
+      },
+      {
+        "idea": "'A country needs to have its own stories' over a wall of Singapore covers.",
+        "moment": "National Day (9 August)"
+      },
+      {
+        "idea": "Anniversary post on Best Publication Design, 2017.",
+        "moment": "Eisner Awards (July)"
+      }
+    ],
+    "care": [
+      "The Charlie Chan grant withdrawal is political; state the facts on record and take no side.",
+      "Book covers belong to their designers and authors; show them as reference, credit them, and never imply endorsement.",
+      "Money talk: use only figures Wee gave on record; don't speculate about solvency.",
+      "Prize winners and authors are private people outside their books; keep to their published work."
+    ],
+    "formats": [
+      "Overhead flat-lay grid of 12 spines, same red, one title per year since 2011",
+      "Setup-and-flip Reel: one small stack of books, then six stacks for six markets",
+      "Five-card carousel: one sentence per pivot, 1991, 2011, 2015, 2021, 2025",
+      "Type-only poster: '69 manuscripts, 7 published', the prize's first year"
+    ],
+    "hooks": [
+      {
+        "angle": "A clean reversal, every number on record: S$8,000 withdrawn, 15,000 copies sold.",
+        "hook": "The book that lost its grant and won three Eisners."
+      },
+      {
+        "angle": "A design-studio origin is rare in publishing and close to Folklore's own world.",
+        "hook": "A designer of the year who started publishing."
+      },
+      {
+        "angle": "Singapore print runs versus the 2025 regional pact, where one partner pledged 1,500 per title.",
+        "hook": "A few hundred copies. Then six countries."
+      },
+      {
+        "angle": "The founder's own admission reframes what independent publishing costs.",
+        "hook": "No dividend in 14 years."
+      },
+      {
+        "angle": "The prize was built to push writers to the long form; a story about a market, not a company.",
+        "hook": "Why Singapore had poems but few novels."
+      }
+    ],
+    "pillars": [
+      "Covers as a system: the design studio inside the publisher",
+      "The prize and the people it published",
+      "The economics of a small-market publisher"
+    ]
+  },
+  "evidence": {
+    "confidence": "high",
+    "lastChecked": "2026-12-26",
+    "openQuestions": [
+      "Exact registered name and UEN of the Epigram Literary Foundation, and whether the design firm is still a separate company.",
+      "When the Huggs-Epigram and Balestier bookshops each closed (a 2024 Time Out headline reports the closure of its only physical store; not read in full).",
+      "Who designs the covers in-house today, and is there a written cover system?",
+      "How has the company logo changed since 1991?",
+      "How many titles were released in 2026 under the regional pact, and with what print runs?"
+    ],
+    "sources": [
+      {
+        "label": "Epigram: Our Story",
+        "type": "primary",
+        "url": "https://www.epigram.sg/about-us"
+      },
+      {
+        "label": "Epigram: Design Awards",
+        "type": "primary",
+        "url": "https://www.epigram.sg/design-awards"
+      },
+      {
+        "label": "Publishing Perspectives: The Art of Edmund Wee (2017)",
+        "type": "primary",
+        "url": "https://publishingperspectives.com/2017/04/edmund-wee-juergen-boos-interview-singapore/"
+      },
+      {
+        "label": "Tatler Asia: Edmund Wee has no ambitions of becoming the world's biggest publisher (2021)",
+        "type": "primary",
+        "url": "https://www.tatlerasia.com/culture/arts/entrepreneur-edmund-wee-epigram-books-singapore-literature"
+      },
+      {
+        "label": "Stomp / The Straits Times: Epigram Books becomes non-profit Epigram Literary Foundation (21 May 2025)",
+        "type": "secondary",
+        "url": "https://www.stomp.sg/lifestyle/epigram-books-becomes-non-profit-epigram-literary-foundation"
+      },
+      {
+        "label": "Malay Mail: Singapore novels to hit bookshelves across South-east Asia (21 Oct 2025)",
+        "type": "secondary",
+        "url": "https://www.malaymail.com/news/singapore/2025/10/21/singapore-novels-to-hit-bookshelves-across-south-east-asia-under-landmark-s3b-publishing-pact/195411"
+      },
+      {
+        "label": "ASEF culture360: Singaporean graphic novelist wins three Eisner Awards (2017)",
+        "type": "secondary",
+        "url": "https://culture360.org/news-events/singaporean-graphic-novelist-wins-three-eisner-awards"
+      },
+      {
+        "label": "Little Day Out: Huggs-Epigram Coffee Bookshop (2019)",
+        "type": "secondary",
+        "url": "https://www.littledayout.com/huggs-epigram-coffee-bookshop-hold-singapore-in-your-hands/"
+      },
+      {
+        "label": "Bakchormeeboy: 2026 Epigram Books Fiction Prize (22 Jan 2026)",
+        "type": "secondary",
+        "url": "https://bakchormeeboy.com/2026/01/22/books-ratna-damayanti-tahas-debut-novel-mind-the-gap-awarded-2026-epigram-books-fiction-prize/"
+      }
+    ]
+  },
+  "future": {
+    "ourRead": "Opinion. Epigram is a design studio that kept its eye when it became a publisher, and the covers prove it. The weak spot is the story around the books: the brand still reads as one man's mission, which is exactly what the foundation is meant to move past. The opportunity is to make the list itself the hero. A clear system for the foundation, the prize and the next shop, built from the cover colours, would show that Epigram is an institution, not a favour.",
+    "stated": [
+      {
+        "plan": "Release Epigram Books Fiction Prize winners at the same time in Singapore, Malaysia, Indonesia, Thailand, the Philippines and Myanmar from 2026, for three years (five in the Philippines).",
+        "source": "https://www.malaymail.com/news/singapore/2025/10/21/singapore-novels-to-hit-bookshelves-across-south-east-asia-under-landmark-s3b-publishing-pact/195411",
+        "year": "2025"
+      },
+      {
+        "plan": "Start a regional ASEAN book prize with partners, probably in 2027 or later.",
+        "source": "https://www.stomp.sg/lifestyle/epigram-books-becomes-non-profit-epigram-literary-foundation",
+        "year": "2025"
+      },
+      {
+        "plan": "Build an endowment from corporate and private donors, with a nine-member advisory council to lend standing.",
+        "source": "https://www.stomp.sg/lifestyle/epigram-books-becomes-non-profit-epigram-literary-foundation",
+        "year": "2025"
+      },
+      {
+        "plan": "Find a new partner to reopen a coffee bookshop.",
+        "source": "https://www.epigram.sg/about-us",
+        "year": "2026"
+      }
+    ],
+    "tensions": [
+      "Founder dependence: Wee, 72 in 2025, raises the prize money himself each year.",
+      "Small, price-sensitive market; Singapore literary runs are a few hundred to 1,000 copies.",
+      "No physical shop since the Balestier store closed.",
+      "Donor funding is not yet secured; staff pay depends on what is raised."
+    ]
+  },
+  "history": {
+    "origin": "Edmund Wee, a former journalist and psychologist, started Epigram in 1991 as a communications design firm. It designed corporate literature, annual reports and books for clients such as JTC, the Lien Foundation and the Civil Aviation Authority of Singapore. After more than 150 commissioned projects, and after Wee was named Designer of the Year at the 2008 President's Design Award, the firm started its own trade imprint, Epigram Books, in 2011. The aim was to give local writers a platform. It began by reissuing out-of-print classics and plays and translating titles from Chinese, Malay and Tamil, then moved to new manuscripts.",
+    "pivots": "Design firm to publisher in 2011. Online shop LocalBooks.sg in 2016, later folded into Epigrambookshop.sg. A London company in 2016, closed in January 2021. Two coffee bookshops, Maxwell Road (2019) and Balestier (2022), both closed. In 2025 the business became a non-profit so it could raise donations and keep publishing at scale.",
+    "recognition": [
+      {
+        "source": "https://www.epigram.sg/design-awards",
+        "what": "Red Dot Grand Prix (Epigram design work)",
+        "year": "2006 and 2007"
+      },
+      {
+        "source": "https://www.epigram.sg/design-awards",
+        "what": "President's Design Award: Designer of the Year (Edmund Wee)",
+        "year": "2008"
+      },
+      {
+        "source": "https://culture360.org/news-events/singaporean-graphic-novelist-wins-three-eisner-awards",
+        "what": "Three Eisner Awards for The Art of Charlie Chan Hock Chye, including Best Publication Design",
+        "year": "2017"
+      },
+      {
+        "source": "https://www.epigram.sg/about-us",
+        "what": "Singapore Book Awards, Best Literary Work: The Formidable Miss Cassidy by Meihan Boey",
+        "year": "2022"
+      }
+    ],
+    "timeline": [
+      {
+        "event": "Edmund Wee founds Epigram as a communications design firm.",
+        "source": "https://www.epigram.sg/about-us",
+        "year": "1991"
+      },
+      {
+        "event": "Wee is named Designer of the Year at the President's Design Award, after Epigram won the Red Dot Grand Prix in 2006 and 2007.",
+        "source": "https://www.epigram.sg/design-awards",
+        "year": "2008"
+      },
+      {
+        "event": "Epigram starts its trade imprint, Epigram Books, to publish Singapore fiction.",
+        "source": "https://www.epigram.sg/about-us",
+        "year": "2011"
+      },
+      {
+        "event": "Epigram publishes Sonny Liew's graphic novel The Art of Charlie Chan Hock Chye; the National Arts Council withdraws its S$8,000 grant and Epigram returns the money.",
+        "source": "https://publishingperspectives.com/2017/04/edmund-wee-juergen-boos-interview-singapore/",
+        "year": "2015"
+      },
+      {
+        "event": "Epigram launches the Epigram Books Fiction Prize for unpublished English-language novels; the first year draws 69 manuscripts.",
+        "source": "https://publishingperspectives.com/2017/04/edmund-wee-juergen-boos-interview-singapore/",
+        "year": "2015"
+      },
+      {
+        "event": "The Art of Charlie Chan Hock Chye wins three Eisner Awards in San Diego, including Best Publication Design.",
+        "source": "https://culture360.org/news-events/singaporean-graphic-novelist-wins-three-eisner-awards",
+        "year": "2017"
+      },
+      {
+        "event": "The Huggs-Epigram Coffee Bookshop opens at the URA Centre, 45 Maxwell Road, selling only Singapore books, with an 11-metre bookshelf.",
+        "source": "https://www.littledayout.com/huggs-epigram-coffee-bookshop-hold-singapore-in-your-hands/",
+        "year": "2019"
+      },
+      {
+        "event": "Epigram closes its UK operations, opened in London in 2016, to focus on Singapore.",
+        "source": "https://www.tatlerasia.com/culture/arts/entrepreneur-edmund-wee-epigram-books-singapore-literature",
+        "year": "2021"
+      },
+      {
+        "event": "Epigram Books restructures into the Epigram Literary Foundation, a non-profit company limited by guarantee, incorporated on 1 May.",
+        "source": "https://www.stomp.sg/lifestyle/epigram-books-becomes-non-profit-epigram-literary-foundation",
+        "year": "2025"
+      },
+      {
+        "event": "At the Frankfurt Book Fair on 17 October, Epigram signs a pact with publishers in Malaysia, Indonesia, Thailand, the Philippines and Myanmar to release prize winners in six markets from 2026.",
+        "source": "https://www.malaymail.com/news/singapore/2025/10/21/singapore-novels-to-hit-bookshelves-across-south-east-asia-under-landmark-s3b-publishing-pact/195411",
+        "year": "2025"
+      }
+    ]
+  },
+  "images": [
+    {
+      "asset": "",
+      "date": "2024",
+      "file": "",
+      "holder": "Epigram website",
+      "licence": "© Epigram",
+      "look": "Dozens of covers, one family: flat colour, big type, red doing most of the work.",
+      "maker": "Epigram",
+      "rights": "reference",
+      "source": "https://www.epigram.sg/",
+      "title": "A wall of Epigram Books fiction covers, tiled edge to edge"
+    },
+    {
+      "asset": "",
+      "date": "2022",
+      "file": "",
+      "holder": "Epigram website",
+      "licence": "© Epigram",
+      "look": "Pale timber tables under a wall of covers: the shop as a shelf you can sit in.",
+      "maker": "Epigram",
+      "rights": "reference",
+      "source": "https://www.epigram.sg/",
+      "title": "Interior of the Epigram Coffee Bookshop at Balestier, with a full-height grid of face-out books"
+    },
+    {
+      "asset": "",
+      "date": "",
+      "file": "",
+      "holder": "Epigram website (portfolio)",
+      "licence": "© Epigram",
+      "look": "Yellow and blue, type stacked to fill the box: the studio's commissioned side.",
+      "maker": "Epigram (design studio)",
+      "rights": "reference",
+      "source": "https://www.epigram.sg/portfolio",
+      "title": "Those Who Dared box set, designed by Epigram for Ngee Ann Polytechnic"
+    },
+    {
+      "asset": "",
+      "date": "2018",
+      "file": "",
+      "holder": "Epigram website",
+      "licence": "© Epigram",
+      "look": "The design-firm work that came before the imprint: cloth, photography and restrained type.",
+      "maker": "Epigram (design studio)",
+      "rights": "reference",
+      "source": "https://www.epigram.sg/",
+      "title": "A spread of books designed by Epigram for clients, including Momentum and Our Istana"
+    },
+    {
+      "asset": "",
+      "date": "",
+      "file": "",
+      "holder": "Epigram website (EBFP page)",
+      "licence": "© Epigram",
+      "look": "Black and white, founder at the lectern: the prize is still one man's voice.",
+      "maker": "Epigram",
+      "rights": "reference",
+      "source": "https://www.epigram.sg/ebfp",
+      "title": "Edmund Wee speaking at the Epigram Books Fiction Prize, with the prize mark behind him"
+    }
+  ],
+  "name": "Epigram Books",
+  "oneLine": "A 1991 design firm that became Singapore's largest independent fiction publisher, now a non-profit.",
+  "slug": "epigram-books",
+  "story": {
+    "asTold": "Epigram calls itself a Singaporean independent publisher. Its own account starts with design: founded in 1991 as a communications design firm, it found its place in publication design when Edmund Wee won Designer of the Year in 2008. After more than 150 commissioned projects it started Epigram Books in 2011 to champion homegrown literary talent. The site is open about setbacks: the UK arm closed in 2021, both coffee bookshops closed, and it says it is looking for its next partner. Wee's one-word reason for publishing: pleasure.",
+    "gap": "The brand tells it as pleasure and championing. The record shows the cost: a publisher kept alive by one founder raising S$50,000 to S$60,000 a year for its prize. The 2025 non-profit move is the honest end of that story, and Wee frames it as making Epigram outlast him.",
+    "language": [
+      {
+        "meaning": "Singapore literature; Wee says the term didn't exist when he started the imprint in 2011.",
+        "term": "SingLit"
+      },
+      {
+        "meaning": "Epigram Books Fiction Prize, Singapore's largest prize for unpublished manuscripts.",
+        "term": "EBFP"
+      },
+      {
+        "meaning": "Company limited by guarantee: the non-profit structure Epigram adopted in 2025, where surplus goes back into the mission.",
+        "term": "CLG"
+      },
+      {
+        "meaning": "A publisher's line of books sold to the public in shops, as opposed to commissioned or corporate books.",
+        "term": "Trade imprint"
+      }
+    ],
+    "onRecord": "Press records a business that publishes well but rarely breaks even. In 2017 Wee told Publishing Perspectives the next challenge was to sell enough copies to be financially stable. In 2021 he told Tatler that as a literary publisher 'we struggle to break even'. In 2025 he told The Straits Times he had not paid himself a dividend in 14 years and could no longer borrow from the bank past 70. The same reports list the wins: 300+ titles, nearly 100 first-time authors by 2017, and Charlie Chan selling nearly 15,000 copies against a norm of 1,000.",
+    "place": "Epigram began as a design studio and still lists design as one of its three services. Its public face was two coffee bookshops: the Huggs-Epigram Coffee Bookshop in the URA Centre at 45 Maxwell Road, opposite Maxwell food centre, with floor-to-ceiling glass and an 11-metre shelf, and the Epigram Coffee Bookshop with Balestier Market Collective from 2022. Both have closed. The office is in Toa Payoh North.",
+    "quotes": [
+      {
+        "quote": "If I had to give a one-word answer to why I publish, it would be ‘pleasure’.",
+        "source": "https://www.epigram.sg/about-us",
+        "who": "Edmund Wee, publisher"
+      },
+      {
+        "quote": "A country needs to have its own stories,",
+        "source": "https://www.tatlerasia.com/culture/arts/entrepreneur-edmund-wee-epigram-books-singapore-literature",
+        "who": "Edmund Wee, founder (Tatler Asia, 2021)"
+      },
+      {
+        "quote": "There’s nobody in the ecosystem now publishing Singapore fiction like us. I find that terrible.",
+        "source": "https://www.stomp.sg/lifestyle/epigram-books-becomes-non-profit-epigram-literary-foundation",
+        "who": "Edmund Wee, founder (The Straits Times via Stomp, 2025)"
+      }
+    ],
+    "signatures": [
+      {
+        "name": "The Art of Charlie Chan Hock Chye (2015)",
+        "why": "Lost its government grant, then won three Eisners and sold nearly 15,000 copies where 1,000 is the norm."
+      },
+      {
+        "name": "Epigram Books Fiction Prize",
+        "why": "Started in 2015 to push Singapore writers toward the novel; the winner gets S$25,000 and three finalists S$5,000 each, against future royalties."
+      },
+      {
+        "name": "Illustrated covers in one house style",
+        "why": "Bold flat colour and hand-drawn type across the list; Wee says readers call the books 'How international'."
+      },
+      {
+        "name": "Singapore-only shelves",
+        "why": "Both coffee bookshops sold only books by Singaporeans, about Singapore or published in Singapore."
+      }
+    ]
+  },
+  "updated": "2026-12-26"
+}
