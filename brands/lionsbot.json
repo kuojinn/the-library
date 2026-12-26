@@ -1,0 +1,486 @@
+{
+  "slug": "lionsbot",
+  "name": "LionsBot",
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "oneLine": "Singapore maker of autonomous cleaning robots, designed and engineered in Singapore, with 8,000+ robots working in 40+ countries.",
+  "basics": {
+    "legalName": "LionsBot International Pte. Ltd.",
+    "uen": "",
+    "founded": "2018",
+    "founders": [
+      {
+        "name": "Dylan Ng Terntzer",
+        "role": "co-founder, chief executive officer"
+      },
+      {
+        "name": "Michelle Seow",
+        "role": "co-founder, director"
+      },
+      {
+        "name": "Rajesh Elara Mohan",
+        "role": "co-founder, scientific advisor (professor, Singapore University of Technology and Design)"
+      }
+    ],
+    "ledBy": "Dylan Ng Terntzer, co-founder and CEO (LionsBot website, 2026)",
+    "sector": "Design and retail: consumer tech (autonomous commercial cleaning robots)",
+    "neighbourhood": "Kranji, Singapore (factory at JTC's Kranji Green, per Lianhe Zaobao, 2023)",
+    "outlets": "8,000+ robots in 40+ countries, sold through dealers; R&D in Singapore, Seoul and Suzhou; office in Chennai, India (TNW and brand site, December 2026)",
+    "ownership": "venture-backed",
+    "website": "https://www.lionsbot.com/",
+    "socials": []
+  },
+  "history": {
+    "origin": "Dylan Ng and Michelle Seow ran SuperSteam Asia Pacific, a Singapore distributor of cleaning machines and chemicals, for about 16 years. Customers began asking for cleaning robots. The ones on the market were, in Ng's words to NTU, too big, too expensive or too difficult to use. Meanwhile a lab at the Singapore University of Technology and Design, led by Mohan Rajesh Elara, had bought a SuperSteam machine and retrofitted it to drive itself. The professor called. The three founded LionsBot in 2018 and built their first robot together, using research from the National Robotics Programme.",
+    "timeline": [
+      {
+        "year": "2001",
+        "event": "Dylan Ng and Michelle Seow start Modern Health, selling steam cleaners door to door; it later becomes SuperSteam.",
+        "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/cleaners-of-the-future"
+      },
+      {
+        "year": "2018",
+        "event": "Ng, Seow and SUTD professor Mohan Rajesh Elara found LionsBot and build their first cleaning robot.",
+        "source": "https://www.lionsbot.com/about"
+      },
+      {
+        "year": "2019",
+        "event": "In April the first two robots start work: one scrubbing floors at the National Gallery Singapore, one pulling a 1,000-litre bin at Jewel Changi Airport.",
+        "source": "https://www.sutd.edu.sg/news-listing/first-pair-of-robot-cleaners-report-for-work-at-national-gallery-jewel-changi-airport/"
+      },
+      {
+        "year": "2019",
+        "event": "At its July 'Going Live' event LionsBot unveils a larger Vehicle series of indoor and outdoor cleaning robots.",
+        "source": "https://www.meti.gov.sg/newsroom/speech-by-sms-koh-poh-koon-at-going-live-event-of-lionsbot-international/"
+      },
+      {
+        "year": "2020",
+        "event": "Wins the Innovation Award at Interclean Amsterdam, the first Asian company to do so, by its own account.",
+        "source": "https://www.lionsbot.com/about"
+      },
+      {
+        "year": "2022",
+        "event": "Completes a deployment of 200 cleaning robots across Singapore schools in June.",
+        "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/cleaners-of-the-future"
+      },
+      {
+        "year": "2023",
+        "event": "Raises a US$17M Series A led by TransLink Capital in January.",
+        "source": "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots"
+      },
+      {
+        "year": "2024",
+        "event": "Opens a 4,908-square-metre factory in April, with capacity for up to 4,000 robots a year on one shift.",
+        "source": "https://www.prnewswire.com/news-releases/lionsbot-announces-grand-opening-of-southeast-asias-largest-cleaning-robots-factory-302120943.html"
+      },
+      {
+        "year": "2026",
+        "event": "Shows the R5 scrubber, shaped with German facility firm WISAG, ahead of Interclean Amsterdam.",
+        "source": "https://www.prnewswire.co.uk/news-releases/lionsbot-and-wisag-demonstrate-practitioner-driven-robotics-innovation-with-r5-ahead-of-interclean-2026-302736952.html"
+      },
+      {
+        "year": "2026",
+        "event": "Raises US$84.4M in a Series B2 in December, with Germany's Freudenberg Group as a new investor.",
+        "source": "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots"
+      }
+    ],
+    "pivots": "The founders moved from agent to maker. Seow told Lianhe Zaobao that after 15 years of selling other brands, being the developer and manufacturer was new. Covid lockdowns and the chip shortage slowed parts and freight. Revenue grew from US$810,000 in year one to US$16.4M in 2022, but the company was not yet profitable in 2023, and losses widened in 2025 as revenue rose.",
+    "recognition": [
+      {
+        "what": "Interclean Amsterdam Innovation Award",
+        "year": "2020",
+        "source": "https://www.lionsbot.com/about"
+      },
+      {
+        "what": "European Cleaning & Hygiene Awards, Technological Innovation of the Year (joint winner)",
+        "year": "2022",
+        "source": "https://www.europeancleaningjournal.com/magazine/articles/latest-news/echa-winner-lionsbot-empowering-cleaners"
+      },
+      {
+        "what": "Red Dot Award: Design Concept, R3 Vac",
+        "year": "",
+        "source": "https://www.red-dot.org/project/r3-vac-60125"
+      },
+      {
+        "what": "iF Design Award (LionsBot International listed as an iF winner; brand site dates it 2023)",
+        "year": "2023",
+        "source": "https://ifdesign.com/en/brands-creatives/company/lionsbot-international-pte-ltd/157038"
+      },
+      {
+        "what": "Singapore Good Design (SG Mark), Nilfisk SC25, designed by LionsBot International",
+        "year": "2024",
+        "source": "https://sgmark.org/wp-content/uploads/2024/11/sg-mark-2024-winners-directory.pdf"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "LionsBot tells it as a distributor who could not find a robot good enough to sell. Selling cleaning equipment showed the founders what was missing, so they built their own with a robotics professor. The site leads with a mission: to give cleaners superpowers. It stresses that every robot is engineered in Singapore, one team, one set of standards, and counts its growth: from zero to 7,000 robots in more than 40 countries, and 13 awards since 2020.",
+    "onRecord": "The Straits Times reported the first two robots going to work in April 2019, with an order for 100 robots to be rented to two local cleaning contractors and about S$2 million spent on development. Ministers spoke at its 2019 launch and its 2024 factory opening. Robot counts rise in the record: 2,000+ (October 2023), 2,500+ (April 2024), 8,000+ (December 2026). Investors put in US$17M in 2023, US$21.4M in 2025 and US$84.4M in 2026.",
+    "gap": "The brand's story starts with a distributor's frustration. The record adds a detail it leaves out: the professor's lab built its prototype on a SuperSteam machine. The told version also skips the money side. Losses widened in 2025, per DealStreetAsia via TNW. Even factory size varies: 4,908 square metres in the press release, 'nearly 5,000 square feet' in the minister's speech.",
+    "signatures": [
+      {
+        "name": "The LED face",
+        "why": "Robots show expressions on a screen, warm or eye-rolling, so cleaners can read a low battery or a part to change at a glance."
+      },
+      {
+        "name": "R5 scrubber",
+        "why": "The 2026 flagship: turns in place and cleans up to 5,000 square metres per charge, by the brand's spec."
+      },
+      {
+        "name": "Blue-sticker parts",
+        "why": "Colour labels mark which parts can be removed and washed, designed for older cleaners who should not bend or lift."
+      },
+      {
+        "name": "LionsClean app and fleet dashboard",
+        "why": "One operator can run several robots by phone; the ECJ cites a 76-year-old cleaner running four at once."
+      },
+      {
+        "name": "Made in Singapore",
+        "why": "Robots are assembled locally in Kranji even though it costs more than building in China."
+      }
+    ],
+    "place": "The story runs from SuperSteam's showroom to a lab at SUTD in Changi, where the first prototype was a retrofitted SuperSteam machine. The first robots went to work at the National Gallery Singapore, on conserved tiles, and at Jewel Changi Airport. Production sits at Kranji Green, a JTC industrial building, where the 2024 factory added sub-assembly, calibration and a robot testing zone.",
+    "language": [
+      {
+        "term": "Superpowers",
+        "meaning": "The brand's word for what robots give cleaners: more floor covered, less strain."
+      },
+      {
+        "term": "Scrub, Vac, Mop, Pull",
+        "meaning": "The product suffixes (LeoScrub, R3 Vac, LeoPull): each name says the one job the robot does."
+      },
+      {
+        "term": "Facility professional",
+        "meaning": "Ng's term for the cleaner of the future, who manages a fleet of robots."
+      },
+      {
+        "term": "Physical AI",
+        "meaning": "The 2026 pitch: robots that see and act in real buildings, run through its Griffin Labs subsidiary."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "Cleaning robots serve to empower the cleaners and not replace them.",
+        "who": "Dylan Ng, co-founder and CEO",
+        "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/cleaners-of-the-future"
+      },
+      {
+        "quote": "We build our robots with cleaners in mind,",
+        "who": "Dylan Ng, co-founder and CEO",
+        "source": "https://www.europeancleaningjournal.com/magazine/articles/latest-news/echa-winner-lionsbot-empowering-cleaners"
+      },
+      {
+        "quote": "Typically, cleaners elsewhere push a 660-litre bin as they go around collecting trash. It’s very tedious, laborious and may be slightly unsightly,",
+        "who": "Dylan Ng, co-founder, to The Straits Times (2019)",
+        "source": "https://www.sutd.edu.sg/news-listing/first-pair-of-robot-cleaners-report-for-work-at-national-gallery-jewel-changi-airport/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To give cleaners superpowers with easy-to-use, powerful and reliable robots, and make the world a better, cleaner place.",
+      "source": "https://www.lionsbot.com/about",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Keep improving",
+        "inTheirWords": "Never stop creating. Never stop improving.",
+        "source": "https://www.lionsbot.com/about",
+        "evidence": "From four LeoBots in 2022 to the R3 range and the 2026 R5 and S3; R&D in three cities.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Design for the user who is a cleaner",
+        "inTheirWords": "We build our robots with cleaners in mind",
+        "source": "https://www.europeancleaningjournal.com/magazine/articles/latest-news/echa-winner-lionsbot-empowering-cleaners",
+        "evidence": "LED faces, colour-coded removable parts, 10 minutes of training by the brand's claim; design awards from Red Dot, iF and SG Mark.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Care over every part",
+        "inTheirWords": "We think carefully about every bolt, nut and wire, on the parts you see and the parts you never see.",
+        "source": "https://www.lionsbot.com/about",
+        "evidence": "Calibration and testing zone in the 2024 factory; no independent quality data seen.",
+        "status": "claimed"
+      },
+      {
+        "value": "Build in Singapore",
+        "inTheirWords": "Every robot is engineered in Singapore.",
+        "source": "https://www.lionsbot.com/about",
+        "evidence": "Local assembly at Kranji, confirmed by Lianhe Zaobao and the 2024 factory opening.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Use less water",
+        "inTheirWords": "Every robot is designed to use less water and fewer chemicals.",
+        "source": "https://www.lionsbot.com/about",
+        "evidence": "Ng told ECJ the R3 Scrub uses 6 litres an hour against 40 for a traditional scrubber; a company figure.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Robots that clean without an operator, easy enough to learn in minutes, so cleaners do the work that needs a person.",
+      "source": "https://www.lionsbot.com/about",
+      "proof": "Deployed at Changi, the National Gallery, NHS hospitals and Frankfurt Airport; 8,000+ units sold. Labour-saving figures on the site are the company's own.",
+      "status": "evidenced"
+    },
+    "audience": "Cleaning contractors, facility managers and dealers. Sites are airports, hospitals, malls, schools, warehouses and offices. Named customers include IKEA, Carrefour, the UK's NHS and Frankfurt Airport. About half of customers were in Europe in 2023.",
+    "positioning": "Against cheaper Chinese-made robots and walk-behind machines, on usability and local engineering. It sells a robot an older cleaner can run, assembled in Singapore, with a log of every run for audits.",
+    "voice": {
+      "description": "Plain, numerate B2B copy. Short sentences, real floor areas and shift counts, and reassurance that cleaners keep their jobs. Warmer in the founding story and the mission.",
+      "samples": [
+        "We build robots that give cleaners superpowers.",
+        "Your cleaners keep their jobs and do the work that needs a person, and every run leaves a report you can check.",
+        "It started with a distributor who could not find a robot good enough to sell."
+      ]
+    },
+    "visual": {
+      "description": "Graphite robot bodies with a thin cyan light line along the base and blue LED panels that turn into eyes. The LIONSBOT wordmark sits in spaced capitals on the body, with a faceted hexagon mark. Photography is clean and bright: airport terminals, cafes, a pale factory floor with orange racking and timber crates stencilled with the logo. The look borrows from consumer electronics more than cleaning equipment.",
+      "colours": [
+        {
+          "hex": "#272326",
+          "name": "Graphite body"
+        },
+        {
+          "hex": "#72a2d1",
+          "name": "LED eye blue"
+        },
+        {
+          "hex": "#028cc3",
+          "name": "Bumper cyan"
+        },
+        {
+          "hex": "#b9b8b8",
+          "name": "Factory floor grey"
+        },
+        {
+          "hex": "#a77152",
+          "name": "Crate timber"
+        }
+      ],
+      "type": "Wide-spaced geometric capitals for the wordmark; a clean sans for the site.",
+      "logo": "A faceted hexagon mark beside the LIONSBOT wordmark. Earlier models carried the LeoBot family name (LeoScrub, LeoMop, LeoVac, LeoPull)."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Spend the US$84.4M on new products, research and engineering, and industries beyond floor cleaning.",
+        "year": "2026",
+        "source": "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots"
+      },
+      {
+        "plan": "Build robots beyond the floor through Griffin Labs, including a toilet-cleaning robot and humanoids on its own Griffin Alpha AI model.",
+        "year": "2026",
+        "source": "https://www.unite.ai/lionsbot-raises-us-84-4m-series-b2-to-broaden-cleaning-robot-range/"
+      },
+      {
+        "plan": "Grow local R&D and manufacturing, add supplier sub-assembly and automate more of the factory.",
+        "year": "2024",
+        "source": "https://www.prnewswire.com/news-releases/lionsbot-announces-grand-opening-of-southeast-asias-largest-cleaning-robots-factory-302120943.html"
+      }
+    ],
+    "tensions": [
+      "Losses widened in 2025 while revenue grew.",
+      "Competition from Chinese robot makers at lower prices.",
+      "The jobs question: the brand must keep proving robots help cleaners rather than replace them.",
+      "The move into humanoids and 'physical AI' could blur a clear, useful brand."
+    ],
+    "ourRead": "LionsBot is a rare Singapore hardware brand whose design decisions are visible: a face on a floor scrubber, blue stickers on washable parts. Opinion: its best story is not AI but the 76-year-old cleaner running four robots. As it moves into humanoids, the risk is sounding like every robot startup. The strongest content keeps the camera on cleaners and the small design choices made for them."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "A floor scrubber with a face.",
+        "angle": "The LED eyes are the design decision people remember, and they have a job."
+      },
+      {
+        "hook": "The prototype was a machine they sold.",
+        "angle": "SUTD's lab retrofitted a SuperSteam scrubber; the distributor became the maker."
+      },
+      {
+        "hook": "One cleaner, 76, runs four robots.",
+        "angle": "A human number that carries the whole 'superpowers' idea."
+      },
+      {
+        "hook": "2,000 robots in 2023. 8,000 in 2026.",
+        "angle": "Dated counts from independent press show scale without adjectives."
+      },
+      {
+        "hook": "Why the washable parts are blue.",
+        "angle": "A small colour-code decision that explains design for older users."
+      }
+    ],
+    "pillars": [
+      "Design for the user",
+      "Made in Singapore",
+      "The numbers"
+    ],
+    "formats": [
+      "Spec-sheet carousel: anatomy of the R3 Vac, numbered callouts on the face, sticker parts and sensors",
+      "10s Reel: a cleaner's broom, then the robot's LED eyes blink on",
+      "Timeline carousel: 2001 steam cleaners to 2026 Series B2, one dated slide each",
+      "Desk opinion: why a cleaning robot needed a face"
+    ],
+    "calendar": [
+      {
+        "moment": "April 2027: eight years since the first robots went to work",
+        "idea": "National Gallery and Jewel, April 2019: then and now in two frames."
+      },
+      {
+        "moment": "Red Dot and SG Mark results season",
+        "idea": "A design-awards study of the R3 Vac and the Nilfisk SC25."
+      },
+      {
+        "moment": "Labour Day (1 May)",
+        "idea": "The cleaner as facility professional, using Ng's own words."
+      }
+    ],
+    "care": [
+      "Robot photos are © LionsBot; no open-licence images were found, so the public site shows none.",
+      "Never imply LionsBot is a client or endorses Folklore; label it self-initiated.",
+      "Do not film or name real cleaners without consent; the ECJ's 'Lily' stays as a quoted figure only.",
+      "Label water, labour and capacity figures as the company's own."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "LionsBot, About page",
+        "url": "https://www.lionsbot.com/about",
+        "type": "primary"
+      },
+      {
+        "label": "LionsBot, homepage and robot range",
+        "url": "https://www.lionsbot.com/",
+        "type": "primary"
+      },
+      {
+        "label": "NTU Alumni, 'Cleaners of the future' (12 Sep 2022)",
+        "url": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/cleaners-of-the-future",
+        "type": "primary"
+      },
+      {
+        "label": "The Straits Times via SUTD, 'First pair of robot cleaners report for work' (23 Apr 2019)",
+        "url": "https://www.sutd.edu.sg/news-listing/first-pair-of-robot-cleaners-report-for-work-at-national-gallery-jewel-changi-airport/",
+        "type": "secondary"
+      },
+      {
+        "label": "Lianhe Zaobao via SUTD (translation), 'Locally manufactured cleaning robots want to go global' (5 Oct 2023)",
+        "url": "https://www.sutd.edu.sg/news-listing/locally-manufactured-cleaning-robots-want-to-go-global/",
+        "type": "secondary"
+      },
+      {
+        "label": "MTI, speech by SMS Koh Poh Koon at LionsBot Going Live (17 Jul 2019)",
+        "url": "https://www.meti.gov.sg/newsroom/speech-by-sms-koh-poh-koon-at-going-live-event-of-lionsbot-international/",
+        "type": "primary"
+      },
+      {
+        "label": "MTI, speech by MOS Alvin Tan at LionsBot factory opening (18 Apr 2024)",
+        "url": "https://www.meti.gov.sg/newsroom/speech-by-mos-alvin-tan-at-lionbot-s-robotics-factory-opening/",
+        "type": "primary"
+      },
+      {
+        "label": "PR Newswire, factory opening release (18 Apr 2024)",
+        "url": "https://www.prnewswire.com/news-releases/lionsbot-announces-grand-opening-of-southeast-asias-largest-cleaning-robots-factory-302120943.html",
+        "type": "primary"
+      },
+      {
+        "label": "European Cleaning Journal, 'ECHA winner LionsBot' (17 Nov 2022)",
+        "url": "https://www.europeancleaningjournal.com/magazine/articles/latest-news/echa-winner-lionsbot-empowering-cleaners",
+        "type": "secondary"
+      },
+      {
+        "label": "PR Newswire, LionsBot and WISAG R5 release (8 Apr 2026)",
+        "url": "https://www.prnewswire.co.uk/news-releases/lionsbot-and-wisag-demonstrate-practitioner-driven-robotics-innovation-with-r5-ahead-of-interclean-2026-302736952.html",
+        "type": "primary"
+      },
+      {
+        "label": "The Next Web, Series B2 (18 Dec 2026)",
+        "url": "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots",
+        "type": "secondary"
+      },
+      {
+        "label": "Unite.AI, Series B2 and Griffin Labs (18 Dec 2026)",
+        "url": "https://www.unite.ai/lionsbot-raises-us-84-4m-series-b2-to-broaden-cleaning-robot-range/",
+        "type": "secondary"
+      },
+      {
+        "label": "Red Dot, R3 Vac",
+        "url": "https://www.red-dot.org/project/r3-vac-60125",
+        "type": "primary"
+      },
+      {
+        "label": "SG Mark 2024 winners directory (Nilfisk SC25)",
+        "url": "https://sgmark.org/wp-content/uploads/2024/11/sg-mark-2024-winners-directory.pdf",
+        "type": "primary"
+      },
+      {
+        "label": "iF Design, LionsBot International Pte Ltd",
+        "url": "https://ifdesign.com/en/brands-creatives/company/lionsbot-international-pte-ltd/157038",
+        "type": "primary"
+      }
+    ],
+    "confidence": "high",
+    "lastChecked": "2026-12-27",
+    "openQuestions": [
+      "UEN and incorporation date: not checked against ACRA.",
+      "Year of the Red Dot Design Concept for the R3 Vac (the brand lists Red Dot in 2022 and 2024).",
+      "Factory size: 4,908 square metres (press release) or 'nearly 5,000 square feet' (minister's speech)?",
+      "Start date of SuperSteam: 2001 as Modern Health (NTU) or 2002 (Lianhe Zaobao)?",
+      "How the Nilfisk SC25 design work came about, and whether LionsBot builds robots for other brands.",
+      "Did the 2019 aim to design 16 models that year happen?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "R3 Vac robot with blue LED eyes on a carpet in a cafe",
+      "maker": "LionsBot",
+      "date": "",
+      "holder": "LionsBot website",
+      "licence": "© LionsBot International Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.lionsbot.com/",
+      "look": "The face is the brand: two pixel eyes, the wordmark in a light bar, and blue brushes at the base."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Rex and R3 robots on the floor of the LionsBot factory, crates stencilled with the logo",
+      "maker": "LionsBot International",
+      "date": "2024",
+      "holder": "PR Newswire",
+      "licence": "© LionsBot International Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.prnewswire.com/news-releases/lionsbot-announces-grand-opening-of-southeast-asias-largest-cleaning-robots-factory-302120943.html",
+      "look": "Orange racking, 'Rex system QC' signage and timber crates: made in Singapore, shown not told."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Worker assembling an R3 Scrub Pro at the final assembly station",
+      "maker": "LionsBot International",
+      "date": "2024",
+      "holder": "PR Newswire",
+      "licence": "© LionsBot International Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.prnewswire.com/news-releases/lionsbot-announces-grand-opening-of-southeast-asias-largest-cleaning-robots-factory-302120943.html",
+      "look": "The LED grid before it becomes a face, and the robot drawn on the poster behind."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "R5 scrubber in an airport departure lounge",
+      "maker": "LionsBot",
+      "date": "",
+      "holder": "LionsBot website",
+      "licence": "© LionsBot International Pte. Ltd.",
+      "rights": "reference",
+      "source": "https://www.lionsbot.com/",
+      "look": "Graphite body with a cyan base line; may be a composite or render, treat as product imagery."
+    }
+  ]
+}
