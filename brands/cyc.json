@@ -1,0 +1,466 @@
+{
+  "slug": "cyc",
+  "name": "CYC",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "oneLine": "Singapore's oldest shirtmaker: a Shanghainese tailoring shop from 1935 that still makes shirts to measure in Singapore.",
+  "basics": {
+    "legalName": "CYC Company Pte Ltd",
+    "uen": "",
+    "founded": "1935 (as CYC Shanghai Shirt Company, Hill Street)",
+    "founders": [
+      {
+        "name": "Chiang Chin Fook (also known as Chiang Yick Ching, whose initials gave the name CYC)",
+        "role": "co-founder, shirtmaker"
+      },
+      {
+        "name": "Foo Ah Neok",
+        "role": "co-founder, shirtmaker; ran the business after 1949"
+      }
+    ],
+    "ledBy": "Fong Loo Fern (née Chiang), founders' granddaughter, managing director since 1992",
+    "sector": "Fashion: made-to-measure shirts and suits, ready-to-wear and corporate uniforms",
+    "neighbourhood": "Hill Street, then Selegie Road and North Bridge Road; today Capitol Singapore, Stamford Road",
+    "outlets": "1 shop listed on its store locator at 15 Stamford Road (Capitol Singapore), 2026; its Our Story page says 2 main outlets",
+    "ownership": "heritage family",
+    "website": "https://cyctailor.com/",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/cyctailor"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/CYCmadetomeasure"
+      }
+    ]
+  },
+  "history": {
+    "origin": "Chiang Chin Fook, from Ningbo, and his wife Foo Ah Neok first ran a shirt shop in Swatow, China. In 1935 they moved to Singapore and opened CYC Shanghai Shirt Company on Hill Street. The name came from Chiang's alias, Chiang Yick Ching. The trade was simple: cut and sew shirts for a hot port town where few people wore suits. The shop moved to Selegie Road and added a North Bridge Road outlet. Production grew from a small Middle Road workroom to a factory at Wilkie Road.",
+    "timeline": [
+      {
+        "year": "1935",
+        "event": "Chiang Chin Fook and Foo Ah Neok open CYC Shanghai Shirt Company on Hill Street.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "year": "1949",
+        "event": "The founder dies; Foo Ah Neok takes over the business to support her two sons.",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      },
+      {
+        "year": "1970s",
+        "event": "CYC builds a five-storey factory on MacPherson Road for S$2.2 million, able to make 20,000 shirts a month.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "year": "1992",
+        "event": "The Selegie Road and North Bridge Road shops close for redevelopment; granddaughter Fong Loo Fern takes over, sells the factory for S$7.2 million and renames the brand CYC The Custom Shop.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "year": "1994",
+        "event": "CYC opens a flagship in the Raffles Hotel shopping arcade, where it stays for 23 years.",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      },
+      {
+        "year": "2001",
+        "event": "A Business Times promotion invites customers to bring in old CYC shirts; Mrs Lee Kuan Yew brings in a polka-dot shirt Lee Kuan Yew wore at a 1965 rally.",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      },
+      {
+        "year": "2005",
+        "event": "CYC wins a Singapore Promising Brand Award for brand communication.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "year": "2017",
+        "event": "Raffles Hotel closes for restoration and CYC moves to Capitol Piazza.",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "year": "2019",
+        "event": "CYC moves to a ground-floor unit at Capitol Piazza with a touchscreen for designing a shirt; made-to-measure shirts start from S$100.",
+        "source": "https://cyctailor.com/blogs/our-blog/a-virtual-world-of-tailoring-cyc-s-new-store-features-an-interactive-screen"
+      },
+      {
+        "year": "2020",
+        "event": "Sales fall 80% in the first COVID-19 weeks; CYC launches reusable cloth masks.",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      }
+    ],
+    "pivots": "Two near-collapses. In the 1970s and 1980s the brand looked dated against cheaper imports, and warehouse sales hurt its image. In 1992 one son died and the other had a stroke within two months. Fong Loo Fern took over, sold the factory, cut ready-made lines and went back to bespoke shirts, with a uniforms arm. In 2020 sales fell 80% and masks kept the workroom busy.",
+    "recognition": [
+      {
+        "what": "Singapore Promising Brand Award (brand communication)",
+        "year": "2005",
+        "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html"
+      },
+      {
+        "what": "Listed on the National Heritage Board's SG Heritage Business Registry",
+        "year": "",
+        "source": "https://www.nhb.gov.sg/what-we-do/our-work/sector-development/heritage-businesses/sg-heritage-business-registry/city-hall/cyc-company-pte-ltd"
+      },
+      {
+        "what": "CYC shirt and carrier bag held in the National Museum of Singapore collection (accessions 2019-00632 and 2014-00731)",
+        "year": "",
+        "source": "https://www.roots.gov.sg/Collection-Landing/listing/1467631"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "CYC tells it as a craft lineage. Its site says the story began in 1935, when Shanghainese tailors Mr Chiang Yick Ching and his wife Mdm Foo Ah Neok founded CYC. It credits them with joining Western technology, Swiss fused collars, to Eastern craftsmanship, Shanghainese tailoring. The home page sums it up: shirts and suits tailored to measure in Singapore since 1935. Its blog profiles long-serving staff and the founders' granddaughter as keepers of that line.",
+    "onRecord": "NLB Infopedia gives the founder's name as Chiang Chin Fook, from Ningbo, with a first shop in Swatow before Singapore. It records a factory scale-up in the 1970s (20,000 shirts a month), early air-conditioned shops on Selegie and North Bridge roads, and a 1992 reset when both shops closed for redevelopment. Interviews add the decline before 1992, the family crisis that year, the Raffles Hotel years from 1994 and an 80% COVID-19 sales drop in 2020.",
+    "gap": "The brand's version is unbroken. The record has a factory brand making 20,000 shirts a month, a dated image by the 1980s and a near-failure in 1992. The 'Shanghainese tailor' is, on record, a Ningbo man who started in Swatow. The comeback, not the continuity, is the stronger story.",
+    "signatures": [
+      {
+        "name": "The made-to-measure shirt",
+        "why": "The product since 1935, made in-house in Singapore in three or four days."
+      },
+      {
+        "name": "The fused collar",
+        "why": "The brand names Swiss fused collars as its early mix of Western technology and Shanghai tailoring."
+      },
+      {
+        "name": "The 1965 rally shirt",
+        "why": "A polka-dot CYC shirt worn by Lee Kuan Yew, kept 36 years and shown at Raffles Hotel in 2002."
+      },
+      {
+        "name": "The 'Shirt Specialist' carrier bag",
+        "why": "A 1970s-80s plastic bag printed with Singapore landmarks, now in the National Museum collection."
+      }
+    ],
+    "place": "Hill Street, where the first shop opened in 1935. Selegie Road and North Bridge Road, the two air-conditioned shops that closed in 1992. The MacPherson Road factory, sold that year. The Raffles Hotel arcade, home from 1994 to 2017. Today a ground-floor unit at Capitol Singapore on Stamford Road, across from Parliament.",
+    "language": [
+      {
+        "term": "恤衫 (seot saam)",
+        "meaning": "Cantonese for 'shirt', borrowed from English; printed on the old shop sign and carrier bag as 上海恤衫, Shanghai Shirt."
+      },
+      {
+        "term": "Made-to-measure",
+        "meaning": "A shirt cut from a pattern adjusted to the customer's measurements, CYC's core service."
+      },
+      {
+        "term": "Fused collar",
+        "meaning": "A collar with interlining bonded by heat so it holds its shape; the brand calls it its Swiss technique."
+      },
+      {
+        "term": "Shanghainese tailoring",
+        "meaning": "The cutting tradition brought by Shanghai and Ningbo tailors who spread across Asia in the 20th century."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "Our focus has always been on shirts. My grandfather and grandmother’s skill set was cutting and sewing shirts, and I think during those early days, that’s what there was demand for in this tropical climate—not many people wore suits, mainly just the British and Europeans,",
+        "who": "Fong Loo Fern, CYC",
+        "source": "https://www.tatlerasia.com/style/fashion/tailors-in-singapore-from-past-to-present"
+      },
+      {
+        "quote": "Business was in deep trouble, like a ship with a lot of holes,",
+        "who": "Fong Loo Fern, managing director, on 1992",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      },
+      {
+        "quote": "We make our shirts in‐house, here in Singapore, but it still normally takes three or four days at least.",
+        "who": "Fong Loo Fern, CYC",
+        "source": "https://www.tatlerasia.com/style/fashion/tailors-in-singapore-from-past-to-present"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To keep a 1935 shirtmaking trade working in Singapore, made to measure and made locally.",
+      "source": "https://cyctailor.com/pages/our-story",
+      "status": "inferred"
+    },
+    "values": [
+      {
+        "value": "Make it in-house",
+        "inTheirWords": "We make our shirts in‐house, here in Singapore",
+        "source": "https://www.tatlerasia.com/style/fashion/tailors-in-singapore-from-past-to-present",
+        "evidence": "In-house workroom; the brand describes one seamstress assigned to each garment.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Quality and service",
+        "inTheirWords": "We are an award-winning tailor with a commitment to excellent quality and dedicated service.",
+        "source": "https://cyctailor.com/pages/our-story",
+        "evidence": "Customers bringing back 20- and 30-year-old shirts in 2001.",
+        "status": "claimed"
+      },
+      {
+        "value": "Keep the archive",
+        "inTheirWords": "",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/",
+        "evidence": "Collected vintage customer shirts for a 2002 exhibition at Raffles Hotel; objects now in the National Museum.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Adapt to stay open",
+        "inTheirWords": "",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/",
+        "evidence": "1992 restructure, 2019 design touchscreen, 2020 masks, 2021 ready-to-wear line.",
+        "status": "evidenced"
+      }
+    ],
+    "promise": {
+      "text": "Shirts and suits tailored to your measurements in Singapore, as since 1935.",
+      "source": "https://cyctailor.com/",
+      "proof": "In-house making confirmed in a 2023 interview; continuous trading since 1935 per NLB.",
+      "status": "evidenced"
+    },
+    "audience": "Office workers, professionals and public figures who want shirts that fit a hot climate; corporate clients for uniforms (hotels, department stores, statutory boards); gift and festive buyers for ready-to-wear.",
+    "positioning": "Against cheap fast tailors and imported ready-to-wear, CYC sells age and craft: the oldest shirtmaker in Singapore, made locally, with a price that starts around S$100 for made-to-measure.",
+    "voice": {
+      "description": "Calm, polite, a little formal. Heritage first, then service. Short headlines, practical body copy about fit and climate.",
+      "samples": [
+        "Good tailoring should feel considered, not complicated.",
+        "Tailors with a Heritage",
+        "CNY made easy"
+      ]
+    },
+    "visual": {
+      "description": "The old identity is loud: a heavy red CYC wordmark, 'Shirt Specialist since 1935', Chinese characters and a cartoon of Singapore landmarks on the 1970s-80s bag. The North Bridge Road sign stacked Chinese and English. Today the look is quiet: a white arched shopfront at Raffles Hotel lettered 'CYC, Established in 1935, The Custom Shop', teak floors, and black-and-white craft photography.",
+      "colours": [
+        {
+          "hex": "#d4001a",
+          "name": "Carrier-bag red (1970s-80s bag)"
+        },
+        {
+          "hex": "#6f413c",
+          "name": "Maroon floral shirt (1980s)"
+        },
+        {
+          "hex": "#8b644c",
+          "name": "Teak floor, Raffles Hotel shop"
+        },
+        {
+          "hex": "#e0d9e1",
+          "name": "Arcade white, Raffles Hotel shopfront"
+        },
+        {
+          "hex": "#2b2b2b",
+          "name": "Charcoal suiting (craft photo)"
+        }
+      ],
+      "type": "Old: chunky red display caps with an italic sans. Now: a plain serif on the shopfront and a clean sans online.",
+      "logo": "CYC initials, from the founder's alias. Shown in bold red on the old bag; now set small and black with 'Established in 1935'."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Grow overseas, starting with Southeast Asia, and possibly new products such as travel accessories",
+        "year": "undated blog interview (read 2026)",
+        "source": "https://cyctailor.com/blogs/our-blog/a-cut-above-chiang-loo-fern-on-keeping-the-cyc-legacy-alive"
+      },
+      {
+        "plan": "Keep '1935', the ready-to-wear line, alongside tailoring",
+        "year": "2025",
+        "source": "https://cyctailor.com/blogs/our-blog/the-quiet-revolution-bernice-and-the-evolution-of-cyc"
+      },
+      {
+        "plan": "Look at technology for customers to customise designs or take their own measurements",
+        "year": "2020",
+        "source": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/"
+      }
+    ],
+    "tensions": [
+      "Succession: the third generation has led since 1992.",
+      "Fast, cheap tailoring and the demand for one-day shirts.",
+      "Office dress codes keep getting more casual.",
+      "A single shop carries the brand."
+    ],
+    "ourRead": "CYC has the best raw material of any tailor in town: 90 years, a museum-grade carrier bag and a near-death in 1992. It tells the safe version. The opportunity is to show the comeback and the workroom, and to bring back the loud red of the 1970s bag for the 1935 line. Opinion."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The bag that mapped 1970s Singapore",
+        "angle": "A shopping bag in the National Museum is a design object people can read in five seconds."
+      },
+      {
+        "hook": "恤衫: the sign that spelled 'shirt' in Cantonese",
+        "angle": "One word explains a whole migrant trade."
+      },
+      {
+        "hook": "From 20,000 shirts a month to one seamstress per shirt",
+        "angle": "Numbers show the 1992 turn from factory to craft."
+      },
+      {
+        "hook": "The shirt kept for 36 years",
+        "angle": "The 2001 old-shirt promotion turned customers' wardrobes into an archive."
+      },
+      {
+        "hook": "Three or four days for a shirt",
+        "angle": "A plain answer to fast fashion."
+      }
+    ],
+    "pillars": [
+      "The workroom",
+      "The archive",
+      "The comeback"
+    ],
+    "formats": [
+      "Carousel: 5 details on the 1970s-80s CYC carrier bag",
+      "30s vertical film of a collar being fused and turned",
+      "Then/now pair: North Bridge Road sign vs Capitol shopfront",
+      "Numbers card: 1935, 20,000, 1992, 80%"
+    ],
+    "calendar": [
+      {
+        "moment": "Chinese New Year",
+        "idea": "Festive shirts as a family-business tradition since the 1930s."
+      },
+      {
+        "moment": "National Day",
+        "idea": "Shirts for a hot climate, from 1935 to now."
+      },
+      {
+        "moment": "CYC's 1935 founding anniversary",
+        "idea": "91 years in one numbered list."
+      }
+    ],
+    "care": [
+      "Lee Kuan Yew and other public figures: state the record only; do not use their images or imply endorsement.",
+      "Fong Loo Fern's interviews include her faith; leave it out of business content.",
+      "Staff and family photos belong to CYC: ask before reuse.",
+      "CYC wordmark is a trademark; never the main visual."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "NLB Infopedia: CYC The Custom Shop (Alvin Chua)",
+        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1669_2010-06-15.html",
+        "type": "primary"
+      },
+      {
+        "label": "CYC: Our Story",
+        "url": "https://cyctailor.com/pages/our-story",
+        "type": "primary"
+      },
+      {
+        "label": "CYC home page",
+        "url": "https://cyctailor.com/",
+        "type": "primary"
+      },
+      {
+        "label": "CYC store locator",
+        "url": "https://cyctailor.com/pages/store-locator",
+        "type": "primary"
+      },
+      {
+        "label": "Roots.sg: Carrier bag from CYC, Shirt Specialist",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1181289",
+        "type": "primary"
+      },
+      {
+        "label": "Roots.sg: Floral CYC men's shirt",
+        "url": "https://www.roots.gov.sg/Collection-Landing/listing/1467631",
+        "type": "primary"
+      },
+      {
+        "label": "NHB SG Heritage Business Registry: CYC Company Pte Ltd",
+        "url": "https://www.nhb.gov.sg/what-we-do/our-work/sector-development/heritage-businesses/sg-heritage-business-registry/city-hall/cyc-company-pte-ltd",
+        "type": "primary"
+      },
+      {
+        "label": "Salt&Light: Mr Lee Kuan Yew and his CYC shirt (7 Aug 2020)",
+        "url": "https://saltandlight.sg/faith/mr-lee-kuan-yew-and-his-cyc-shirt-god-moments-in-the-journey-of-an-iconic-singapore-brand/",
+        "type": "secondary"
+      },
+      {
+        "label": "Tatler Asia: tailors in Singapore, past to present (Oct 2023)",
+        "url": "https://www.tatlerasia.com/style/fashion/tailors-in-singapore-from-past-to-present",
+        "type": "secondary"
+      },
+      {
+        "label": "CYC blog: interactive screen at new store (Lianhe Zaobao reprint, Sep 2019)",
+        "url": "https://cyctailor.com/blogs/our-blog/a-virtual-world-of-tailoring-cyc-s-new-store-features-an-interactive-screen",
+        "type": "secondary"
+      },
+      {
+        "label": "CYC blog: A cut above, Chiang Loo Fern",
+        "url": "https://cyctailor.com/blogs/our-blog/a-cut-above-chiang-loo-fern-on-keeping-the-cyc-legacy-alive",
+        "type": "primary"
+      },
+      {
+        "label": "CYC blog: The heart of the atelier",
+        "url": "https://cyctailor.com/blogs/our-blog/the-heart-of-the-atelier-siew-jies-61-years-at-cyc",
+        "type": "primary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-28",
+    "openQuestions": [
+      "Founder's name: the brand says Chiang Yick Ching, a Shanghainese tailor; NLB says Chiang Chin Fook from Ningbo. Which does the family use?",
+      "How many shops trade today: the store locator lists one, Our Story says two.",
+      "Where are shirts made today, and how many people work in the workroom?",
+      "UEN and incorporation date of CYC Company Pte Ltd.",
+      "When was the NHB heritage registry listing made?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "CYC shopfront in the Raffles Hotel arcade, doors open, lettered 'CYC, Established in 1935, The Custom Shop'",
+      "maker": "CYC",
+      "date": "1994-2017",
+      "holder": "CYC website",
+      "licence": "© CYC Made to Measure",
+      "rights": "reference",
+      "source": "https://cyctailor.com/",
+      "look": "White arches and teak floors: the quiet heritage look CYC chose after 1992."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Plastic carrier bag, 'CYC Shirt Specialist since 1935', printed with Singapore landmarks",
+      "maker": "CYC Shanghai Shirt Co. (Pte.) Ltd.",
+      "date": "1970s-80s",
+      "holder": "National Museum of Singapore (Roots.sg), accession 2014-00731",
+      "licence": "© National Heritage Board",
+      "rights": "reference",
+      "source": "https://www.roots.gov.sg/Collection-Landing/listing/1181289",
+      "look": "Bold red caps, a tourist couple and the Merlion: the brand when it sold to visitors."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Archival photo of the CYC shop on North Bridge Road, sign reading 'CYC Shirt Specialists since 1935' under 上海恤衫",
+      "maker": "CYC (archive)",
+      "date": "before 1992",
+      "holder": "CYC website",
+      "licence": "© CYC Made to Measure",
+      "rights": "reference",
+      "source": "https://cyctailor.com/",
+      "look": "Stacked Chinese and English signage on a shophouse row, before the 1992 closure."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Floral short-sleeved men's shirt tailored by CYC",
+      "maker": "CYC",
+      "date": "1980s",
+      "holder": "National Museum of Singapore (Roots.sg), accession 2019-00632",
+      "licence": "© National Heritage Board",
+      "rights": "reference",
+      "source": "https://www.roots.gov.sg/Collection-Landing/listing/1467631",
+      "look": "Maroon hibiscus print and a neat collar: a climate shirt, not a suit."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Close-up of hands hand-stitching charcoal wool suiting",
+      "maker": "CYC",
+      "date": "",
+      "holder": "CYC website",
+      "licence": "© CYC Made to Measure",
+      "rights": "reference",
+      "source": "https://cyctailor.com/",
+      "look": "Black-and-white craft detail: how CYC shows tailoring today."
+    }
+  ]
+}
