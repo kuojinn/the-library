@@ -1,0 +1,476 @@
+{
+  "slug": "bynd-artisan",
+  "name": "Bynd Artisan",
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "oneLine": "A 2014 bookbinding and leather atelier built on a 1942 family bindery, with its old factory hands now at the counter.",
+  "basics": {
+    "legalName": "Bynd Artisan Pte Ltd",
+    "uen": "",
+    "founded": "2014 (roots in a family bindery started in 1942)",
+    "founders": [
+      {
+        "name": "Winnie Chan",
+        "role": "co-founder and CEO"
+      },
+      {
+        "name": "James Quan",
+        "role": "co-founder and chairman"
+      }
+    ],
+    "ledBy": "Winnie Chan, CEO, and James Quan, chairman (Mothership, October 2021)",
+    "sector": "Craft: bookbinding and leather personalisation atelier, gifts and workshops",
+    "neighbourhood": "First atelier at the family factory in Boon Lay (2014); Holland Village flagship from 2015",
+    "outlets": "2 ateliers in Singapore in December 2026: Raffles City Shopping Centre and the ION Orchard experience store shared with Patisserie Woo (brand store locator)",
+    "ownership": "founder-led",
+    "website": "https://www.byndartisan.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/byndartisan/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/byndartisan"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/byndartisan/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "In 1942 Chan Koon Song started a small bindery on Mohamed Sultan Road; his wife hand-sewed exercise books. The firm became Goy Liang Book-Making Company and later Grandluxe, a maker of notebooks and office paper for wholesalers. His granddaughter Winnie Chan joined in 1994. By the 2010s paper was in decline and the products looked dated. In 2012 she and her husband James Quan began planning a retail brand. When Grandluxe moved its factory to Malaysia, they retrained production workers due for retrenchment as in-store craftsmen. Bynd Artisan opened in October 2014.",
+    "timeline": [
+      {
+        "year": "1942",
+        "event": "Chan Koon Song starts a small bindery workshop.",
+        "source": "https://www.byndartisan.com/pages/our-story"
+      },
+      {
+        "year": "1945",
+        "event": "The company is registered after the Japanese occupation, according to Winnie Chan.",
+        "source": "https://bfi.smu.edu.sg/news/2016/06/16/ceos-not-standing-still-stationery"
+      },
+      {
+        "year": "1947",
+        "event": "Chan buys a shophouse at 17 Mohamed Sultan Road for the renamed Goy Liang Book-Making Company.",
+        "source": "https://www.byndartisan.com/pages/our-story"
+      },
+      {
+        "year": "1994",
+        "event": "Winnie Chan joins the family business as the third generation.",
+        "source": "https://bfi.smu.edu.sg/news/2016/06/16/ceos-not-standing-still-stationery"
+      },
+      {
+        "year": "2014",
+        "event": "The first atelier opens in October at the family factory in Boon Lay after malls decline to lease space; a Tangs counter follows in November.",
+        "source": "https://www.thepeakmagazine.com.sg/people/bynd-artisan-winnie-chan-james-quan-book-binding-atelier-singapore"
+      },
+      {
+        "year": "2015",
+        "event": "The flagship atelier opens in Holland Village on 9 August.",
+        "source": "https://d3nswtlfrb5i3e.cloudfront.net/node/146274"
+      },
+      {
+        "year": "2016",
+        "event": "Wins Design of the Year at the President's Design Award for its &Larry branding; becomes an independent company owned by the founders on 1 May.",
+        "source": "https://pda.designsingapore.org/award-recipients/2016/bynd-artisan.html"
+      },
+      {
+        "year": "2017",
+        "event": "Wins Best Shopping Experience at the Singapore Tourism Awards and opens a Raffles City atelier.",
+        "source": "https://www.byndartisan.com/pages/our-story"
+      },
+      {
+        "year": "2021",
+        "event": "Opens a shared store with dessert parlour Sunday Folks at ION Orchard.",
+        "source": "https://mothership.sg/2021/10/bynd-artisans-personalised-notebooks-interview/"
+      },
+      {
+        "year": "2024",
+        "event": "Marks 10 years by turning the Holland Village atelier into a three-month experience store with a Sam Lo mural.",
+        "source": "https://grazia.sg/culture/bynd-artisan-10-years-beyond-experience-store-crafting-community/"
+      }
+    ],
+    "pivots": "Three turns. First, a B2B notebook supplier became a retail brand when Grandluxe moved production to Malaysia and its workers were set to lose their jobs. Second, the first branding tried to look English, failed to win mall space, and was redone around Asian heritage. Third, paper gave way to leather: about 50% of sales early on, about 70% leather by 2021.",
+    "recognition": [
+      {
+        "what": "President's Design Award, Design of the Year (branding by &Larry)",
+        "year": "2016",
+        "source": "https://pda.designsingapore.org/award-recipients/2016/bynd-artisan.html"
+      },
+      {
+        "what": "Singapore Tourism Awards, Best Shopping Experience",
+        "year": "2017",
+        "source": "https://vulcanpost.com/611355/bynd-artisan-singapore-award-winning-startup/"
+      },
+      {
+        "what": "APEC BEST Awards, International Attractiveness Award",
+        "year": "2020",
+        "source": "https://www.byndartisan.com/pages/our-story"
+      },
+      {
+        "what": "Made With Passion brandmark, one of 48 brands",
+        "year": "2020",
+        "source": "https://www.byndartisan.com/pages/our-story"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "The brand presents itself as the heir to a founding company that \"spans a period of over 70 years today\". Its timeline runs from Chan Koon Song's 1942 bindery to the 2014 store, then awards and new ateliers. It calls itself \"a tribute to the enduring excellence of a small band of locally trained artisans\" schooled in bookbinding and leather working. The site leads with personalised gifts, monthly crafting workshops, collaborations with artists and corporate gifting, and lists five values: Share, Heritage, Atelier, Respect, Environment.",
+    "onRecord": "Interviews tell a harder story. Grandluxe sold mostly to wholesalers in a price-cut market; in 2016 70% of its business was still B2B. Bynd Artisan was split off as an independent company on 1 May 2016, owned by Chan and Quan. A state agency, SPRING Singapore, paid about 70% of the branding consultancy bill. Malls turned the brand away in 2014, so it opened inside the Boon Lay factory. The craftsmen were production workers who were afraid to speak to customers at first.",
+    "gap": "The told version is a smooth 80-year line. The record shows a rescue: a declining supplier, workers facing retrenchment, a first brand that failed, and a factory atelier because no mall would have them. Even the start date splits: 1942 on the brand's timeline, 1945 in the award citation.",
+    "signatures": [
+      {
+        "name": "The custom notebook",
+        "why": "Customers pick paper, cover and binding, and a craftsman assembles it at the counter in about 10 minutes."
+      },
+      {
+        "name": "Hand hot-stamped initials",
+        "why": "Personalisation is free and done by hand; the founders said in 2021 they do not use machines for engraving."
+      },
+      {
+        "name": "The Double Wine Bag",
+        "why": "A leather bottle carrier that grew from a customer's request after the single version sold well in the pandemic."
+      },
+      {
+        "name": "Artist collaboration notebooks",
+        "why": "Limited covers with Singapore creatives, such as photographer Lavender Chang's 'Whispers of Luminosity' notebook."
+      }
+    ],
+    "place": "The story starts at 17 Mohamed Sultan Road, the shophouse bought in 1947. The first Bynd Artisan atelier sat inside Grandluxe's Boon Lay factory, with its old brick walls kept. Holland Village was the flagship for about nine years from 2015 and kept part of its original masonry. Today the brand trades from Raffles City and a shared space at ION Orchard.",
+    "language": [
+      {
+        "term": "atelier",
+        "meaning": "The brand's word for each store: a workshop where items are made and personalised in front of the customer."
+      },
+      {
+        "term": "hot stamping",
+        "meaning": "Pressing letters into leather or paper with a heated die and foil."
+      },
+      {
+        "term": "twin-wire binding",
+        "meaning": "A double-loop metal binding offered as one notebook option."
+      },
+      {
+        "term": "perfect bound",
+        "meaning": "A glued spine binding, used for the artist collaboration notebooks."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "I felt the design element was missing in our business because we were making very functional products, such as boring, blue accounts books",
+        "who": "Winnie Chan, co-founder and CEO",
+        "source": "https://bfi.smu.edu.sg/news/2016/06/16/ceos-not-standing-still-stationery"
+      },
+      {
+        "quote": "We tried to be very English, in the way we named our collections. We did not want to be seen as Asian",
+        "who": "Winnie Chan, co-founder and CEO",
+        "source": "https://bfi.smu.edu.sg/news/2016/06/16/ceos-not-standing-still-stationery"
+      },
+      {
+        "quote": "Rather than to just present paper as it was, we wanted to beautify it and allow people to personalise it and customise it",
+        "who": "James Quan, co-founder and chairman",
+        "source": "https://mothership.sg/2021/10/bynd-artisans-personalised-notebooks-interview/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To celebrate the art and joy of crafting, and make gifting more meaningful through personalised leather and paper gifts.",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Share",
+        "inTheirWords": "Share",
+        "source": "https://www.byndartisan.com/pages/our-story",
+        "evidence": "The 2014 brand idea was 'Something's Worth Sharing'; staff were told to let customers photograph the craftsmen at work.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Heritage",
+        "inTheirWords": "Heritage",
+        "source": "https://www.byndartisan.com/pages/our-story",
+        "evidence": "Stores were dressed with old photographs, newspaper cuttings and pages from the grandfather's order books (CNBC via SMU, 2016).",
+        "status": "evidenced"
+      },
+      {
+        "value": "Atelier",
+        "inTheirWords": "Atelier",
+        "source": "https://www.byndartisan.com/pages/our-story",
+        "evidence": "Every store has a craftsman's counter; monthly workshops run at Raffles City.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Respect",
+        "inTheirWords": "Respect",
+        "source": "https://www.byndartisan.com/pages/our-story",
+        "evidence": "Older craftsmen were retrained rather than retrenched; the founders describe a 'no blame culture' (Mothership, 2021).",
+        "status": "evidenced"
+      },
+      {
+        "value": "Environment",
+        "inTheirWords": "Environment",
+        "source": "https://www.byndartisan.com/pages/our-story",
+        "evidence": "A reBynd eco line launched in 2022 and upcycled leather workshops run in store; no figures on materials or waste found.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Complimentary personalisation, done by hand.",
+      "source": "https://www.byndartisan.com",
+      "proof": "Free personalisation is stated across the site; in 2021 the founders said engraving is done by artisans, not machines (Mothership).",
+      "status": "evidenced"
+    },
+    "audience": "Gift buyers who want a name on it, corporate clients ordering bespoke gifts in bulk, and younger shoppers who come for workshops and photos. Corporate orders are a 'significant part' of revenue, per James Quan in The Peak.",
+    "positioning": "Against mass-made notebooks and imported luxury leather. It sells the maker at the counter: Singapore craftsmen, a family past, and a name stamped while you wait, at a price above stationery and below European labels.",
+    "voice": {
+      "description": "Warm, gift-led and gently formal. Talks about joy, meaning, memories and heritage. Uses the word atelier for every store. Credits craftsmen and collaborators by name.",
+      "samples": [
+        "Something's Worth Sharing",
+        "Creating memorable experiences through personalised gifts for every occasion.",
+        "Complimentary personalisation."
+      ]
+    },
+    "visual": {
+      "description": "&Larry's 2014 identity avoided nostalgia pastiche: a serif wordmark in capitals, letterpressed postcards spelling SHARE, and a brochure bound by the craftsmen in three thread colours. LAANK's interiors pair black-clad shells, raw concrete and old brick with copper piping and shelving. Paper and leather in muted neutrals line the walls. Product photography is clean and close, often on grey or stone.",
+      "colours": [
+        {
+          "hex": "#191b23",
+          "name": "Facade black"
+        },
+        {
+          "hex": "#373136",
+          "name": "Counter charcoal"
+        },
+        {
+          "hex": "#76685b",
+          "name": "Worn leather brown"
+        },
+        {
+          "hex": "#b7a48c",
+          "name": "Kraft tan"
+        },
+        {
+          "hex": "#ccc5b3",
+          "name": "Paper cream"
+        }
+      ],
+      "type": "A classic book serif in spaced capitals for the wordmark; letterpress and hot-foil lettering on product.",
+      "logo": "The words BYND ARTISAN in serif capitals, used in gold foil on the site and white on black signage; no change found since the 2014 identity."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Expansion to China with Lane Crawford, and possibly Dubai, plus a Raffles City atelier hosting workshops.",
+        "year": "2017",
+        "source": "https://www.thepeakmagazine.com.sg/people/bynd-artisan-winnie-chan-james-quan-book-binding-atelier-singapore"
+      },
+      {
+        "plan": "At least 10 new collaborations during the three-month 10th anniversary experience store.",
+        "year": "2024",
+        "source": "https://d3nswtlfrb5i3e.cloudfront.net/node/146274"
+      },
+      {
+        "plan": "Winnie Chan: \"Our goal is to create thoughtful, sensory experiences that bring meaning and connection to our community.\"",
+        "year": "2024",
+        "source": "https://grazia.sg/culture/bynd-artisan-10-years-beyond-experience-store-crafting-community/"
+      }
+    ],
+    "tensions": [
+      "Store count fell from at least four ateliers in 2018 to two listed in 2026.",
+      "The founding craftsmen are in their 70s; the skills must pass to new hands.",
+      "Leather now outsells paper, which strains the bookbinder story.",
+      "Mall rents for large experience stores."
+    ],
+    "ourRead": "Opinion. Bynd Artisan's best asset is not the 1942 date; it is the 2014 rescue. Factory workers who feared customers became the faces of the brand. That is a stronger story than heritage, and the current site barely tells it. The 2026 footprint is smaller, so the next chapter could be about depth: named craftsmen, apprentices, and a visible record of who stamped what."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The workers who were going to be let go became the brand.",
+        "angle": "A real turn with a human centre, told by the founders in several interviews."
+      },
+      {
+        "hook": "No mall would take them, so the factory became the shop.",
+        "angle": "A setup and flip with a date: October 2014, Boon Lay."
+      },
+      {
+        "hook": "Too English, then proudly not.",
+        "angle": "A branding lesson in one line, backed by Chan's own quote."
+      },
+      {
+        "hook": "1942 or 1945?",
+        "angle": "Two founding dates in two official texts, a gentle way into how brands tell history."
+      },
+      {
+        "hook": "Paper to leather: 50-50 to 70-30.",
+        "angle": "A number-led look at how a bookbinder's sales shifted."
+      }
+    ],
+    "pillars": [
+      "The craftsmen and the hand process",
+      "How a B2B supplier became a retail brand",
+      "Identity and space design (&Larry, LAANK)"
+    ],
+    "formats": [
+      "30s close-up of a name being hot-stamped, with the step count on screen",
+      "Carousel: 1942 to 2026 in 8 dates",
+      "Before and after: Grandluxe ledger books versus the 2014 identity",
+      "Talking-head desk opinion on why the first English branding failed"
+    ],
+    "calendar": [
+      {
+        "moment": "9 August, National Day and the Holland Village opening date",
+        "idea": "The flagship opened on National Day 2015; a post on making a Singapore brand."
+      },
+      {
+        "moment": "October, brand anniversary",
+        "idea": "The Boon Lay factory atelier story, October 2014."
+      },
+      {
+        "moment": "Christmas and year-end gifting",
+        "idea": "What personalisation costs a craftsman in minutes."
+      },
+      {
+        "moment": "President's Design Award season",
+        "idea": "Breaking down the 2016 Design of the Year identity."
+      }
+    ],
+    "care": [
+      "Do not show craftsmen's faces or names beyond what the brand already publishes.",
+      "Keep the founders' family and home life out; cover business roles only.",
+      "Do not use the wordmark as the main visual or imply any partnership.",
+      "Do not state that Holland Village closed until confirmed."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Bynd Artisan, Our Story (timeline and values)",
+        "url": "https://www.byndartisan.com/pages/our-story",
+        "type": "primary"
+      },
+      {
+        "label": "Bynd Artisan, store locator",
+        "url": "https://www.byndartisan.com/pages/store-locator",
+        "type": "primary"
+      },
+      {
+        "label": "President's Design Award 2016, Design of the Year: Bynd Artisan",
+        "url": "https://pda.designsingapore.org/award-recipients/2016/bynd-artisan.html",
+        "type": "primary"
+      },
+      {
+        "label": "SMU Business Families Institute (CNBC feature), This CEO's not standing still on stationery, 2016",
+        "url": "https://bfi.smu.edu.sg/news/2016/06/16/ceos-not-standing-still-stationery",
+        "type": "secondary"
+      },
+      {
+        "label": "The Peak, founders interview",
+        "url": "https://www.thepeakmagazine.com.sg/people/bynd-artisan-winnie-chan-james-quan-book-binding-atelier-singapore",
+        "type": "secondary"
+      },
+      {
+        "label": "Mothership, Lessons on Leadership interview, October 2021",
+        "url": "https://mothership.sg/2021/10/bynd-artisans-personalised-notebooks-interview/",
+        "type": "secondary"
+      },
+      {
+        "label": "AIGA Eye on Design, A Generations-old Bookbinder Gets a Modern Makeover",
+        "url": "https://eyeondesign.aiga.org/a-generations-old-bookbinder-gets-a-modern-makeover/",
+        "type": "secondary"
+      },
+      {
+        "label": "Grazia Singapore, 10th anniversary feature",
+        "url": "https://grazia.sg/culture/bynd-artisan-10-years-beyond-experience-store-crafting-community/",
+        "type": "secondary"
+      },
+      {
+        "label": "The New Paper, Winnie Chan profile, 2024",
+        "url": "https://d3nswtlfrb5i3e.cloudfront.net/node/146274",
+        "type": "secondary"
+      },
+      {
+        "label": "Vulcan Post, award-winning startup profile",
+        "url": "https://vulcanpost.com/611355/bynd-artisan-singapore-award-winning-startup/",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2026-12-29",
+    "openQuestions": [
+      "Founding year of the family firm: 1942 (brand timeline) or 1945 (registration, award citation)?",
+      "Did the Holland Village and Takashimaya ateliers close, and when? Neither is on the 2026 store locator.",
+      "Did the 2017 plans for China (Lane Crawford) and Dubai go ahead?",
+      "How many craftsmen work for the brand today, and is anyone training as an apprentice?",
+      "What is reBynd made from, and is there a figure for upcycled material?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "asset": "",
+      "title": "Craftsmen at the binding counter in a Bynd Artisan atelier",
+      "maker": "Bynd Artisan",
+      "date": "",
+      "holder": "Bynd Artisan website",
+      "licence": "© Bynd Artisan",
+      "rights": "reference",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "look": "Raw concrete beam and column, copper pipe shelving, and a dark stone counter where the work happens in view."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Hot-foil stamping a name onto a leather card holder",
+      "maker": "Bynd Artisan",
+      "date": "",
+      "holder": "Bynd Artisan website",
+      "licence": "© Bynd Artisan",
+      "rights": "reference",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "look": "Tweezers lift the spent foil to show ALEX pressed in white, on a gridded metal jig."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "An artisan personalising leather goods at a stamping press",
+      "maker": "Bynd Artisan",
+      "date": "",
+      "holder": "Bynd Artisan website",
+      "licence": "© Bynd Artisan",
+      "rights": "reference",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "look": "The black apron and white shirt uniform, with letter trays and the press in front of shelves of stock."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Bynd Artisan atelier exterior with black cladding and copper-framed windows",
+      "maker": "Bynd Artisan",
+      "date": "",
+      "holder": "Bynd Artisan website",
+      "licence": "© Bynd Artisan",
+      "rights": "reference",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "look": "An industrial shed painted black, with the serif wordmark small and white above the door."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Archival photograph of a shophouse row, from the brand's heritage timeline",
+      "maker": "Unknown, via Bynd Artisan",
+      "date": "",
+      "holder": "Bynd Artisan website",
+      "licence": "© Bynd Artisan",
+      "rights": "reference",
+      "source": "https://www.byndartisan.com/pages/our-story",
+      "look": "Small, low-resolution print of two-storey shophouses with shutters; shown on the heritage timeline, probably the Mohamed Sultan Road era (not confirmed)."
+    }
+  ]
+}
