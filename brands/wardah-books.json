@@ -1,0 +1,457 @@
+{
+  "slug": "wardah-books",
+  "name": "Wardah Books",
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "oneLine": "Independent bookshop for English-language Islamic books, on Bussorah Street in Kampong Gelam since about 2003.",
+  "basics": {
+    "legalName": "Wardah Books Pte Ltd",
+    "uen": "201823776N",
+    "founded": "2002 (15 February 2002 per a 2017 profile; the shop itself says its retail store opened in February 2003)",
+    "founders": [
+      {
+        "name": "Ibrahim Tahir",
+        "role": "founder"
+      }
+    ],
+    "ledBy": "Ibrahim Tahir, founder and owner",
+    "sector": "Books and media: independent bookshop (English-language Islamic books)",
+    "neighbourhood": "Kampong Gelam: 709C North Bridge Road first, then 58 Bussorah Street",
+    "outlets": "One shop at 58 Bussorah Street plus an online store with delivery in Singapore and overseas (2026)",
+    "ownership": "founder-led",
+    "website": "https://wardahbooks.com/",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/wardahbooks/"
+      }
+    ]
+  },
+  "history": {
+    "origin": "Ibrahim Tahir began Wardah Books as a small distributor of English-language Islamic books. Good titles were being published in the US and UK but were hard to find in Singapore. Kinokuniya, MPH and PageOne took them, but sales were slower than he expected, so he decided the books needed a context: a shop of their own. Established Malay booksellers warned him off a 'sunset industry'. He opened anyway, first at 709C North Bridge Road, selling his first book before the electricity was connected. About a year later the building was found unsound and the shop moved to a former carpet gallery at 58 Bussorah Street.",
+    "timeline": [
+      {
+        "year": "2002",
+        "event": "Ibrahim Tahir founds the retail bookshop on 15 February 2002 at 709C North Bridge Road, growing out of his book distribution business.",
+        "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi"
+      },
+      {
+        "year": "2003",
+        "event": "By the shop's own account, the retail store opens in February 2003, weeks before SARS reaches Singapore.",
+        "source": "https://www.kubepublishing.com/blogs/news/wardah-books-singapore"
+      },
+      {
+        "year": "c. 2003",
+        "event": "About a year after opening, the North Bridge Road building is judged structurally unsound and the shop moves to 58 Bussorah Street, a former carpet gallery.",
+        "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi"
+      },
+      {
+        "year": "2017",
+        "event": "The s/pores 'bookshops' issue publishes Faris Joraimi's interview with Ibrahim on Kampong Glam's literary legacy.",
+        "source": "https://s-pores.com/2017/01/10-years-of-spores/"
+      },
+      {
+        "year": "2018",
+        "event": "Wardah Books Pte Ltd is registered under UEN 201823776N (the UEN prefix gives the year).",
+        "source": "https://wardahbooks.com/"
+      },
+      {
+        "year": "2022",
+        "event": "A major renovation of the shophouse is completed in January; the shop now has a dedicated Children's Room.",
+        "source": "https://www.kubepublishing.com/blogs/news/wardah-books-singapore"
+      },
+      {
+        "year": "2022",
+        "event": "Nurul Anwar Bookstore, a Malay-language bookshop, opens on the second floor of No. 58 on 18 June.",
+        "source": "https://wardahbooks.com/blogs/news/a-bookstore-in-a-bookstore"
+      },
+      {
+        "year": "2024",
+        "event": "In December the shop hosts what it calls the first meeting of Singapore's independent Malay, Chinese and English booksellers.",
+        "source": "https://wardahbooks.com/blogs/news/a-new-chapter-starts-now-for-the-first-time-in-one-place"
+      },
+      {
+        "year": "2025",
+        "event": "Bookshop.sg opens for orders on 14 May: eight independent booksellers, including Wardah, pool more than 40,000 titles online.",
+        "source": "https://asianews.network/eight-singapore-indie-booksellers-launch-bookshop-sg-as-amazon-alternative/"
+      }
+    ],
+    "pivots": "The start was hard. The shop opened into SARS, then had to move within a year. In a 2022 interview Ibrahim said there was a low point when selling the business was considered; he took freelance museum work to keep it open. Since then it has added an online store, renovated in 2022, shared its building with a Malay bookseller and, in 2024 to 2025, organised other independents into Bookshop.sg.",
+    "recognition": [
+      {
+        "what": "Profiled by Roots.sg (National Heritage Board) in its Kampong Gelam citizen engagement series",
+        "year": "2022",
+        "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books"
+      },
+      {
+        "what": "Interviewed for the s/pores 'bookshops' issue",
+        "year": "2017",
+        "source": "https://s-pores.com/2017/01/10-years-of-spores/"
+      },
+      {
+        "what": "Ibrahim Tahir profiled in Mekong Review, Issue 11",
+        "year": "",
+        "source": "https://mekongreview.com/?p=48215"
+      },
+      {
+        "what": "Featured by The Straits Times on the Bookshop.sg launch",
+        "year": "2025",
+        "source": "https://asianews.network/eight-singapore-indie-booksellers-launch-bookshop-sg-as-amazon-alternative/"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "Wardah tells its story through the name. Wardah is Arabic for rose: the favourite flower of the founder's late mother, and the loved one in Sufi poetry. The shop is the rose; its readers are the nightingales. It presents itself as continuing a tradition: Bussorah Street once had several Malay bookshops and print shops, and No. 58 was the home of a colonial-era Chief Kadi who also sold books. It started slowly, it says, but had readers' support from the start.",
+    "onRecord": "Independent accounts agree on the core: a founder-run shop, opened in 2002 to 2003 on North Bridge Road, moved to No. 58 Bussorah Street. A 2017 interview records that Ibrahim chose the street without knowing its literary past. Roots.sg (2022) confirms the shophouse's link to Chief Kadi Haji Ali and names Wardah one of a few bookshops left in Kampong Gelam. The Straits Times (2025) records Ibrahim, then 51, convening the independents behind Bookshop.sg.",
+    "gap": "The 'continuing a tradition' line is true but arrived after the fact: Ibrahim told s/pores he opened on Bussorah Street without knowing its history as a Malay literary hub. The opening date also differs by a year between sources (15 February 2002 versus February 2003). Both make honest content: a shop that found its history, rather than started from it.",
+    "signatures": [
+      {
+        "name": "The rose and nightingale",
+        "why": "The name and logo carry the shop's idea: the bookshop as rose, readers as nightingales."
+      },
+      {
+        "name": "The geometric rose logo",
+        "why": "Built from circles and squares: cosmos, the human, and three squares for islam, iman and ihsan."
+      },
+      {
+        "name": "Book clubs and open mic",
+        "why": "Islamic Civilisation Book Club, Al-Fihriya (women), Pretzel (children) and Layl as-Shayr open mic turn the shop into a meeting room."
+      },
+      {
+        "name": "Bussorah Bookseller Diary",
+        "why": "Booksellers write for the site, each with a reading story on the 'booksellers' page."
+      },
+      {
+        "name": "Friday prayer pause",
+        "why": "The shop closes from 12.45pm to 2pm on Fridays and says so on every page."
+      }
+    ],
+    "place": "58 Bussorah Street: a white conservation shophouse with three arched upper windows, a short walk from the Sultan Mosque. In the colonial period it was the home and office of Chief Kadi Haji Ali, who announced the start of Ramadan and Syawal from its steps. Inside: floor-to-ceiling shelves, a Main Room, a Children's Room, and since 2022 Nurul Anwar Bookstore upstairs. The first shop, 709C North Bridge Road, no longer houses it.",
+    "language": [
+      {
+        "term": "Wardah",
+        "meaning": "Arabic for rose; also the loved one in Sufi poetry"
+      },
+      {
+        "term": "Kadi",
+        "meaning": "A Muslim judge who handled marriage and divorce under Islamic law; No. 58 was the Chief Kadi's house"
+      },
+      {
+        "term": "Esok raya!",
+        "meaning": "Malay for 'Raya's tomorrow', called out by crowds after the Kadi announced the festival from No. 58's steps"
+      },
+      {
+        "term": "Islam, iman, ihsan",
+        "meaning": "The three levels of the religion, shown as three squares in the logo"
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "Wardah Books is the rose, and the nightingales are the readers of Wardah,",
+        "who": "Ibrahim Tahir, founder",
+        "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books"
+      },
+      {
+        "quote": "The role of the bookstore is to slow you down. It forces you to go into discovery mode.",
+        "who": "Ibrahim Tahir, founder",
+        "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi"
+      },
+      {
+        "quote": "For the ecosystem to survive, it needs to recognise that the keystone is the bookshop.",
+        "who": "Ibrahim Tahir, founder",
+        "source": "https://asianews.network/eight-singapore-indie-booksellers-launch-bookshop-sg-as-amazon-alternative/"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To curate and stock good books for Muslim readers, and to get people reading physical books deeply again.",
+      "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Curation",
+        "inTheirWords": "We try to curate the type of books that people read, so we try to bring in good books. Books that matter",
+        "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books",
+        "evidence": "Booksellers steer first-time readers to suitable titles, for example an introductory work on Rumi; categories added over time include mental health and children's books.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Slow, deep reading",
+        "inTheirWords": "The role of the bookstore is to slow you down. It forces you to go into discovery mode.",
+        "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi",
+        "evidence": "Book clubs, author sessions and sofas in the shop; the 2022 Nurul Anwar announcement speaks of 'returning to the deep reading of physical books'.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Cooperation over competition",
+        "inTheirWords": "radical cooperation",
+        "source": "https://wardahbooks.com/blogs/news/a-new-chapter-starts-now-for-the-first-time-in-one-place",
+        "evidence": "Shared its building with Nurul Anwar Bookstore from 2022 and convened the booksellers behind Bookshop.sg in 2024 to 2025.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Community",
+        "inTheirWords": "",
+        "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books",
+        "evidence": "Separate clubs for women, children and an open mic; Ibrahim told Roots.sg he hopes the shop is remembered as a place that served the community.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "Booksellers, not cashiers: a person who will talk you through the shelves.",
+      "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi",
+      "proof": "A named booksellers page with each staff member's reading story, and in-store guidance described in the 2017 interview. Not independently tested.",
+      "status": "claimed"
+    },
+    "audience": "Muslim readers in Singapore who read in English, from students to parents buying for children. The shop told Kube Publishing in 2022 that about 75 per cent of its customers are women, up from roughly even at the start. Also curious non-Muslim visitors to Kampong Gelam.",
+    "positioning": "Against chain bookshops and Amazon. Its edge is a narrow, deep range of English-language Islamic titles across theology, history, philosophy and current affairs, plus booksellers who curate and a historic address that most rivals cannot claim.",
+    "voice": {
+      "description": "Calm, literate and faith-literate. Writes in the first person as booksellers, uses Arabic and Malay terms without fuss (Alhamdulillah, inshaAllah), and argues for books with conviction rather than sales language.",
+      "samples": [
+        "Where there are readers, there is hope.",
+        "We pause for Friday prayers from 1245pm – 2pm.",
+        "Read Well: Healing through Stories"
+      ]
+    },
+    "visual": {
+      "description": "A white shophouse facade with three arched upper windows and a small serif sign reading 'Wardah Books' over the door. Inside, deep charcoal walls and curved shelves in the Main Room, with italic serif room names painted on. Web banners use detailed watercolour illustrations of the interior and floral tilework in cream, ochre and muted green, with the name in Arabic script. The palette is quiet: off-white, stone, charcoal and warm brass.",
+      "colours": [
+        {
+          "hex": "#eaece9",
+          "name": "Facade white"
+        },
+        {
+          "hex": "#c3bfb2",
+          "name": "Shophouse stone"
+        },
+        {
+          "hex": "#3a312c",
+          "name": "Main Room charcoal"
+        },
+        {
+          "hex": "#f3e6b9",
+          "name": "Illustration cream"
+        },
+        {
+          "hex": "#a18361",
+          "name": "Brass ochre"
+        }
+      ],
+      "type": "A classical serif for the wordmark and an italic serif for in-store room names; Arabic-script lettering of the name in illustrated banners.",
+      "logo": "A geometric rose built from circles and three squares, beside a serif 'Wardah Books' wordmark. When it was introduced is not on record."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Use Bookshop.sg as a first project and develop more joint initiatives that restore the value of physical bookshops.",
+        "year": "2025",
+        "source": "https://wardahbooks.com/blogs/news/a-new-chapter-starts-now-for-the-first-time-in-one-place"
+      },
+      {
+        "plan": "Bookshop.sg plans to onboard more independent bookshops and add curated collections by booksellers (stated by Thryft's Eddie Lim, who built it).",
+        "year": "2025",
+        "source": "https://asianews.network/eight-singapore-indie-booksellers-launch-bookshop-sg-as-amazon-alternative/"
+      },
+      {
+        "plan": "Be remembered as a place that served the community and helped build active readers in Kampong Gelam.",
+        "year": "2022",
+        "source": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books"
+      }
+    ],
+    "tensions": [
+      "Falling readership, which Ibrahim calls 'a much bigger question' than online sales",
+      "Showrooming: browsers who buy cheaper on Amazon",
+      "Kampong Gelam's shift to cafes and tourist food",
+      "Religious subject matter needs careful handling in any outside content"
+    ],
+    "ourRead": "Opinion. Wardah has a real story most brands would invent: a rose, a nightingale, and a judge's house where crowds once heard 'esok raya!'. Its look is restrained and good. The gap is outward storytelling: the history of No. 58 and the Bookshop.sg role sit in blog posts, not in a clear system. A short series on the building, the logo geometry and the booksellers would carry well, and the facade is a strong, honest main image."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The bookshop in the judge's house",
+        "angle": "No. 58 was the Chief Kadi's home, where Ramadan and Syawal were announced from the steps."
+      },
+      {
+        "hook": "A logo you can draw with a compass",
+        "angle": "Circles and squares stand for cosmos, the human and three levels of faith: design with meaning you can show step by step."
+      },
+      {
+        "hook": "First book sold in the dark",
+        "angle": "The first sale at North Bridge Road came before the electricity was on."
+      },
+      {
+        "hook": "Rivals who share a shop",
+        "angle": "Wardah hosts a Malay bookseller upstairs and organised eight independents into Bookshop.sg."
+      },
+      {
+        "hook": "Opened on Bussorah Street by accident",
+        "angle": "The founder chose the street before he knew it was the old heart of Malay publishing."
+      }
+    ],
+    "pillars": [
+      "The building and the street",
+      "The rose: name, logo and meaning",
+      "Booksellers and readers"
+    ],
+    "formats": [
+      "Carousel: the rose logo built in five steps from circles and squares",
+      "45s vertical film: facade to Main Room to Children's Room, captioned with dates",
+      "Single image: the white facade with the line 'The Chief Kadi's house. A bookshop since about 2003.'",
+      "Quote card series from the three on-record quotes"
+    ],
+    "calendar": [
+      {
+        "moment": "Ramadan and Hari Raya Puasa",
+        "idea": "The 'esok raya!' story of No. 58's steps, told with the facade."
+      },
+      {
+        "moment": "February anniversary",
+        "idea": "Mark the February 2003 opening with the first-book-in-the-dark story."
+      },
+      {
+        "moment": "May (Bookshop.sg anniversary)",
+        "idea": "Eight shops, 40,000 titles: a post on cooperation between booksellers."
+      },
+      {
+        "moment": "Singapore Writers Festival (November)",
+        "idea": "Kampong Gelam as the old literary capital of the Malay world."
+      }
+    ],
+    "care": [
+      "Religious content: treat Islamic texts, terms and symbols with accuracy and respect; no playful use of the logo's faith meanings",
+      "Founder appears in his business role only",
+      "Friday prayer times and Ramadan hours: do not schedule shoots or calls then",
+      "Do not imply the shop is a client or endorses Folklore"
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Wardah Books, home page (UEN, hours, clubs)",
+        "url": "https://wardahbooks.com/",
+        "type": "primary"
+      },
+      {
+        "label": "Wardah Books, Booksellers page",
+        "url": "https://wardahbooks.com/pages/booksellers",
+        "type": "primary"
+      },
+      {
+        "label": "Roots.sg, Wardah Books (Kampong Gelam citizen engagement, interview 19 May 2022)",
+        "url": "https://www.roots.gov.sg/places/places-landing/places/landmarks/kampong-gelam-citizen-engagement/wardah-books",
+        "type": "primary"
+      },
+      {
+        "label": "Faris Joraimi, 'Wardah', s/pores (2017), republished on Wardah Books blog 2020",
+        "url": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi",
+        "type": "primary"
+      },
+      {
+        "label": "s/pores, 15th issue 'bookshops' introduction (2017)",
+        "url": "https://s-pores.com/2017/01/10-years-of-spores/",
+        "type": "secondary"
+      },
+      {
+        "label": "Kube Publishing, Wardah Books Singapore bookseller profile (2022)",
+        "url": "https://www.kubepublishing.com/blogs/news/wardah-books-singapore",
+        "type": "primary"
+      },
+      {
+        "label": "Wardah Books, 'A Bookstore in a Bookstore' (15 June 2022)",
+        "url": "https://wardahbooks.com/blogs/news/a-bookstore-in-a-bookstore",
+        "type": "primary"
+      },
+      {
+        "label": "Wardah Books, 'A New Chapter Starts Now' (19 May 2025)",
+        "url": "https://wardahbooks.com/blogs/news/a-new-chapter-starts-now-for-the-first-time-in-one-place",
+        "type": "primary"
+      },
+      {
+        "label": "The Straits Times via Asia News Network, Bookshop.sg launch (15 May 2025)",
+        "url": "https://asianews.network/eight-singapore-indie-booksellers-launch-bookshop-sg-as-amazon-alternative/",
+        "type": "secondary"
+      },
+      {
+        "label": "Mekong Review, Issue 11 profile of Ibrahim Tahir (paywalled; opening read)",
+        "url": "https://mekongreview.com/?p=48215",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "medium",
+    "lastChecked": "2027-01-01",
+    "openQuestions": [
+      "Opening date: 15 February 2002 (s/pores profile) or February 2003 (the shop's own 2022 account)? Was 2002 the distribution business?",
+      "Exact year of the move to 58 Bussorah Street.",
+      "Which years did Chief Kadi Haji Ali live at No. 58?",
+      "Was there an earlier company before Wardah Books Pte Ltd (UEN 201823776N, 2018)?",
+      "When was the geometric rose logo made, and by whom?",
+      "Has Bookshop.sg added more bookshops since May 2025?"
+    ]
+  },
+  "images": [
+    {
+      "file": "",
+      "title": "Wardah Books shopfront, 58 Bussorah Street",
+      "maker": "Wardah Books",
+      "date": "c. 2022",
+      "holder": "Kube Publishing blog",
+      "licence": "© Wardah Books",
+      "rights": "reference",
+      "source": "https://www.kubepublishing.com/blogs/news/wardah-books-singapore",
+      "look": "White facade, three arched windows and a small serif sign: restraint as identity.",
+      "asset": ""
+    },
+    {
+      "file": "",
+      "title": "The Main Room, with curved shelves and painted room name",
+      "maker": "Wardah Books",
+      "date": "c. 2022",
+      "holder": "Wardah Books website",
+      "licence": "© Wardah Books",
+      "rights": "reference",
+      "source": "https://wardahbooks.com/",
+      "look": "Charcoal walls and an italic serif 'Main Room' show the post-2022 interior system.",
+      "asset": ""
+    },
+    {
+      "file": "",
+      "title": "Illustrated banner of the shop's first floor",
+      "maker": "Wardah Books",
+      "date": "2020",
+      "holder": "Wardah Books website",
+      "licence": "© Wardah Books",
+      "rights": "reference",
+      "source": "https://wardahbooks.com/blogs/news/wardah-by-faris-joraimi",
+      "look": "A watercolour of the staircase and shelves: the brand draws its own interior.",
+      "asset": ""
+    },
+    {
+      "file": "",
+      "title": "An earlier view of the shop interior, with staff and customers among the shelves",
+      "maker": "Wardah Books",
+      "date": "undated (from an earlier version of the website)",
+      "holder": "Wardah Books website (earlier theme)",
+      "licence": "© Wardah Books",
+      "rights": "reference",
+      "source": "https://wardahbooks.com/",
+      "look": "Black shelves to the ceiling and a central table: compare with today's curved Main Room.",
+      "asset": ""
+    },
+    {
+      "file": "img/wardah-books-5.jpg",
+      "title": "Bussorah Street looking towards the Sultan Mosque, 2019",
+      "maker": "Josep M. Gracia",
+      "date": "2019-08-05",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:KPG_-_Bussorah_Street_and_Masjid_Sultan,_Singapore,_2019.jpg",
+      "look": "The street that carries the story: conservation shophouses and the mosque dome at the end.",
+      "asset": ""
+    }
+  ]
+}
