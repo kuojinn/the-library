@@ -1,0 +1,510 @@
+{
+  "slug": "hegen",
+  "name": "Hegen",
+  "added": "2027-01-02",
+  "updated": "2027-01-02",
+  "oneLine": "Singapore maker of square-round PPSU bottles and breast pumps with a patented no-thread lid, sold in 29 markets.",
+  "basics": {
+    "legalName": "Hegen Pte. Ltd.",
+    "uen": "",
+    "founded": "2015 (brand launch; company incorporated June 2014)",
+    "founders": [
+      {
+        "name": "Yvon Bock",
+        "role": "founder, CEO and head of innovation"
+      },
+      {
+        "name": "Leon Bock",
+        "role": "co-founder and COO"
+      }
+    ],
+    "ledBy": "Yvon Bock, founder and CEO",
+    "sector": "Design and retail: consumer tech (baby feeding systems, electric and wearable breast pumps)",
+    "neighbourhood": "Alexandra Technopark, Alexandra Road (headquarters and Hegen Experiential Centre since 2022)",
+    "outlets": "Sold in 29 markets (March 2026); Hegen Experiential Centre in Singapore; concept space at Motherswork Great World (2022)",
+    "ownership": "founder-led",
+    "website": "https://www.hegen.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/hegen/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/hegen"
+      }
+    ]
+  },
+  "history": {
+    "origin": "Hegen grew out of Fitson Singapore, a contract manufacturer run by Yvon Bock's father, Chan Ching, that made products for international baby brands for almost 30 years. In 2010 a client abruptly dropped a product line Fitson had tooled up for. The family decided to build its own brand. Bock, a former corporate finance worker and a mother of four, drew on her own years of pumping at work. Her first bottle design leaked in 2011. The team started again, and after five years and more than 200 iterations launched a square-round bottle with a press-on, twist-off lid in July 2015.",
+    "timeline": [
+      {
+        "year": "2010",
+        "event": "A Fitson client abruptly discontinues a product line 18 months after launch, pushing the family to create its own brand.",
+        "source": "https://vulcanpost.com/629341/hegen-founder-yvon-bock"
+      },
+      {
+        "year": "2011",
+        "event": "Fitson's first bottle design leaks and a competitor releases a similar product first, costing six figures in development.",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "year": "2015",
+        "event": "Hegen launches its first product in July, the PCTO feeding bottle, after more than 200 prototypes.",
+        "source": "https://vulcanpost.com/629341/hegen-founder-yvon-bock"
+      },
+      {
+        "year": "2017",
+        "event": "Hegen becomes the first Singaporean brand in Alibaba's Tmall 11.11 Global Shopping Festival.",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-a-decade-of-going-above-and-beyond-with-parents"
+      },
+      {
+        "year": "2018",
+        "event": "The Express-Store-Feed system wins the Singapore Good Design (SG Mark) award; the PCTO Electric Breast Pump follows in 2019.",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "year": "2019",
+        "event": "Hegen takes over 100,000 orders in 24 hours on Tmall for 11.11 and ranks second among feeding bottle brands there.",
+        "source": "https://www.hegen.com/blogs/media-releases/a-boom-on-baby-bottles-hegen-sets-milestone-for-2019-with-another-record-breaking-singles-day-sales-performance"
+      },
+      {
+        "year": "2022",
+        "event": "The 15,000 sq ft Hegen Experiential Centre opens at Alexandra Technopark on 24 May as headquarters, lactation centre and personalisation lab.",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-s-award-winning-experiential-centre-officially-opens"
+      },
+      {
+        "year": "2023",
+        "event": "The PCTO All-Rounder Cup wins Hegen's first Red Dot award; Yvon Bock is named EY Entrepreneur Of The Year 2023 Singapore.",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-first-ever-prestigious-red-dot-design-award-for-pctotm-all-rounder-cup"
+      },
+      {
+        "year": "2025",
+        "event": "Hegen turns 10, renames its lactation centre Flegen, and launches its first hands-free product, the PCTO Wearable Breast Pump, in October.",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-launches-revolutionary-wearable-breast-pump-empowering-mothers-with-more-love-more-strength-more-flow"
+      },
+      {
+        "year": "2026",
+        "event": "The Wearable Breast Pump wins an iF Design Award 2026; Hegen lists 29 markets.",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-pcto%E2%84%A2-wearable-breast-pump-wins-prestigious-if-design-award-2026"
+      }
+    ],
+    "pivots": "The 2011 design leak is the founding crisis: the team spent about six months recovering, then redesigned from the round bottle to the square-round shape. The business stayed self-funded and reinvested early earnings in patents until about 2020. During Covid-19 it shifted to online sales and invested in a new production facility, an automated factory and the Experiential Centre. Since 2021 it has moved from bottles into cups, mealtime sets, nursery furniture and wearable pumps.",
+    "recognition": [
+      {
+        "what": "Singapore Good Design (SG Mark), Express-Store-Feed system",
+        "year": "2018",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "what": "Singapore Good Design (SG Mark), PCTO Electric Breast Pump",
+        "year": "2019",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "what": "Red Dot Award: Product Design, PCTO All-Rounder Cup",
+        "year": "2023",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-first-ever-prestigious-red-dot-design-award-for-pctotm-all-rounder-cup"
+      },
+      {
+        "what": "EY Entrepreneur Of The Year 2023 Singapore (Yvon Bock)",
+        "year": "2023",
+        "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2023-awards-winner/better-questions-with-yvon-bock-of-hegen"
+      },
+      {
+        "what": "Kind + Jugend Innovation Award, Mealtime Starter Kit",
+        "year": "2024",
+        "source": "https://www.hegen.com/pages/awards"
+      },
+      {
+        "what": "iF Design Award, PCTO Wearable Breast Pump",
+        "year": "2026",
+        "source": "https://ifdesign.com/en/winner-ranking/project/hegen-pcto-wearable-breast-pump/740771"
+      }
+    ]
+  },
+  "story": {
+    "asTold": "Hegen says it was established in Singapore in 2015 by Yvon Bock, a mother of four, to modernise a feeding system that protects breastmilk and simplifies how mothers express, store and feed. It calls itself a global brand designed by a mother for mothers. It stresses the patented Press-to-Close, Twist-to-Open lid, its early use of PPSU, more than 10 million bottles sold, and a mission to empower 100 million mothers. Its decade timeline opens with more than 200 failed prototypes.",
+    "onRecord": "Press records a family manufacturing story. Vulcan Post (2017) reports Hegen was set up under Fitson Singapore, the contract manufacturer run by Bock's father, which still makes the products. The Straits Times (2024, republished by Enterprise Singapore) names her husband Leon Bock as co-founder and COO, dates the design leak to 2011, and counts 783 trademarks and patents across 51 designs. Company records cited on Wikipedia show incorporation in June 2014. Bock said in 2017 that about S$2 million of S$5 million invested had gone into IP.",
+    "gap": "The told version is one mother's idea. The record adds a factory that had made other brands' bottles for decades, a co-founder, and a stolen design. That backstory explains the patents: a firm that lost one design to a copycat now files hundreds of protections. The 2014 versus 2015 start date is a small, honest gap.",
+    "signatures": [
+      {
+        "name": "Press-to-Close, Twist-to-Open (PCTO) lid",
+        "why": "A patented no-screw-thread closure an adult can shut with one hand but a young child cannot."
+      },
+      {
+        "name": "The Sqround bottle",
+        "why": "A square bottle with rounded corners that does not roll off a table and is easy for a baby to hold."
+      },
+      {
+        "name": "Express-Store-Feed system",
+        "why": "One container works as pump cup, storage jar and feeding bottle by swapping the top, so milk is never transferred."
+      },
+      {
+        "name": "PPSU amber body",
+        "why": "The honey-coloured medical-grade plastic, rated from minus 20 to 180 deg C, is the product's visual signature."
+      },
+      {
+        "name": "Hegen By Me prints",
+        "why": "Personalised bottle prints, including Singapore fauna such as otters and hornbills, made at the Experiential Centre lab."
+      }
+    ],
+    "place": "The company works from Alexandra Technopark at 438A Alexandra Road, where the 15,000 sq ft Hegen Experiential Centre opened in 2022 as headquarters, Flegen lactation centre and Hegen By Me personalisation lab. Its interior won an SG Mark. Manufacturing sits with the family business, Fitson. Retail began at baby fairs, where staff and the founder demonstrated the bottle in person.",
+    "language": [
+      {
+        "term": "hegen und pflegen",
+        "meaning": "German idiom, 'to care and nurture'. Hegen takes the first word; the lactation centre, renamed Flegen in 2025, completes the phrase."
+      },
+      {
+        "term": "PCTO",
+        "meaning": "Press-to-Close, Twist-to-Open: Hegen's patented lid mechanism."
+      },
+      {
+        "term": "Sqround",
+        "meaning": "Hegen's word for its square-round bottle shape."
+      },
+      {
+        "term": "PPSU",
+        "meaning": "Polyphenylsulfone, a medical-grade plastic used for the bottles."
+      },
+      {
+        "term": "Express-Store-Feed",
+        "meaning": "The three jobs one Hegen container does: pump into it, store in it, feed from it."
+      }
+    ],
+    "quotes": [
+      {
+        "quote": "I was carrying a full bag of products to work every day. It was like I was going camping. Everything was made for a single purpose",
+        "who": "Yvon Bock, founder and CEO",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "quote": "It took us five years to get the design right",
+        "who": "Yvon Bock, founder and CEO",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "quote": "My aspiration is for Hegen to be the Dyson of the motherhood and baby care industry.",
+        "who": "Yvon Bock, founder and CEO",
+        "source": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2023-awards-winner/better-questions-with-yvon-bock-of-hegen"
+      }
+    ]
+  },
+  "brand": {
+    "purpose": {
+      "text": "To modernise a feeding system that advocates breastfeeding, protects the integrity of breastmilk, and simplifies the way mothers express, store and feed.",
+      "source": "https://www.hegen.com/blogs/media-releases/hegen-pcto%E2%84%A2-wearable-breast-pump-wins-prestigious-if-design-award-2026",
+      "status": "stated"
+    },
+    "values": [
+      {
+        "value": "Simple, practical, innovative design",
+        "inTheirWords": "simple, practical, innovative",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen",
+        "evidence": "More than 200 iterations over five years; Good Design, Red Dot and iF awards; an R&D team of eight since 2021.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Protecting its inventions",
+        "inTheirWords": "",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen",
+        "evidence": "783 trademarks and patents across 51 designs (2024); about S$2 million of S$5 million early investment went to IP (2017).",
+        "status": "evidenced"
+      },
+      {
+        "value": "Support beyond the sale",
+        "inTheirWords": "Our role does not end at the sale of a product",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-s-award-winning-experiential-centre-officially-opens",
+        "evidence": "Runs Flegen (antenatal, lactation and postnatal services) and the Experiential Centre; donated 1,000 kits to pregnant healthcare workers in 2020.",
+        "status": "evidenced"
+      },
+      {
+        "value": "Products that last past the bottle stage",
+        "inTheirWords": "extending the lifespan to beyond a bottle",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-first-ever-prestigious-red-dot-design-award-for-pctotm-all-rounder-cup",
+        "evidence": "Bottles convert to storage jars, cups and straw cups with new tops; no independent data on how long families keep using them.",
+        "status": "claimed"
+      }
+    ],
+    "promise": {
+      "text": "One container to express, store and feed, with a lid that closes one-handed and does not leak, so every drop of breastmilk counts.",
+      "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen",
+      "proof": "The patented PCTO system and SG Mark 2018 back the design claim; more than 10 million bottles sold (brand figure, 2025). No independent leak or spill testing found.",
+      "status": "claimed"
+    },
+    "audience": "Breastfeeding and pumping mothers, often working mothers, and the families and friends who buy gifts for them. The brand now follows the child from newborn bottles to cups, mealtime sets and nursery furniture, with plans for products up to age 10. Strong e-commerce base in China and South-east Asia.",
+    "positioning": "A premium, design-led alternative to round screw-top bottles from global baby brands. It competes on a patented system rather than one product, on PPSU material, and on service through Flegen. It prices above category: on Tmall in 2019 its average order was RMB 331 against a category average of RMB 132.",
+    "voice": {
+      "description": "Warm, earnest and empowering, addressed to mothers. Heavy on trademarked product names and mission language. Campaigns have become bolder: the 2025 pump launch framed pumping as a point of pride.",
+      "samples": [
+        "More Love, More Strength, More Flow",
+        "Pumping & Proud",
+        "More Than Just A Bottle",
+        "Designed For Life, Styled By You"
+      ]
+    },
+    "visual": {
+      "description": "Soft and clinical at once. Product shots sit on pale plaster, terrazzo and stone plinths against cream and dove-grey backdrops. The amber PPSU body is always visible, capped in blush pink, powder blue or grey. The lowercase wordmark is printed in grey on the bottle itself. The wearable pump breaks the mould with a taupe-gold shell and bold, skin-forward campaign photography. Hegen By Me adds simple line-drawn animal prints.",
+      "colours": [
+        {
+          "hex": "#dcbbae",
+          "name": "Blush pump casing"
+        },
+        {
+          "hex": "#d19a84",
+          "name": "Coral lid"
+        },
+        {
+          "hex": "#f2e1d0",
+          "name": "PPSU honey"
+        },
+        {
+          "hex": "#b09a8c",
+          "name": "Taupe shadow"
+        },
+        {
+          "hex": "#c69878",
+          "name": "Wearable gold"
+        }
+      ],
+      "type": "A rounded lowercase geometric sans for the 'hegen' wordmark, matched by clean sans-serif product labels.",
+      "logo": "A lowercase 'hegen' wordmark, moulded or printed directly onto bottles and pumps, with a pink 'h' used as the favicon. A '10' lockup with rainbow stripes marked the 2025 anniversary."
+    }
+  },
+  "future": {
+    "stated": [
+      {
+        "plan": "Empower 100 million mothers around the world.",
+        "year": "2025",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-a-decade-of-going-above-and-beyond-with-parents"
+      },
+      {
+        "plan": "Launch The Hegen Foundation, starting with scholarships and bursaries in Singapore for women, children and education.",
+        "year": "2025",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-a-decade-of-going-above-and-beyond-with-parents"
+      },
+      {
+        "plan": "Develop product lines for children up to 10 years old.",
+        "year": "2024",
+        "source": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen"
+      },
+      {
+        "plan": "Open Experiential Centres in international locations.",
+        "year": "2022",
+        "source": "https://www.hegen.com/blogs/media-releases/hegen-s-award-winning-experiential-centre-officially-opens"
+      }
+    ],
+    "tensions": [
+      "Counterfeits and unauthorised accessories, which it fights with watchdogs and law firms.",
+      "Stretching from a breastfeeding system into cups, furniture and licensed Disney prints risks a blurrier story.",
+      "Wearable pumps are a crowded category with large global players.",
+      "Birth rates in Singapore and many core markets keep falling."
+    ],
+    "ourRead": "Opinion: Hegen is a rare Singapore hardware brand that owns its design IP and tells you so. The strongest story is not the mission line but the factory one: a contract manufacturer that lost a design to a copycat and came back with a patented shape. The visual world is calm but generic, close to many premium baby brands. The wearable pump campaign shows a braver voice. Leaning into engineering, numbers and the leak story would set it apart."
+  },
+  "content": {
+    "hooks": [
+      {
+        "hook": "The bottle that was stolen before it launched",
+        "angle": "A leaked design in 2011 forced the square-round redesign that became the signature."
+      },
+      {
+        "hook": "Why a baby bottle is square",
+        "angle": "The Sqround shape answers a plain problem, bottles rolling off tables, and is easy to explain in one frame."
+      },
+      {
+        "hook": "783 patents and trademarks for a baby bottle",
+        "angle": "A hard number that reframes a baby brand as an IP company."
+      },
+      {
+        "hook": "From making other brands' bottles to its own",
+        "angle": "The Fitson backstory shows what Singapore contract manufacturers can become."
+      },
+      {
+        "hook": "200 prototypes, five years, one lid",
+        "angle": "Process and failure count carry the story without needing a person on camera."
+      }
+    ],
+    "pillars": [
+      "Design by iteration (the prototype and patent story)",
+      "From factory to brand (Fitson to Hegen)",
+      "Care as a service (Flegen and the Experiential Centre)"
+    ],
+    "formats": [
+      "15s overhead sketch: a circle pencilled into the Sqround profile, captioned with the 200-prototype count",
+      "Carousel: one container, three tops, Express-Store-Feed explained as an exploded diagram",
+      "Numbers card: 2011 leak, 2015 launch, 783 IP filings, 29 markets",
+      "Short essay post on contract manufacturers who became brands, with Hegen as case study"
+    ],
+    "calendar": [
+      {
+        "moment": "World Breastfeeding Week (1 to 7 August)",
+        "idea": "Study of how the Express-Store-Feed system removes one step from pumping at work."
+      },
+      {
+        "moment": "11.11 Singles' Day",
+        "idea": "The 2017 Tmall debut and 2019's 100,000 orders in 24 hours as a Singapore-to-China story."
+      },
+      {
+        "moment": "World Intellectual Property Day (26 April)",
+        "idea": "The leaked-design lesson and the 783 filings that followed."
+      },
+      {
+        "moment": "July anniversary (first product July 2015)",
+        "idea": "Ten-plus years of one lid mechanism, shown as a product family tree."
+      }
+    ],
+    "care": [
+      "Breastfeeding and infant health are sensitive: make no health or medical claims beyond what the brand states.",
+      "Keep the founders' family life private; mention only their public business roles.",
+      "PCTO, Sqround and other names are trademarks: use them descriptively and never imply endorsement.",
+      "Avoid images of identifiable babies or mothers from press or campaign material."
+    ]
+  },
+  "evidence": {
+    "sources": [
+      {
+        "label": "Hegen, 'Hegen Celebrates A Decade of Going Above and Beyond with Parents' (1 Jul 2025)",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-a-decade-of-going-above-and-beyond-with-parents",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, iF Design Award 2026 release (26 Mar 2026)",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-pcto%E2%84%A2-wearable-breast-pump-wins-prestigious-if-design-award-2026",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, Wearable Breast Pump launch release (Oct 2025)",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-launches-revolutionary-wearable-breast-pump-empowering-mothers-with-more-love-more-strength-more-flow",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, Experiential Centre opening release (May 2022)",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-s-award-winning-experiential-centre-officially-opens",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, 11.11 2019 sales release",
+        "url": "https://www.hegen.com/blogs/media-releases/a-boom-on-baby-bottles-hegen-sets-milestone-for-2019-with-another-record-breaking-singles-day-sales-performance",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, World's Best Selling PPSU Feeding Bottle release (Sep 2025)",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-crowned-as-world-s-best-selling-ppsu-feeding-bottle",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, Red Dot 2023 release",
+        "url": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-first-ever-prestigious-red-dot-design-award-for-pctotm-all-rounder-cup",
+        "type": "primary"
+      },
+      {
+        "label": "Hegen, Awards page",
+        "url": "https://www.hegen.com/pages/awards",
+        "type": "primary"
+      },
+      {
+        "label": "Enterprise Singapore, republishing The Straits Times (11 Jan 2024): 'How design leak before launch spurs S'pore firm to come up with award-winning baby bottle'",
+        "url": "https://enterprisesg.gov.sg/resources/inspiring-stories/hegen",
+        "type": "primary"
+      },
+      {
+        "label": "Vulcan Post, 'She Turned A Setback Into A Success' (28 Dec 2017)",
+        "url": "https://vulcanpost.com/629341/hegen-founder-yvon-bock",
+        "type": "secondary"
+      },
+      {
+        "label": "EY, 'Better Questions with Yvon Bock of Hegen' (EY EOY 2023 Singapore)",
+        "url": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2023-awards-winner/better-questions-with-yvon-bock-of-hegen",
+        "type": "secondary"
+      },
+      {
+        "label": "Tatler Asia, 'Hegen founder Yvon Bock is transforming motherhood challenges into a Singaporean success story' (7 Mar 2025)",
+        "url": "https://www.tatlerasia.com/power-purpose/business/hegen-founder-ceo-yvon-bock-interview",
+        "type": "secondary"
+      },
+      {
+        "label": "iF Design Award 2026 winner page",
+        "url": "https://ifdesign.com/en/winner-ranking/project/hegen-pcto-wearable-breast-pump/740771",
+        "type": "primary"
+      },
+      {
+        "label": "Wikipedia, Hegen",
+        "url": "https://en.wikipedia.org/wiki/Hegen",
+        "type": "secondary"
+      }
+    ],
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "openQuestions": [
+      "Confirm the UEN and the June 2014 incorporation date on ACRA BizFile (currently from a secondary source cited on Wikipedia).",
+      "Who ranked Hegen the world's best-selling PPSU feeding bottle brand, and on what data? The release footnote was not visible.",
+      "Has The Hegen Foundation launched, and what has it funded?",
+      "Have any Experiential Centres opened outside Singapore?",
+      "How many patents (as opposed to trademarks) does Hegen hold, and in which markets?",
+      "Is Fitson still the manufacturer, and where are the production facility and automated factory built during Covid-19?"
+    ]
+  },
+  "images": [
+    {
+      "file": "img/hegen-1.jpg",
+      "asset": "",
+      "title": "PCTO Express-Store-Feed system: electric pump, storage jar and feeding bottle on stone plinths",
+      "maker": "Hegen",
+      "date": "2022",
+      "holder": "Wikimedia Commons (from Hegen's Flickr)",
+      "licence": "CC BY-SA 2.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:20211229_Hegen0031Final.jpg",
+      "look": "One amber container shown three ways, pump cup, storage lid and teat, which is the whole system in one frame."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "PCTO Wearable Breast Pump held on a flexed shoulder, launch campaign image",
+      "maker": "Hegen",
+      "date": "2025",
+      "holder": "Hegen website (Wearable Breast Pump launch release)",
+      "licence": "© Hegen",
+      "rights": "reference",
+      "source": "https://www.hegen.com/blogs/media-releases/hegen-launches-revolutionary-wearable-breast-pump-empowering-mothers-with-more-love-more-strength-more-flow",
+      "look": "The 'Pumping & Proud' campaign turns the pump into a strength pose: the brand's boldest image to date."
+    },
+    {
+      "file": "img/hegen-3.jpg",
+      "asset": "",
+      "title": "PCTO Double Electric Breast Pump with a bottle of milk on a white table",
+      "maker": "Hegen",
+      "date": "2018-09-28",
+      "holder": "Wikimedia Commons",
+      "licence": "CC BY-SA 2.0",
+      "rights": "open",
+      "source": "https://commons.wikimedia.org/wiki/File:PCTO_Double_Breast_Pump.jpg",
+      "look": "The blush pump unit with a small LCD shows the move from bottles into electronics; SG Mark 2019 winner."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "PCTO All-Rounder Cup PPSU in pink, white and blue, Red Dot winner 2023",
+      "maker": "Hegen",
+      "date": "2023",
+      "holder": "Hegen website (Red Dot release)",
+      "licence": "© Hegen",
+      "rights": "reference",
+      "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-first-ever-prestigious-red-dot-design-award-for-pctotm-all-rounder-cup",
+      "look": "The Sqround body and the plinth-and-plaster styling that defines Hegen product photography."
+    },
+    {
+      "file": "",
+      "asset": "",
+      "title": "Hegen By Me personalised cups with otter, hornbill and cat prints",
+      "maker": "Hegen",
+      "date": "2025",
+      "holder": "Hegen website (10th anniversary release)",
+      "licence": "© Hegen",
+      "rights": "reference",
+      "source": "https://www.hegen.com/blogs/media-releases/hegen-celebrates-a-decade-of-going-above-and-beyond-with-parents",
+      "look": "Line-drawn Singapore fauna on amber PPSU: the personalisation service as a local signature."
+    }
+  ]
+}
